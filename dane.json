@@ -1,12 +1,12 @@
 {
-  "wygenerowano": "2026-11-28T08:00:01.793Z",
+  "wygenerowano": "2026-11-28T23:44:50.198Z",
   "sezon": "2026/27",
   "zespoly": [
     {
       "nazwa": "KTS Gliwice I",
       "liga": "1. Liga Mężczyzn · gr. południowa",
       "tryb": "PZTS · automat",
-      "stan": "4. miejsce · 7 pkt",
+      "stan": "6. miejsce · 7 pkt",
       "url": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
       "tabela": "pzts/1lm",
       "wiersz": "KTS Gliwice"
@@ -193,7 +193,7 @@
           "stosunek": "12:88"
         }
       ],
-      "zaktualizowano": "2026-11-28T08:00:01.793Z"
+      "zaktualizowano": "2026-11-28T23:44:50.198Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:76"
         }
       ],
-      "zaktualizowano": "2026-11-28T08:00:01.793Z"
+      "zaktualizowano": "2026-11-28T23:44:50.198Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "18:62"
         }
       ],
-      "zaktualizowano": "2026-11-28T08:00:01.793Z"
+      "zaktualizowano": "2026-11-28T23:44:50.198Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-11-28T08:00:01.793Z"
+      "zaktualizowano": "2026-11-28T23:44:50.198Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -517,51 +517,51 @@
         {
           "pozycja": 3,
           "nazwa": "MATS UR Rzeszów",
-          "mecze": 5,
-          "punkty": 8,
-          "stosunek": "4-0-1"
+          "mecze": 6,
+          "punkty": 10,
+          "stosunek": "5-0-1"
         },
         {
           "pozycja": 4,
-          "nazwa": "KTS Gliwice",
+          "nazwa": "KS Naprzód Borucin",
           "mecze": 7,
-          "punkty": 7,
-          "stosunek": "3-1-3"
+          "punkty": 8,
+          "stosunek": "4-0-3"
         },
         {
           "pozycja": 5,
-          "nazwa": "KS Naprzód Borucin",
+          "nazwa": "J. Sz. AZS Politechnika KATS Kraków",
           "mecze": 6,
-          "punkty": 6,
-          "stosunek": "3-0-3"
+          "punkty": 7,
+          "stosunek": "3-1-2"
         },
         {
           "pozycja": 6,
+          "nazwa": "KTS Gliwice",
+          "mecze": 8,
+          "punkty": 7,
+          "stosunek": "3-1-4"
+        },
+        {
+          "pozycja": 7,
           "nazwa": "Advatech ZKS Zielona Góra",
           "mecze": 6,
           "punkty": 6,
           "stosunek": "3-0-3"
         },
         {
-          "pozycja": 7,
-          "nazwa": "J. Sz. AZS Politechnika KATS Kraków",
-          "mecze": 5,
-          "punkty": 5,
-          "stosunek": "2-1-2"
-        },
-        {
           "pozycja": 8,
           "nazwa": "GMKS Strzelec Frysztak",
-          "mecze": 5,
+          "mecze": 6,
           "punkty": 2,
-          "stosunek": "1-0-4"
+          "stosunek": "1-0-5"
         },
         {
           "pozycja": 9,
           "nazwa": "PGE Fibrain AZS Politechnika Rzeszów",
-          "mecze": 5,
+          "mecze": 6,
           "punkty": 0,
-          "stosunek": "0-0-5"
+          "stosunek": "0-0-6"
         },
         {
           "pozycja": 10,
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-11-28T08:00:01.793Z",
+      "zaktualizowano": "2026-11-28T23:44:50.198Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1809,8 +1809,8 @@
       "kolejka": 7,
       "gospodarz": "KS Naprzód Borucin",
       "gosc": "KTS Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "7:3",
+      "rozegrany": true,
       "liga": "1. Liga Mężczyzn · gr. południowa",
       "zespol": "KTS Gliwice I"
     },
@@ -1830,25 +1830,25 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-11-28T08:00:01.793Z",
+      "zaktualizowano": "2026-11-28T23:44:50.198Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
           "licencja": "1597",
           "narodowosc": "Ukraina",
           "rok": null,
-          "zwyciestwa": 10,
-          "porazki": 4,
+          "zwyciestwa": 11,
+          "porazki": 5,
           "punkty": null,
-          "skutecznosc": "71%"
+          "skutecznosc": "69%"
         },
         {
           "nazwisko": "Białek Artur",
           "licencja": "1591",
           "narodowosc": "Polska",
           "rok": null,
-          "zwyciestwa": 7,
-          "porazki": 7,
+          "zwyciestwa": 8,
+          "porazki": 8,
           "punkty": null,
           "skutecznosc": "50%"
         },
@@ -1858,19 +1858,19 @@
           "narodowosc": "Polska",
           "rok": null,
           "zwyciestwa": 6,
-          "porazki": 8,
+          "porazki": 10,
           "punkty": null,
-          "skutecznosc": "43%"
+          "skutecznosc": "38%"
         },
         {
           "nazwisko": "Szary Piotr",
           "licencja": "472",
           "narodowosc": "Polska",
           "rok": null,
-          "zwyciestwa": 4,
-          "porazki": 10,
+          "zwyciestwa": 5,
+          "porazki": 11,
           "punkty": null,
-          "skutecznosc": "29%"
+          "skutecznosc": "31%"
         },
         {
           "nazwisko": "Kwodawski Bartosz",
@@ -1917,16 +1917,16 @@
     {
       "zespol": "KTS II",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/136/1480/kts-ii-gliwice/",
-      "zaktualizowano": "2026-11-21T18:13:50.228Z",
+      "zaktualizowano": "2026-11-28T23:44:50.198Z",
       "zawodnicy": [
         {
           "nazwisko": "Bartosz Kwodawski",
           "licencja": "01592",
           "narodowosc": "Polska",
           "rok": 1980,
-          "zwyciestwa": 13,
+          "zwyciestwa": 15,
           "porazki": 3,
-          "punkty": "39:9",
+          "punkty": "45:9",
           "skutecznosc": null
         },
         {
@@ -1934,9 +1934,9 @@
           "licencja": "01593",
           "narodowosc": "Polska",
           "rok": 1981,
-          "zwyciestwa": 10,
-          "porazki": 6,
-          "punkty": "26:18",
+          "zwyciestwa": 11,
+          "porazki": 7,
+          "punkty": "29:21",
           "skutecznosc": null
         },
         {
@@ -1944,9 +1944,9 @@
           "licencja": "01594",
           "narodowosc": "Polska",
           "rok": 1978,
-          "zwyciestwa": 7,
-          "porazki": 9,
-          "punkty": "14:18",
+          "zwyciestwa": 8,
+          "porazki": 10,
+          "punkty": "16:20",
           "skutecznosc": null
         },
         {
@@ -1954,9 +1954,9 @@
           "licencja": "01595",
           "narodowosc": "Polska",
           "rok": 1981,
-          "zwyciestwa": 5,
-          "porazki": 7,
-          "punkty": "10:14",
+          "zwyciestwa": 6,
+          "porazki": 8,
+          "punkty": "12:16",
           "skutecznosc": null
         },
         {
@@ -2255,16 +2255,16 @@
     {
       "zespol": "KTS VI",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/142/1564/kts-vi-gliwice/",
-      "zaktualizowano": "2026-11-21T18:13:50.228Z",
+      "zaktualizowano": "2026-11-28T23:44:50.198Z",
       "zawodnicy": [
         {
           "nazwisko": "Wojciech Wieczorek",
           "licencja": "07757",
           "narodowosc": "Polska",
           "rok": 2013,
-          "zwyciestwa": 7,
-          "porazki": 7,
-          "punkty": "7:7",
+          "zwyciestwa": 8,
+          "porazki": 8,
+          "punkty": "8:8",
           "skutecznosc": null
         },
         {
@@ -2272,9 +2272,19 @@
           "licencja": "11323",
           "narodowosc": "Polska",
           "rok": 2005,
-          "zwyciestwa": 3,
-          "porazki": 11,
-          "punkty": "3:11",
+          "zwyciestwa": 4,
+          "porazki": 12,
+          "punkty": "4:12",
+          "skutecznosc": null
+        },
+        {
+          "nazwisko": "Andrzej Rozik",
+          "licencja": "11332",
+          "narodowosc": "Polska",
+          "rok": 1966,
+          "zwyciestwa": 2,
+          "porazki": 4,
+          "punkty": "2:4",
           "skutecznosc": null
         },
         {
@@ -2288,23 +2298,13 @@
           "skutecznosc": null
         },
         {
-          "nazwisko": "Andrzej Rozik",
-          "licencja": "11332",
-          "narodowosc": "Polska",
-          "rok": 1966,
-          "zwyciestwa": 1,
-          "porazki": 3,
-          "punkty": "1:3",
-          "skutecznosc": null
-        },
-        {
           "nazwisko": "Marcin Jaskulski",
           "licencja": "08886",
           "narodowosc": "Polska",
           "rok": 1979,
           "zwyciestwa": 1,
-          "porazki": 13,
-          "punkty": "1:13",
+          "porazki": 15,
+          "punkty": "1:15",
           "skutecznosc": null
         },
         {
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-11-28T08:00:01.793Z",
-    "pzts": "2026-11-28T08:00:01.793Z"
+    "szts": "2026-11-28T23:44:50.198Z",
+    "pzts": "2026-11-28T23:44:50.198Z"
   },
   "zrodla": {
     "szts": "ok",
