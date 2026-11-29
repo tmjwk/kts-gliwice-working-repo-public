@@ -1,23 +1,7 @@
 {
-  "wygenerowano": "2026-11-28T23:57:08.308Z",
+  "wygenerowano": "2026-11-29T03:14:10.277Z",
   "przechowuje": 50,
   "runs": [
-    {
-      "start": "2026-11-23T20:19:00.096Z",
-      "czasS": 3,
-      "szts": "ok",
-      "pzts": "ok",
-      "zmieniono": true,
-      "zmiany": "+1 wynik (ŚZTS) · tabele: 18/142 · stan drużyn · składy (statystyki)",
-      "blad": null,
-      "retry": null,
-      "skladyOdczyt": "2026-11-23T20:19:00.098Z",
-      "most": {
-        "kanal": "most-nowy",
-        "sloty": [],
-        "kanalSzts": "most"
-      }
-    },
     {
       "start": "2026-11-23T20:30:03.538Z",
       "czasS": 2,
@@ -796,6 +780,22 @@
       "blad": null,
       "retry": null,
       "skladyOdczyt": "2026-11-28T23:57:04.936Z",
+      "most": {
+        "kanal": "most-nowy",
+        "sloty": [],
+        "kanalSzts": "most"
+      }
+    },
+    {
+      "start": "2026-11-29T03:14:08.362Z",
+      "czasS": 2,
+      "szts": "ok",
+      "pzts": "ok",
+      "zmieniono": false,
+      "zmiany": "bez zmian",
+      "blad": null,
+      "retry": null,
+      "skladyOdczyt": "2026-11-29T03:14:08.364Z",
       "most": {
         "kanal": "most-nowy",
         "sloty": [],
