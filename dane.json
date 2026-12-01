@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-11-30T11:49:54.232Z",
+  "wygenerowano": "2026-12-01T02:31:10.595Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -42,7 +42,7 @@
       "nazwa": "KTS V",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "8. miejsce · 8 pkt",
+      "stan": "9. miejsce · 8 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS V Gliwice"
@@ -193,7 +193,7 @@
           "stosunek": "12:88"
         }
       ],
-      "zaktualizowano": "2026-11-30T11:49:54.232Z"
+      "zaktualizowano": "2026-12-01T02:31:10.595Z"
     },
     {
       "klucz": "18/138",
@@ -202,30 +202,30 @@
         {
           "pozycja": 1,
           "nazwa": "UKS Huragan Sosnowiec",
-          "mecze": 9,
-          "punkty": 16,
-          "stosunek": "61:29"
+          "mecze": 10,
+          "punkty": 18,
+          "stosunek": "69:31"
         },
         {
           "pozycja": 2,
-          "nazwa": "UKS Feniks Pyskowice",
-          "mecze": 9,
-          "punkty": 14,
-          "stosunek": "65:25"
+          "nazwa": "LKS Strażak Mikołów",
+          "mecze": 10,
+          "punkty": 15,
+          "stosunek": "73:27"
         },
         {
           "pozycja": 3,
-          "nazwa": "MKS Skarbek III Tarnowskie Góry",
-          "mecze": 9,
+          "nazwa": "UKS Feniks Pyskowice",
+          "mecze": 10,
           "punkty": 14,
-          "stosunek": "61:29"
+          "stosunek": "69:31"
         },
         {
           "pozycja": 4,
-          "nazwa": "LKS Strażak Mikołów",
-          "mecze": 9,
-          "punkty": 13,
-          "stosunek": "63:27"
+          "nazwa": "MKS Skarbek III Tarnowskie Góry",
+          "mecze": 10,
+          "punkty": 14,
+          "stosunek": "63:37"
         },
         {
           "pozycja": 5,
@@ -251,44 +251,44 @@
         {
           "pozycja": 8,
           "nazwa": "UKS Wolej Solver Ruda Śląska",
-          "mecze": 9,
-          "punkty": 8,
-          "stosunek": "44:46"
+          "mecze": 10,
+          "punkty": 10,
+          "stosunek": "50:50"
         },
         {
           "pozycja": 9,
-          "nazwa": "GLKS Lot Konopiska",
-          "mecze": 9,
+          "nazwa": "KS Unia Kalety",
+          "mecze": 10,
           "punkty": 8,
-          "stosunek": "35:55"
+          "stosunek": "42:58"
         },
         {
           "pozycja": 10,
+          "nazwa": "GLKS Lot Konopiska",
+          "mecze": 10,
+          "punkty": 8,
+          "stosunek": "39:61"
+        },
+        {
+          "pozycja": 11,
           "nazwa": "UKS Dąbrowiak Dąbrowa Górnicza",
           "mecze": 9,
           "punkty": 7,
           "stosunek": "38:52"
         },
         {
-          "pozycja": 11,
+          "pozycja": 12,
           "nazwa": "AKS Mikołów",
           "mecze": 9,
           "punkty": 7,
           "stosunek": "38:52"
         },
         {
-          "pozycja": 12,
+          "pozycja": 13,
           "nazwa": "TTS Polonia II Bytom",
           "mecze": 9,
           "punkty": 7,
           "stosunek": "34:56"
-        },
-        {
-          "pozycja": 13,
-          "nazwa": "KS Unia Kalety",
-          "mecze": 9,
-          "punkty": 6,
-          "stosunek": "36:54"
         },
         {
           "pozycja": 14,
@@ -307,12 +307,12 @@
         {
           "pozycja": 16,
           "nazwa": "LKS Ciężkowianka Jaworzno",
-          "mecze": 9,
+          "mecze": 10,
           "punkty": 0,
-          "stosunek": "14:76"
+          "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-11-30T11:49:54.232Z"
+      "zaktualizowano": "2026-12-01T02:31:10.595Z"
     },
     {
       "klucz": "18/142",
@@ -362,31 +362,31 @@
         },
         {
           "pozycja": 7,
+          "nazwa": "LKS Młodość Rudno",
+          "mecze": 8,
+          "punkty": 9,
+          "stosunek": "40:40"
+        },
+        {
+          "pozycja": 8,
           "nazwa": "ULKS Ruch Pniów",
           "mecze": 7,
           "punkty": 8,
           "stosunek": "45:25"
         },
         {
-          "pozycja": 8,
+          "pozycja": 9,
           "nazwa": "KTS V Gliwice",
           "mecze": 7,
           "punkty": 8,
           "stosunek": "38:32"
         },
         {
-          "pozycja": 9,
-          "nazwa": "LKS Młodość Rudno",
-          "mecze": 7,
-          "punkty": 7,
-          "stosunek": "34:36"
-        },
-        {
           "pozycja": 10,
           "nazwa": "UKS Feniks II Pyskowice",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 5,
-          "stosunek": "24:46"
+          "stosunek": "28:52"
         },
         {
           "pozycja": 11,
@@ -417,7 +417,7 @@
           "stosunek": "18:62"
         }
       ],
-      "zaktualizowano": "2026-11-30T11:49:54.232Z"
+      "zaktualizowano": "2026-12-01T02:31:10.595Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-11-30T11:49:54.232Z"
+      "zaktualizowano": "2026-12-01T02:31:10.595Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-11-30T11:49:54.232Z",
+      "zaktualizowano": "2026-12-01T02:31:10.595Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-11-30T11:49:54.232Z",
+      "zaktualizowano": "2026-12-01T02:31:10.595Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-11-30T11:49:54.232Z",
-    "pzts": "2026-11-30T11:49:54.232Z"
+    "szts": "2026-12-01T02:31:10.595Z",
+    "pzts": "2026-12-01T02:31:10.595Z"
   },
   "zrodla": {
     "szts": "ok",
