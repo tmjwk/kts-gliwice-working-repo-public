@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-03T18:27:16.802Z",
+  "wygenerowano": "2026-12-03T21:35:36.382Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -15,7 +15,7 @@
       "nazwa": "KTS II",
       "liga": "2. Liga Mężczyzn",
       "tryb": "ŚZTS · automat",
-      "stan": "7. miejsce · 12 pkt",
+      "stan": "7. miejsce · 14 pkt",
       "url": "https://ligi.slzts.pl/liga/18/136/",
       "tabela": "18/136",
       "wiersz": "KTS II Gliwice"
@@ -33,7 +33,7 @@
       "nazwa": "KTS IV",
       "liga": "3. Liga Mężczyzn · gr. II",
       "tryb": "ŚZTS · automat",
-      "stan": "6. miejsce · 13 pkt",
+      "stan": "3. miejsce · 15 pkt",
       "url": "https://ligi.slzts.pl/liga/18/138/",
       "tabela": "18/138",
       "wiersz": "KTS IV Gliwice"
@@ -42,7 +42,7 @@
       "nazwa": "KTS V",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "9. miejsce · 8 pkt",
+      "stan": "8. miejsce · 10 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS V Gliwice"
@@ -60,7 +60,7 @@
       "nazwa": "KA Krokus VII",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "8. miejsce · 10 pkt",
+      "stan": "9. miejsce · 10 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS KA Krokus VII Gliwice"
@@ -83,9 +83,9 @@
         {
           "pozycja": 1,
           "nazwa": "LITS Meble Anders Żywiec",
-          "mecze": 10,
-          "punkty": 18,
-          "stosunek": "77:23"
+          "mecze": 11,
+          "punkty": 20,
+          "stosunek": "83:27"
         },
         {
           "pozycja": 2,
@@ -111,9 +111,9 @@
         {
           "pozycja": 5,
           "nazwa": "MUKS Jedynka Pszów",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 15,
-          "stosunek": "71:29"
+          "stosunek": "75:35"
         },
         {
           "pozycja": 6,
@@ -125,9 +125,9 @@
         {
           "pozycja": 7,
           "nazwa": "KTS II Gliwice",
-          "mecze": 9,
-          "punkty": 12,
-          "stosunek": "56:34"
+          "mecze": 10,
+          "punkty": 14,
+          "stosunek": "64:36"
         },
         {
           "pozycja": 8,
@@ -153,9 +153,9 @@
         {
           "pozycja": 11,
           "nazwa": "MKS Skarbek II Tarnowskie Góry",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 6,
-          "stosunek": "42:58"
+          "stosunek": "44:66"
         },
         {
           "pozycja": 12,
@@ -193,7 +193,7 @@
           "stosunek": "12:88"
         }
       ],
-      "zaktualizowano": "2026-12-03T18:27:16.802Z"
+      "zaktualizowano": "2026-12-03T21:35:36.382Z"
     },
     {
       "klucz": "18/138",
@@ -215,31 +215,31 @@
         },
         {
           "pozycja": 3,
+          "nazwa": "KTS IV Gliwice",
+          "mecze": 10,
+          "punkty": 15,
+          "stosunek": "62:38"
+        },
+        {
+          "pozycja": 4,
           "nazwa": "UKS Feniks Pyskowice",
           "mecze": 10,
           "punkty": 14,
           "stosunek": "69:31"
         },
         {
-          "pozycja": 4,
+          "pozycja": 5,
           "nazwa": "MKS Skarbek III Tarnowskie Góry",
           "mecze": 10,
           "punkty": 14,
           "stosunek": "63:37"
         },
         {
-          "pozycja": 5,
+          "pozycja": 6,
           "nazwa": "KS Mysław II Mysłowice",
           "mecze": 10,
           "punkty": 14,
           "stosunek": "60:40"
-        },
-        {
-          "pozycja": 6,
-          "nazwa": "KTS IV Gliwice",
-          "mecze": 9,
-          "punkty": 13,
-          "stosunek": "55:35"
         },
         {
           "pozycja": 7,
@@ -286,23 +286,23 @@
         {
           "pozycja": 13,
           "nazwa": "TTS Polonia II Bytom",
-          "mecze": 9,
+          "mecze": 10,
           "punkty": 7,
-          "stosunek": "34:56"
+          "stosunek": "36:64"
         },
         {
           "pozycja": 14,
-          "nazwa": "MUKSTS Czerwionka Leszczyny",
-          "mecze": 9,
-          "punkty": 4,
-          "stosunek": "40:50"
+          "nazwa": "MKS Siemianowiczanka Siemianowice Śl.",
+          "mecze": 10,
+          "punkty": 6,
+          "stosunek": "40:60"
         },
         {
           "pozycja": 15,
-          "nazwa": "MKS Siemianowiczanka Siemianowice Śl.",
-          "mecze": 9,
+          "nazwa": "MUKSTS Czerwionka Leszczyny",
+          "mecze": 10,
           "punkty": 4,
-          "stosunek": "32:58"
+          "stosunek": "43:57"
         },
         {
           "pozycja": 16,
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-03T18:27:16.802Z"
+      "zaktualizowano": "2026-12-03T21:35:36.382Z"
     },
     {
       "klucz": "18/142",
@@ -327,31 +327,31 @@
         },
         {
           "pozycja": 2,
+          "nazwa": "LKS Naprzód Świbie",
+          "mecze": 9,
+          "punkty": 13,
+          "stosunek": "64:26"
+        },
+        {
+          "pozycja": 3,
           "nazwa": "ULKS Tajfun Ligota Łabędzka",
           "mecze": 9,
           "punkty": 13,
           "stosunek": "53:37"
         },
         {
-          "pozycja": 3,
+          "pozycja": 4,
           "nazwa": "LKS Strażak II Mikołów",
           "mecze": 8,
           "punkty": 12,
           "stosunek": "58:22"
         },
         {
-          "pozycja": 4,
-          "nazwa": "LKS Naprzód Świbie",
-          "mecze": 9,
-          "punkty": 12,
-          "stosunek": "60:26"
-        },
-        {
           "pozycja": 5,
           "nazwa": "STS I Żernica",
           "mecze": 8,
-          "punkty": 12,
-          "stosunek": "52:24"
+          "punkty": 11,
+          "stosunek": "52:28"
         },
         {
           "pozycja": 6,
@@ -369,17 +369,17 @@
         },
         {
           "pozycja": 8,
+          "nazwa": "KTS V Gliwice",
+          "mecze": 8,
+          "punkty": 10,
+          "stosunek": "46:34"
+        },
+        {
+          "pozycja": 9,
           "nazwa": "KTS KA Krokus VII Gliwice",
           "mecze": 7,
           "punkty": 10,
           "stosunek": "40:30"
-        },
-        {
-          "pozycja": 9,
-          "nazwa": "KTS V Gliwice",
-          "mecze": 7,
-          "punkty": 8,
-          "stosunek": "38:32"
         },
         {
           "pozycja": 10,
@@ -398,9 +398,9 @@
         {
           "pozycja": 12,
           "nazwa": "KTS VI Gliwice",
-          "mecze": 8,
+          "mecze": 9,
           "punkty": 2,
-          "stosunek": "20:60"
+          "stosunek": "22:68"
         },
         {
           "pozycja": 13,
@@ -417,7 +417,7 @@
           "stosunek": "21:69"
         }
       ],
-      "zaktualizowano": "2026-12-03T18:27:16.802Z"
+      "zaktualizowano": "2026-12-03T21:35:36.382Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-03T18:27:16.802Z"
+      "zaktualizowano": "2026-12-03T21:35:36.382Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-03T18:27:16.802Z",
+      "zaktualizowano": "2026-12-03T21:35:36.382Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1299,8 +1299,8 @@
       "kolejka": 11,
       "gospodarz": "KTS II Gliwice",
       "gosc": "MKS Skarbek II Tarnowskie Góry",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "8:2",
+      "rozegrany": true,
       "liga": "2. Liga Mężczyzn",
       "zespoly": [
         "KTS II"
@@ -1312,8 +1312,8 @@
       "kolejka": 10,
       "gospodarz": "KTS IV Gliwice",
       "gosc": "MUKSTS Czerwionka Leszczyny",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "7:3",
+      "rozegrany": true,
       "liga": "3. Liga Mężczyzn · gr. II",
       "zespoly": [
         "KTS IV"
@@ -1325,8 +1325,8 @@
       "kolejka": 9,
       "gospodarz": "KTS VI Gliwice",
       "gosc": "KTS V Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "2:8",
+      "rozegrany": true,
       "liga": "4. Liga Mężczyzn · gr. IV",
       "zespoly": [
         "KTS V",
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-03T18:27:16.802Z",
+      "zaktualizowano": "2026-12-03T21:35:36.382Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-03T18:27:16.802Z",
-    "pzts": "2026-12-03T18:27:16.802Z"
+    "szts": "2026-12-03T21:35:36.382Z",
+    "pzts": "2026-12-03T21:35:36.382Z"
   },
   "zrodla": {
     "szts": "ok",
