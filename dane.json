@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-01T02:31:10.595Z",
+  "wygenerowano": "2026-12-03T04:51:30.040Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -33,7 +33,7 @@
       "nazwa": "KTS IV",
       "liga": "3. Liga Mężczyzn · gr. II",
       "tryb": "ŚZTS · automat",
-      "stan": "5. miejsce · 13 pkt",
+      "stan": "6. miejsce · 13 pkt",
       "url": "https://ligi.slzts.pl/liga/18/138/",
       "tabela": "18/138",
       "wiersz": "KTS IV Gliwice"
@@ -60,7 +60,7 @@
       "nazwa": "KA Krokus VII",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "6. miejsce · 10 pkt",
+      "stan": "7. miejsce · 10 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS KA Krokus VII Gliwice"
@@ -103,24 +103,24 @@
         },
         {
           "pozycja": 4,
+          "nazwa": "KS Mysław Mysłowice",
+          "mecze": 11,
+          "punkty": 16,
+          "stosunek": "67:43"
+        },
+        {
+          "pozycja": 5,
           "nazwa": "MUKS Jedynka Pszów",
           "mecze": 10,
           "punkty": 15,
           "stosunek": "71:29"
         },
         {
-          "pozycja": 5,
+          "pozycja": 6,
           "nazwa": "KS Naprzód II Borucin",
           "mecze": 10,
           "punkty": 15,
           "stosunek": "65:35"
-        },
-        {
-          "pozycja": 6,
-          "nazwa": "KS Mysław Mysłowice",
-          "mecze": 10,
-          "punkty": 14,
-          "stosunek": "61:39"
         },
         {
           "pozycja": 7,
@@ -146,9 +146,9 @@
         {
           "pozycja": 10,
           "nazwa": "MKS Tajfun Kuźnia Raciborska",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 10,
-          "stosunek": "54:46"
+          "stosunek": "58:52"
         },
         {
           "pozycja": 11,
@@ -193,7 +193,7 @@
           "stosunek": "12:88"
         }
       ],
-      "zaktualizowano": "2026-12-01T02:31:10.595Z"
+      "zaktualizowano": "2026-12-03T04:51:30.040Z"
     },
     {
       "klucz": "18/138",
@@ -229,24 +229,24 @@
         },
         {
           "pozycja": 5,
+          "nazwa": "KS Mysław II Mysłowice",
+          "mecze": 10,
+          "punkty": 14,
+          "stosunek": "60:40"
+        },
+        {
+          "pozycja": 6,
           "nazwa": "KTS IV Gliwice",
           "mecze": 9,
           "punkty": 13,
           "stosunek": "55:35"
         },
         {
-          "pozycja": 6,
-          "nazwa": "KS Mysław II Mysłowice",
-          "mecze": 9,
-          "punkty": 12,
-          "stosunek": "53:37"
-        },
-        {
           "pozycja": 7,
           "nazwa": "KU AZS UJD Częstochowa",
-          "mecze": 9,
+          "mecze": 10,
           "punkty": 11,
-          "stosunek": "51:39"
+          "stosunek": "54:46"
         },
         {
           "pozycja": 8,
@@ -257,31 +257,31 @@
         },
         {
           "pozycja": 9,
+          "nazwa": "AKS Mikołów",
+          "mecze": 10,
+          "punkty": 9,
+          "stosunek": "45:55"
+        },
+        {
+          "pozycja": 10,
           "nazwa": "KS Unia Kalety",
           "mecze": 10,
           "punkty": 8,
           "stosunek": "42:58"
         },
         {
-          "pozycja": 10,
+          "pozycja": 11,
           "nazwa": "GLKS Lot Konopiska",
           "mecze": 10,
           "punkty": 8,
           "stosunek": "39:61"
         },
         {
-          "pozycja": 11,
-          "nazwa": "UKS Dąbrowiak Dąbrowa Górnicza",
-          "mecze": 9,
-          "punkty": 7,
-          "stosunek": "38:52"
-        },
-        {
           "pozycja": 12,
-          "nazwa": "AKS Mikołów",
-          "mecze": 9,
+          "nazwa": "UKS Dąbrowiak Dąbrowa Górnicza",
+          "mecze": 10,
           "punkty": 7,
-          "stosunek": "38:52"
+          "stosunek": "41:59"
         },
         {
           "pozycja": 13,
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-01T02:31:10.595Z"
+      "zaktualizowano": "2026-12-03T04:51:30.040Z"
     },
     {
       "klucz": "18/142",
@@ -327,52 +327,52 @@
         },
         {
           "pozycja": 2,
+          "nazwa": "ULKS Tajfun Ligota Łabędzka",
+          "mecze": 9,
+          "punkty": 13,
+          "stosunek": "53:37"
+        },
+        {
+          "pozycja": 3,
           "nazwa": "LKS Strażak II Mikołów",
           "mecze": 8,
           "punkty": 12,
           "stosunek": "58:22"
         },
         {
-          "pozycja": 3,
+          "pozycja": 4,
           "nazwa": "LKS Naprzód Świbie",
           "mecze": 8,
           "punkty": 11,
           "stosunek": "57:23"
         },
         {
-          "pozycja": 4,
-          "nazwa": "STS I Żernica",
-          "mecze": 6,
-          "punkty": 11,
-          "stosunek": "45:15"
-        },
-        {
           "pozycja": 5,
-          "nazwa": "ULKS Tajfun Ligota Łabędzka",
-          "mecze": 8,
+          "nazwa": "STS I Żernica",
+          "mecze": 7,
           "punkty": 11,
-          "stosunek": "46:34"
+          "stosunek": "49:21"
         },
         {
           "pozycja": 6,
+          "nazwa": "ULKS Ruch Pniów",
+          "mecze": 8,
+          "punkty": 10,
+          "stosunek": "51:29"
+        },
+        {
+          "pozycja": 7,
           "nazwa": "KTS KA Krokus VII Gliwice",
           "mecze": 7,
           "punkty": 10,
           "stosunek": "40:30"
         },
         {
-          "pozycja": 7,
+          "pozycja": 8,
           "nazwa": "LKS Młodość Rudno",
           "mecze": 8,
           "punkty": 9,
           "stosunek": "40:40"
-        },
-        {
-          "pozycja": 8,
-          "nazwa": "ULKS Ruch Pniów",
-          "mecze": 7,
-          "punkty": 8,
-          "stosunek": "45:25"
         },
         {
           "pozycja": 9,
@@ -384,16 +384,16 @@
         {
           "pozycja": 10,
           "nazwa": "UKS Feniks II Pyskowice",
-          "mecze": 8,
+          "mecze": 9,
           "punkty": 5,
-          "stosunek": "28:52"
+          "stosunek": "31:59"
         },
         {
           "pozycja": 11,
           "nazwa": "LKS Strażak III Mikołów",
-          "mecze": 8,
-          "punkty": 2,
-          "stosunek": "25:55"
+          "mecze": 9,
+          "punkty": 4,
+          "stosunek": "32:58"
         },
         {
           "pozycja": 12,
@@ -405,9 +405,9 @@
         {
           "pozycja": 13,
           "nazwa": "ULKS Pławniowice",
-          "mecze": 8,
+          "mecze": 9,
           "punkty": 2,
-          "stosunek": "16:64"
+          "stosunek": "19:71"
         },
         {
           "pozycja": 14,
@@ -417,7 +417,7 @@
           "stosunek": "18:62"
         }
       ],
-      "zaktualizowano": "2026-12-01T02:31:10.595Z"
+      "zaktualizowano": "2026-12-03T04:51:30.040Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-01T02:31:10.595Z"
+      "zaktualizowano": "2026-12-03T04:51:30.040Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-01T02:31:10.595Z",
+      "zaktualizowano": "2026-12-03T04:51:30.040Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1335,19 +1335,6 @@
     },
     {
       "dataMeczu": "2026-12-04",
-      "godzina": "18:30",
-      "kolejka": 11,
-      "gospodarz": "GUKS Byczyna",
-      "gosc": "KTS III Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
-      "liga": "2. Liga Mężczyzn",
-      "zespoly": [
-        "KTS III"
-      ]
-    },
-    {
-      "dataMeczu": "2026-12-04",
       "godzina": "19:00",
       "kolejka": 9,
       "gospodarz": "KTS KA Krokus VII Gliwice",
@@ -1487,6 +1474,19 @@
       "liga": "2. Liga Mężczyzn",
       "zespoly": [
         "KTS II"
+      ]
+    },
+    {
+      "dataMeczu": "2026-12-17",
+      "godzina": "19:30",
+      "kolejka": 11,
+      "gospodarz": "GUKS Byczyna",
+      "gosc": "KTS III Gliwice",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "2. Liga Mężczyzn",
+      "zespoly": [
+        "KTS III"
       ]
     },
     {
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-01T02:31:10.595Z",
+      "zaktualizowano": "2026-12-03T04:51:30.040Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-01T02:31:10.595Z",
-    "pzts": "2026-12-01T02:31:10.595Z"
+    "szts": "2026-12-03T04:51:30.040Z",
+    "pzts": "2026-12-03T04:51:30.040Z"
   },
   "zrodla": {
     "szts": "ok",
