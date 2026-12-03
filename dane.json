@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-03T04:51:30.040Z",
+  "wygenerowano": "2026-12-03T13:52:04.559Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -60,7 +60,7 @@
       "nazwa": "KA Krokus VII",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "7. miejsce · 10 pkt",
+      "stan": "8. miejsce · 10 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS KA Krokus VII Gliwice"
@@ -193,7 +193,7 @@
           "stosunek": "12:88"
         }
       ],
-      "zaktualizowano": "2026-12-03T04:51:30.040Z"
+      "zaktualizowano": "2026-12-03T13:52:04.559Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-03T04:51:30.040Z"
+      "zaktualizowano": "2026-12-03T13:52:04.559Z"
     },
     {
       "klucz": "18/142",
@@ -355,24 +355,24 @@
         },
         {
           "pozycja": 6,
+          "nazwa": "LKS Młodość Rudno",
+          "mecze": 9,
+          "punkty": 11,
+          "stosunek": "47:43"
+        },
+        {
+          "pozycja": 7,
           "nazwa": "ULKS Ruch Pniów",
           "mecze": 8,
           "punkty": 10,
           "stosunek": "51:29"
         },
         {
-          "pozycja": 7,
+          "pozycja": 8,
           "nazwa": "KTS KA Krokus VII Gliwice",
           "mecze": 7,
           "punkty": 10,
           "stosunek": "40:30"
-        },
-        {
-          "pozycja": 8,
-          "nazwa": "LKS Młodość Rudno",
-          "mecze": 8,
-          "punkty": 9,
-          "stosunek": "40:40"
         },
         {
           "pozycja": 9,
@@ -412,12 +412,12 @@
         {
           "pozycja": 14,
           "nazwa": "STS II Żernica",
-          "mecze": 8,
+          "mecze": 9,
           "punkty": 1,
-          "stosunek": "18:62"
+          "stosunek": "21:69"
         }
       ],
-      "zaktualizowano": "2026-12-03T04:51:30.040Z"
+      "zaktualizowano": "2026-12-03T13:52:04.559Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-03T04:51:30.040Z"
+      "zaktualizowano": "2026-12-03T13:52:04.559Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-03T04:51:30.040Z",
+      "zaktualizowano": "2026-12-03T13:52:04.559Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-03T04:51:30.040Z",
+      "zaktualizowano": "2026-12-03T13:52:04.559Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-03T04:51:30.040Z",
-    "pzts": "2026-12-03T04:51:30.040Z"
+    "szts": "2026-12-03T13:52:04.559Z",
+    "pzts": "2026-12-03T13:52:04.559Z"
   },
   "zrodla": {
     "szts": "ok",
