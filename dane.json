@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-03T13:52:04.559Z",
+  "wygenerowano": "2026-12-03T18:27:16.802Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "12:88"
         }
       ],
-      "zaktualizowano": "2026-12-03T13:52:04.559Z"
+      "zaktualizowano": "2026-12-03T18:27:16.802Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-03T13:52:04.559Z"
+      "zaktualizowano": "2026-12-03T18:27:16.802Z"
     },
     {
       "klucz": "18/142",
@@ -342,16 +342,16 @@
         {
           "pozycja": 4,
           "nazwa": "LKS Naprzód Świbie",
-          "mecze": 8,
-          "punkty": 11,
-          "stosunek": "57:23"
+          "mecze": 9,
+          "punkty": 12,
+          "stosunek": "60:26"
         },
         {
           "pozycja": 5,
           "nazwa": "STS I Żernica",
-          "mecze": 7,
-          "punkty": 11,
-          "stosunek": "49:21"
+          "mecze": 8,
+          "punkty": 12,
+          "stosunek": "52:24"
         },
         {
           "pozycja": 6,
@@ -417,7 +417,7 @@
           "stosunek": "21:69"
         }
       ],
-      "zaktualizowano": "2026-12-03T13:52:04.559Z"
+      "zaktualizowano": "2026-12-03T18:27:16.802Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-03T13:52:04.559Z"
+      "zaktualizowano": "2026-12-03T18:27:16.802Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-03T13:52:04.559Z",
+      "zaktualizowano": "2026-12-03T18:27:16.802Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-03T13:52:04.559Z",
+      "zaktualizowano": "2026-12-03T18:27:16.802Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-03T13:52:04.559Z",
-    "pzts": "2026-12-03T13:52:04.559Z"
+    "szts": "2026-12-03T18:27:16.802Z",
+    "pzts": "2026-12-03T18:27:16.802Z"
   },
   "zrodla": {
     "szts": "ok",
