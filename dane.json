@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-03T21:35:36.382Z",
+  "wygenerowano": "2026-12-05T03:40:30.954Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -69,7 +69,7 @@
       "nazwa": "KTS Gliwice · amatorzy",
       "liga": "2. Śląska Liga Amatorów",
       "tryb": "ŚZTS · automat",
-      "stan": "3. miejsce · 8 pkt",
+      "stan": "4. miejsce · 8 pkt",
       "url": "https://ligi.slzts.pl/liga/18/144/",
       "tabela": "18/144",
       "wiersz": "KTS Gliwice"
@@ -90,9 +90,9 @@
         {
           "pozycja": 2,
           "nazwa": "MKS Skarbek Tarnowskie Góry",
-          "mecze": 10,
-          "punkty": 18,
-          "stosunek": "71:29"
+          "mecze": 11,
+          "punkty": 20,
+          "stosunek": "80:30"
         },
         {
           "pozycja": 3,
@@ -118,9 +118,9 @@
         {
           "pozycja": 6,
           "nazwa": "KS Naprzód II Borucin",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 15,
-          "stosunek": "65:35"
+          "stosunek": "66:44"
         },
         {
           "pozycja": 7,
@@ -131,17 +131,17 @@
         },
         {
           "pozycja": 8,
+          "nazwa": "KTS Olimpijczyk Zawiercie",
+          "mecze": 10,
+          "punkty": 12,
+          "stosunek": "59:41"
+        },
+        {
+          "pozycja": 9,
           "nazwa": "LZS Chespa Żywocice",
           "mecze": 10,
           "punkty": 11,
           "stosunek": "50:50"
-        },
-        {
-          "pozycja": 9,
-          "nazwa": "KTS Olimpijczyk Zawiercie",
-          "mecze": 9,
-          "punkty": 10,
-          "stosunek": "50:40"
         },
         {
           "pozycja": 10,
@@ -152,24 +152,24 @@
         },
         {
           "pozycja": 11,
+          "nazwa": "MKS II Czechowice Dziedzice",
+          "mecze": 11,
+          "punkty": 6,
+          "stosunek": "48:62"
+        },
+        {
+          "pozycja": 12,
           "nazwa": "MKS Skarbek II Tarnowskie Góry",
           "mecze": 11,
           "punkty": 6,
           "stosunek": "44:66"
         },
         {
-          "pozycja": 12,
-          "nazwa": "MKS II Czechowice Dziedzice",
-          "mecze": 10,
-          "punkty": 5,
-          "stosunek": "43:57"
-        },
-        {
           "pozycja": 13,
           "nazwa": "LUKS Węgierska Górka",
-          "mecze": 10,
-          "punkty": 4,
-          "stosunek": "29:71"
+          "mecze": 11,
+          "punkty": 5,
+          "stosunek": "34:76"
         },
         {
           "pozycja": 14,
@@ -188,12 +188,12 @@
         {
           "pozycja": 16,
           "nazwa": "LUKS GK Logistics Bodzanów",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 0,
-          "stosunek": "12:88"
+          "stosunek": "13:97"
         }
       ],
-      "zaktualizowano": "2026-12-03T21:35:36.382Z"
+      "zaktualizowano": "2026-12-05T03:40:30.954Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-03T21:35:36.382Z"
+      "zaktualizowano": "2026-12-05T03:40:30.954Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "21:69"
         }
       ],
-      "zaktualizowano": "2026-12-03T21:35:36.382Z"
+      "zaktualizowano": "2026-12-05T03:40:30.954Z"
     },
     {
       "klucz": "18/144",
@@ -433,23 +433,23 @@
         {
           "pozycja": 2,
           "nazwa": "LKS Strażak II Mikołów",
-          "mecze": 6,
-          "punkty": 10,
-          "stosunek": "35:25"
+          "mecze": 7,
+          "punkty": 11,
+          "stosunek": "40:30"
         },
         {
           "pozycja": 3,
+          "nazwa": "UKS Wolej Solver II Ruda Śląska",
+          "mecze": 7,
+          "punkty": 8,
+          "stosunek": "38:32"
+        },
+        {
+          "pozycja": 4,
           "nazwa": "KTS Gliwice",
           "mecze": 7,
           "punkty": 8,
           "stosunek": "33:37"
-        },
-        {
-          "pozycja": 4,
-          "nazwa": "UKS Wolej Solver II Ruda Śląska",
-          "mecze": 6,
-          "punkty": 7,
-          "stosunek": "33:27"
         },
         {
           "pozycja": 5,
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-03T21:35:36.382Z"
+      "zaktualizowano": "2026-12-05T03:40:30.954Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-03T21:35:36.382Z",
+      "zaktualizowano": "2026-12-05T03:40:30.954Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-03T21:35:36.382Z",
+      "zaktualizowano": "2026-12-05T03:40:30.954Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -1917,16 +1917,16 @@
     {
       "zespol": "KTS II",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/136/1480/kts-ii-gliwice/",
-      "zaktualizowano": "2026-11-28T23:44:50.198Z",
+      "zaktualizowano": "2026-12-05T03:40:30.954Z",
       "zawodnicy": [
         {
           "nazwisko": "Bartosz Kwodawski",
           "licencja": "01592",
           "narodowosc": "Polska",
           "rok": 1980,
-          "zwyciestwa": 15,
+          "zwyciestwa": 17,
           "porazki": 3,
-          "punkty": "45:9",
+          "punkty": "51:9",
           "skutecznosc": null
         },
         {
@@ -1934,9 +1934,9 @@
           "licencja": "01593",
           "narodowosc": "Polska",
           "rok": 1981,
-          "zwyciestwa": 11,
+          "zwyciestwa": 13,
           "porazki": 7,
-          "punkty": "29:21",
+          "punkty": "35:21",
           "skutecznosc": null
         },
         {
@@ -1944,9 +1944,9 @@
           "licencja": "01594",
           "narodowosc": "Polska",
           "rok": 1978,
-          "zwyciestwa": 8,
-          "porazki": 10,
-          "punkty": "16:20",
+          "zwyciestwa": 9,
+          "porazki": 11,
+          "punkty": "18:22",
           "skutecznosc": null
         },
         {
@@ -1954,9 +1954,9 @@
           "licencja": "01595",
           "narodowosc": "Polska",
           "rok": 1981,
-          "zwyciestwa": 6,
+          "zwyciestwa": 8,
           "porazki": 8,
-          "punkty": "12:16",
+          "punkty": "16:16",
           "skutecznosc": null
         },
         {
@@ -2091,16 +2091,16 @@
     {
       "zespol": "KTS IV",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/138/1518/kts-iv-gliwice/",
-      "zaktualizowano": "2026-11-26T00:30:01.209Z",
+      "zaktualizowano": "2026-12-05T03:40:30.954Z",
       "zawodnicy": [
         {
           "nazwisko": "Krzysztof Piwowarski",
           "licencja": "08893",
           "narodowosc": "Polska",
           "rok": 1979,
-          "zwyciestwa": 12,
+          "zwyciestwa": 14,
           "porazki": 6,
-          "punkty": "12:6",
+          "punkty": "14:6",
           "skutecznosc": null
         },
         {
@@ -2108,9 +2108,19 @@
           "licencja": "08898",
           "narodowosc": "Polska",
           "rok": 1968,
-          "zwyciestwa": 10,
+          "zwyciestwa": 12,
           "porazki": 8,
-          "punkty": "10:8",
+          "punkty": "12:8",
+          "skutecznosc": null
+        },
+        {
+          "nazwisko": "Paweł Stefanów",
+          "licencja": "08897",
+          "narodowosc": "Polska",
+          "rok": 1975,
+          "zwyciestwa": 11,
+          "porazki": 5,
+          "punkty": "11:5",
           "skutecznosc": null
         },
         {
@@ -2124,23 +2134,13 @@
           "skutecznosc": null
         },
         {
-          "nazwisko": "Paweł Stefanów",
-          "licencja": "08897",
-          "narodowosc": "Polska",
-          "rok": 1975,
-          "zwyciestwa": 10,
-          "porazki": 4,
-          "punkty": "10:4",
-          "skutecznosc": null
-        },
-        {
           "nazwisko": "Jarosław Kozłowski",
           "licencja": "08887",
           "narodowosc": "Polska",
           "rok": 1975,
-          "zwyciestwa": 2,
-          "porazki": 5,
-          "punkty": "2:5",
+          "zwyciestwa": 3,
+          "porazki": 6,
+          "punkty": "3:6",
           "skutecznosc": null
         },
         {
@@ -2178,16 +2178,16 @@
     {
       "zespol": "KTS V",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/142/1557/kts-v-gliwice/",
-      "zaktualizowano": "2026-11-23T20:19:00.098Z",
+      "zaktualizowano": "2026-12-05T03:40:30.954Z",
       "zawodnicy": [
         {
           "nazwisko": "Grzegorz Machał",
           "licencja": "08890",
           "narodowosc": "Polska",
           "rok": 1982,
-          "zwyciestwa": 10,
+          "zwyciestwa": 12,
           "porazki": 3,
-          "punkty": "10:3",
+          "punkty": "12:3",
           "skutecznosc": null
         },
         {
@@ -2195,9 +2195,9 @@
           "licencja": "08895",
           "narodowosc": "Polska",
           "rok": 1976,
-          "zwyciestwa": 9,
+          "zwyciestwa": 11,
           "porazki": 5,
-          "punkty": "9:5",
+          "punkty": "11:5",
           "skutecznosc": null
         },
         {
@@ -2205,9 +2205,9 @@
           "licencja": "11330",
           "narodowosc": "Polska",
           "rok": 2007,
-          "zwyciestwa": 6,
+          "zwyciestwa": 8,
           "porazki": 8,
-          "punkty": "6:8",
+          "punkty": "8:8",
           "skutecznosc": null
         },
         {
@@ -2235,9 +2235,9 @@
           "licencja": "07756",
           "narodowosc": "Polska",
           "rok": 2011,
-          "zwyciestwa": 1,
-          "porazki": 4,
-          "punkty": "1:4",
+          "zwyciestwa": 2,
+          "porazki": 5,
+          "punkty": "2:5",
           "skutecznosc": null
         },
         {
@@ -2255,7 +2255,7 @@
     {
       "zespol": "KTS VI",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/142/1564/kts-vi-gliwice/",
-      "zaktualizowano": "2026-11-28T23:44:50.198Z",
+      "zaktualizowano": "2026-12-05T03:40:30.954Z",
       "zawodnicy": [
         {
           "nazwisko": "Wojciech Wieczorek",
@@ -2263,8 +2263,8 @@
           "narodowosc": "Polska",
           "rok": 2013,
           "zwyciestwa": 8,
-          "porazki": 8,
-          "punkty": "8:8",
+          "porazki": 10,
+          "punkty": "8:10",
           "skutecznosc": null
         },
         {
@@ -2273,8 +2273,18 @@
           "narodowosc": "Polska",
           "rok": 2005,
           "zwyciestwa": 4,
-          "porazki": 12,
-          "punkty": "4:12",
+          "porazki": 14,
+          "punkty": "4:14",
+          "skutecznosc": null
+        },
+        {
+          "nazwisko": "Marcin Jaskulski",
+          "licencja": "08886",
+          "narodowosc": "Polska",
+          "rok": 1979,
+          "zwyciestwa": 2,
+          "porazki": 16,
+          "punkty": "2:16",
           "skutecznosc": null
         },
         {
@@ -2283,8 +2293,8 @@
           "narodowosc": "Polska",
           "rok": 1966,
           "zwyciestwa": 2,
-          "porazki": 4,
-          "punkty": "2:4",
+          "porazki": 6,
+          "punkty": "2:6",
           "skutecznosc": null
         },
         {
@@ -2295,16 +2305,6 @@
           "zwyciestwa": 2,
           "porazki": 4,
           "punkty": "2:4",
-          "skutecznosc": null
-        },
-        {
-          "nazwisko": "Marcin Jaskulski",
-          "licencja": "08886",
-          "narodowosc": "Polska",
-          "rok": 1979,
-          "zwyciestwa": 1,
-          "porazki": 15,
-          "punkty": "1:15",
           "skutecznosc": null
         },
         {
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-03T21:35:36.382Z",
-    "pzts": "2026-12-03T21:35:36.382Z"
+    "szts": "2026-12-05T03:40:30.954Z",
+    "pzts": "2026-12-05T03:40:30.954Z"
   },
   "zrodla": {
     "szts": "ok",
