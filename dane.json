@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-05T03:40:30.954Z",
+  "wygenerowano": "2026-12-05T13:28:13.402Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:97"
         }
       ],
-      "zaktualizowano": "2026-12-05T03:40:30.954Z"
+      "zaktualizowano": "2026-12-05T13:28:13.402Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-05T03:40:30.954Z"
+      "zaktualizowano": "2026-12-05T13:28:13.402Z"
     },
     {
       "klucz": "18/142",
@@ -348,24 +348,24 @@
         },
         {
           "pozycja": 5,
+          "nazwa": "ULKS Ruch Pniów",
+          "mecze": 9,
+          "punkty": 12,
+          "stosunek": "60:30"
+        },
+        {
+          "pozycja": 6,
           "nazwa": "STS I Żernica",
           "mecze": 8,
           "punkty": 11,
           "stosunek": "52:28"
         },
         {
-          "pozycja": 6,
+          "pozycja": 7,
           "nazwa": "LKS Młodość Rudno",
           "mecze": 9,
           "punkty": 11,
           "stosunek": "47:43"
-        },
-        {
-          "pozycja": 7,
-          "nazwa": "ULKS Ruch Pniów",
-          "mecze": 8,
-          "punkty": 10,
-          "stosunek": "51:29"
         },
         {
           "pozycja": 8,
@@ -377,9 +377,9 @@
         {
           "pozycja": 9,
           "nazwa": "KTS KA Krokus VII Gliwice",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 10,
-          "stosunek": "40:30"
+          "stosunek": "41:39"
         },
         {
           "pozycja": 10,
@@ -417,7 +417,7 @@
           "stosunek": "21:69"
         }
       ],
-      "zaktualizowano": "2026-12-05T03:40:30.954Z"
+      "zaktualizowano": "2026-12-05T13:28:13.402Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-05T03:40:30.954Z"
+      "zaktualizowano": "2026-12-05T13:28:13.402Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-05T03:40:30.954Z",
+      "zaktualizowano": "2026-12-05T13:28:13.402Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1339,8 +1339,8 @@
       "kolejka": 9,
       "gospodarz": "KTS KA Krokus VII Gliwice",
       "gosc": "ULKS Ruch Pniów",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "1:9",
+      "rozegrany": true,
       "liga": "4. Liga Mężczyzn · gr. IV",
       "zespoly": [
         "KA Krokus VII"
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-05T03:40:30.954Z",
+      "zaktualizowano": "2026-12-05T13:28:13.402Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-05T03:40:30.954Z",
-    "pzts": "2026-12-05T03:40:30.954Z"
+    "szts": "2026-12-05T13:28:13.402Z",
+    "pzts": "2026-12-05T13:28:13.402Z"
   },
   "zrodla": {
     "szts": "ok",
