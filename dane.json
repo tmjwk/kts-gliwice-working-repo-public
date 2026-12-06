@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-05T13:28:13.402Z",
+  "wygenerowano": "2026-12-06T03:18:35.378Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -152,24 +152,24 @@
         },
         {
           "pozycja": 11,
-          "nazwa": "MKS II Czechowice Dziedzice",
-          "mecze": 11,
-          "punkty": 6,
-          "stosunek": "48:62"
-        },
-        {
-          "pozycja": 12,
           "nazwa": "MKS Skarbek II Tarnowskie Góry",
           "mecze": 11,
           "punkty": 6,
           "stosunek": "44:66"
         },
         {
-          "pozycja": 13,
+          "pozycja": 12,
           "nazwa": "LUKS Węgierska Górka",
           "mecze": 11,
+          "punkty": 6,
+          "stosunek": "39:71"
+        },
+        {
+          "pozycja": 13,
+          "nazwa": "MKS II Czechowice Dziedzice",
+          "mecze": 11,
           "punkty": 5,
-          "stosunek": "34:76"
+          "stosunek": "43:67"
         },
         {
           "pozycja": 14,
@@ -193,7 +193,7 @@
           "stosunek": "13:97"
         }
       ],
-      "zaktualizowano": "2026-12-05T13:28:13.402Z"
+      "zaktualizowano": "2026-12-06T03:18:35.378Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-05T13:28:13.402Z"
+      "zaktualizowano": "2026-12-06T03:18:35.378Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "21:69"
         }
       ],
-      "zaktualizowano": "2026-12-05T13:28:13.402Z"
+      "zaktualizowano": "2026-12-06T03:18:35.378Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-05T13:28:13.402Z"
+      "zaktualizowano": "2026-12-06T03:18:35.378Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-05T13:28:13.402Z",
+      "zaktualizowano": "2026-12-06T03:18:35.378Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-05T13:28:13.402Z",
+      "zaktualizowano": "2026-12-06T03:18:35.378Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-05T13:28:13.402Z",
-    "pzts": "2026-12-05T13:28:13.402Z"
+    "szts": "2026-12-06T03:18:35.378Z",
+    "pzts": "2026-12-06T03:18:35.378Z"
   },
   "zrodla": {
     "szts": "ok",
