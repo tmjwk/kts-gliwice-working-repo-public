@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-06T03:18:35.378Z",
+  "wygenerowano": "2026-12-07T03:35:55.384Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:97"
         }
       ],
-      "zaktualizowano": "2026-12-06T03:18:35.378Z"
+      "zaktualizowano": "2026-12-07T03:35:55.384Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-06T03:18:35.378Z"
+      "zaktualizowano": "2026-12-07T03:35:55.384Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "21:69"
         }
       ],
-      "zaktualizowano": "2026-12-06T03:18:35.378Z"
+      "zaktualizowano": "2026-12-07T03:35:55.384Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-06T03:18:35.378Z"
+      "zaktualizowano": "2026-12-07T03:35:55.384Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-06T03:18:35.378Z",
+      "zaktualizowano": "2026-12-07T03:35:55.384Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-06T03:18:35.378Z",
+      "zaktualizowano": "2026-12-07T03:35:55.384Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2332,16 +2332,16 @@
     {
       "zespol": "KA Krokus VII",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/142/1558/kts-ka-krokus-vii-gliwice/",
-      "zaktualizowano": "2026-11-21T18:13:50.228Z",
+      "zaktualizowano": "2026-12-07T03:35:55.384Z",
       "zawodnicy": [
         {
           "nazwisko": "Andrzej Żamojda",
           "licencja": "11334",
           "narodowosc": "Polska",
           "rok": 1962,
-          "zwyciestwa": 11,
-          "porazki": 3,
-          "punkty": "11:3",
+          "zwyciestwa": 12,
+          "porazki": 4,
+          "punkty": "12:4",
           "skutecznosc": null
         },
         {
@@ -2360,8 +2360,8 @@
           "narodowosc": "Polska",
           "rok": 1973,
           "zwyciestwa": 8,
-          "porazki": 6,
-          "punkty": "8:6",
+          "porazki": 8,
+          "punkty": "8:8",
           "skutecznosc": null
         },
         {
@@ -2370,8 +2370,8 @@
           "narodowosc": "Polska",
           "rok": 1960,
           "zwyciestwa": 2,
-          "porazki": 8,
-          "punkty": "2:8",
+          "porazki": 10,
+          "punkty": "2:10",
           "skutecznosc": null
         },
         {
@@ -2380,8 +2380,8 @@
           "narodowosc": "Polska",
           "rok": 1971,
           "zwyciestwa": 1,
-          "porazki": 3,
-          "punkty": "1:3",
+          "porazki": 5,
+          "punkty": "1:5",
           "skutecznosc": null
         },
         {
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-06T03:18:35.378Z",
-    "pzts": "2026-12-06T03:18:35.378Z"
+    "szts": "2026-12-07T03:35:55.384Z",
+    "pzts": "2026-12-07T03:35:55.384Z"
   },
   "zrodla": {
     "szts": "ok",
