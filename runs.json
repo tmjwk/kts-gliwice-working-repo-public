@@ -1,23 +1,7 @@
 {
-  "wygenerowano": "2026-12-08T16:35:29.675Z",
+  "wygenerowano": "2026-12-08T18:44:04.515Z",
   "przechowuje": 50,
   "runs": [
-    {
-      "start": "2026-12-03T04:51:30.037Z",
-      "czasS": 2,
-      "szts": "ok",
-      "pzts": "ok",
-      "zmieniono": true,
-      "zmiany": "przesunięte terminy (ŚZTS): 2026-12-04→2026-12-17 GUKS Byczyna–KTS III Gliwice · tabele: 18/136, 18/138, 18/142 · stan drużyn",
-      "blad": null,
-      "retry": null,
-      "skladyOdczyt": "2026-12-03T04:51:30.040Z",
-      "most": {
-        "kanal": "most-nowy",
-        "sloty": [],
-        "kanalSzts": "most"
-      }
-    },
     {
       "start": "2026-12-03T13:52:04.556Z",
       "czasS": 2,
@@ -796,6 +780,22 @@
       "blad": null,
       "retry": null,
       "skladyOdczyt": "2026-12-08T16:35:27.112Z",
+      "most": {
+        "kanal": "most-nowy",
+        "sloty": [],
+        "kanalSzts": "most"
+      }
+    },
+    {
+      "start": "2026-12-08T18:44:01.972Z",
+      "czasS": 3,
+      "szts": "ok",
+      "pzts": "ok",
+      "zmieniono": false,
+      "zmiany": "bez zmian",
+      "blad": null,
+      "retry": null,
+      "skladyOdczyt": "2026-12-08T18:44:01.975Z",
       "most": {
         "kanal": "most-nowy",
         "sloty": [],
