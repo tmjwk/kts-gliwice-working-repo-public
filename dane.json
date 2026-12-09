@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-08T05:08:56.171Z",
+  "wygenerowano": "2026-12-09T02:06:15.028Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -69,7 +69,7 @@
       "nazwa": "KTS Gliwice · amatorzy",
       "liga": "2. Śląska Liga Amatorów",
       "tryb": "ŚZTS · automat",
-      "stan": "3. miejsce · 10 pkt",
+      "stan": "4. miejsce · 10 pkt",
       "url": "https://ligi.slzts.pl/liga/18/144/",
       "tabela": "18/144",
       "wiersz": "KTS Gliwice"
@@ -193,7 +193,7 @@
           "stosunek": "13:97"
         }
       ],
-      "zaktualizowano": "2026-12-08T05:08:56.171Z"
+      "zaktualizowano": "2026-12-09T02:06:15.028Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-08T05:08:56.171Z"
+      "zaktualizowano": "2026-12-09T02:06:15.028Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "21:69"
         }
       ],
-      "zaktualizowano": "2026-12-08T05:08:56.171Z"
+      "zaktualizowano": "2026-12-09T02:06:15.028Z"
     },
     {
       "klucz": "18/144",
@@ -439,17 +439,17 @@
         },
         {
           "pozycja": 3,
+          "nazwa": "UKS Wolej Solver II Ruda Śląska",
+          "mecze": 8,
+          "punkty": 10,
+          "stosunek": "44:36"
+        },
+        {
+          "pozycja": 4,
           "nazwa": "KTS Gliwice",
           "mecze": 8,
           "punkty": 10,
           "stosunek": "40:40"
-        },
-        {
-          "pozycja": 4,
-          "nazwa": "UKS Wolej Solver II Ruda Śląska",
-          "mecze": 7,
-          "punkty": 8,
-          "stosunek": "38:32"
         },
         {
           "pozycja": 5,
@@ -468,9 +468,9 @@
         {
           "pozycja": 7,
           "nazwa": "UKS Huragan I Sosnowiec",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 6,
-          "stosunek": "30:40"
+          "stosunek": "34:46"
         },
         {
           "pozycja": 8,
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-08T05:08:56.171Z"
+      "zaktualizowano": "2026-12-09T02:06:15.028Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-08T05:08:56.171Z",
+      "zaktualizowano": "2026-12-09T02:06:15.028Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1361,6 +1361,19 @@
     },
     {
       "dataMeczu": "2026-12-09",
+      "godzina": "19:00",
+      "kolejka": 10,
+      "gospodarz": "ATS Ligota Łabędzka",
+      "gosc": "KTS VI Gliwice",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "4. Liga Mężczyzn · gr. IV",
+      "zespoly": [
+        "KTS VI"
+      ]
+    },
+    {
+      "dataMeczu": "2026-12-09",
       "godzina": "17:30",
       "kolejka": 10,
       "gospodarz": "STS II Żernica",
@@ -1422,19 +1435,6 @@
       "liga": "3. Liga Mężczyzn · gr. II",
       "zespoly": [
         "KTS IV"
-      ]
-    },
-    {
-      "dataMeczu": "2026-12-11",
-      "godzina": "19:00",
-      "kolejka": 10,
-      "gospodarz": "ATS Ligota Łabędzka",
-      "gosc": "KTS VI Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
-      "liga": "4. Liga Mężczyzn · gr. IV",
-      "zespoly": [
-        "KTS VI"
       ]
     },
     {
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-08T05:08:56.171Z",
+      "zaktualizowano": "2026-12-09T02:06:15.028Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2409,7 +2409,7 @@
     {
       "zespol": "KTS Gliwice · amatorzy",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/144/1582/kts-gliwice/",
-      "zaktualizowano": "2026-11-27T04:18:57.698Z",
+      "zaktualizowano": "2026-12-09T02:06:15.028Z",
       "zawodnicy": [
         {
           "nazwisko": "Krzysztof Piwowarski",
@@ -2426,9 +2426,29 @@
           "licencja": null,
           "narodowosc": "Polska",
           "rok": 1975,
-          "zwyciestwa": 6,
+          "zwyciestwa": 9,
           "porazki": 1,
-          "punkty": "6:1",
+          "punkty": "9:1",
+          "skutecznosc": null
+        },
+        {
+          "nazwisko": "Zdzisław Domeradzki",
+          "licencja": null,
+          "narodowosc": "Polska",
+          "rok": null,
+          "zwyciestwa": 6,
+          "porazki": 18,
+          "punkty": "6:18",
+          "skutecznosc": null
+        },
+        {
+          "nazwisko": "Grzegorz Machał",
+          "licencja": null,
+          "narodowosc": "Polska",
+          "rok": 1982,
+          "zwyciestwa": 4,
+          "porazki": 8,
+          "punkty": "4:8",
           "skutecznosc": null
         },
         {
@@ -2439,26 +2459,6 @@
           "zwyciestwa": 4,
           "porazki": 0,
           "punkty": "4:0",
-          "skutecznosc": null
-        },
-        {
-          "nazwisko": "Zdzisław Domeradzki",
-          "licencja": null,
-          "narodowosc": "Polska",
-          "rok": null,
-          "zwyciestwa": 4,
-          "porazki": 17,
-          "punkty": "4:17",
-          "skutecznosc": null
-        },
-        {
-          "nazwisko": "Grzegorz Machał",
-          "licencja": null,
-          "narodowosc": "Polska",
-          "rok": 1982,
-          "zwyciestwa": 3,
-          "porazki": 6,
-          "punkty": "3:6",
           "skutecznosc": null
         },
         {
@@ -2492,20 +2492,20 @@
           "skutecznosc": null
         },
         {
-          "nazwisko": "Adam Pasiński",
+          "nazwisko": "Mirosław Sokołowski",
           "licencja": null,
           "narodowosc": "Polska",
-          "rok": 1975,
+          "rok": 1976,
           "zwyciestwa": 0,
           "porazki": 0,
           "punkty": "0:0",
           "skutecznosc": null
         },
         {
-          "nazwisko": "Mirosław Sokołowski",
+          "nazwisko": "Adam Pasiński",
           "licencja": null,
           "narodowosc": "Polska",
-          "rok": 1976,
+          "rok": 1975,
           "zwyciestwa": 0,
           "porazki": 0,
           "punkty": "0:0",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-08T05:08:56.171Z",
-    "pzts": "2026-12-08T05:08:56.171Z"
+    "szts": "2026-12-09T02:06:15.028Z",
+    "pzts": "2026-12-09T02:06:15.028Z"
   },
   "zrodla": {
     "szts": "ok",
