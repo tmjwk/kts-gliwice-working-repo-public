@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-09T02:06:15.028Z",
+  "wygenerowano": "2026-12-09T21:18:36.607Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -42,7 +42,7 @@
       "nazwa": "KTS V",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "8. miejsce · 10 pkt",
+      "stan": "9. miejsce · 10 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS V Gliwice"
@@ -51,7 +51,7 @@
       "nazwa": "KTS VI",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "12. miejsce · 2 pkt",
+      "stan": "13. miejsce · 2 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS VI Gliwice"
@@ -60,7 +60,7 @@
       "nazwa": "KA Krokus VII",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "9. miejsce · 10 pkt",
+      "stan": "7. miejsce · 12 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS KA Krokus VII Gliwice"
@@ -193,7 +193,7 @@
           "stosunek": "13:97"
         }
       ],
-      "zaktualizowano": "2026-12-09T02:06:15.028Z"
+      "zaktualizowano": "2026-12-09T21:18:36.607Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-09T02:06:15.028Z"
+      "zaktualizowano": "2026-12-09T21:18:36.607Z"
     },
     {
       "klucz": "18/142",
@@ -321,65 +321,65 @@
         {
           "pozycja": 1,
           "nazwa": "ATS Ligota Łabędzka",
-          "mecze": 9,
-          "punkty": 16,
-          "stosunek": "64:26"
+          "mecze": 10,
+          "punkty": 18,
+          "stosunek": "74:26"
         },
         {
           "pozycja": 2,
+          "nazwa": "LKS Strażak II Mikołów",
+          "mecze": 9,
+          "punkty": 14,
+          "stosunek": "65:25"
+        },
+        {
+          "pozycja": 3,
           "nazwa": "LKS Naprzód Świbie",
           "mecze": 9,
           "punkty": 13,
           "stosunek": "64:26"
         },
         {
-          "pozycja": 3,
+          "pozycja": 4,
           "nazwa": "ULKS Tajfun Ligota Łabędzka",
           "mecze": 9,
           "punkty": 13,
           "stosunek": "53:37"
         },
         {
-          "pozycja": 4,
-          "nazwa": "LKS Strażak II Mikołów",
-          "mecze": 8,
-          "punkty": 12,
-          "stosunek": "58:22"
+          "pozycja": 5,
+          "nazwa": "LKS Młodość Rudno",
+          "mecze": 10,
+          "punkty": 13,
+          "stosunek": "53:47"
         },
         {
-          "pozycja": 5,
+          "pozycja": 6,
           "nazwa": "ULKS Ruch Pniów",
           "mecze": 9,
           "punkty": 12,
           "stosunek": "60:30"
         },
         {
-          "pozycja": 6,
-          "nazwa": "STS I Żernica",
-          "mecze": 8,
-          "punkty": 11,
-          "stosunek": "52:28"
-        },
-        {
           "pozycja": 7,
-          "nazwa": "LKS Młodość Rudno",
+          "nazwa": "KTS KA Krokus VII Gliwice",
           "mecze": 9,
-          "punkty": 11,
-          "stosunek": "47:43"
+          "punkty": 12,
+          "stosunek": "50:40"
         },
         {
           "pozycja": 8,
+          "nazwa": "STS I Żernica",
+          "mecze": 9,
+          "punkty": 11,
+          "stosunek": "55:35"
+        },
+        {
+          "pozycja": 9,
           "nazwa": "KTS V Gliwice",
           "mecze": 8,
           "punkty": 10,
           "stosunek": "46:34"
-        },
-        {
-          "pozycja": 9,
-          "nazwa": "KTS KA Krokus VII Gliwice",
-          "mecze": 8,
-          "punkty": 10,
-          "stosunek": "41:39"
         },
         {
           "pozycja": 10,
@@ -391,33 +391,33 @@
         {
           "pozycja": 11,
           "nazwa": "LKS Strażak III Mikołów",
-          "mecze": 9,
+          "mecze": 10,
           "punkty": 4,
-          "stosunek": "32:58"
+          "stosunek": "36:64"
         },
         {
           "pozycja": 12,
-          "nazwa": "KTS VI Gliwice",
-          "mecze": 9,
-          "punkty": 2,
-          "stosunek": "22:68"
-        },
-        {
-          "pozycja": 13,
           "nazwa": "ULKS Pławniowice",
           "mecze": 9,
           "punkty": 2,
           "stosunek": "19:71"
         },
         {
+          "pozycja": 13,
+          "nazwa": "KTS VI Gliwice",
+          "mecze": 10,
+          "punkty": 2,
+          "stosunek": "22:78"
+        },
+        {
           "pozycja": 14,
           "nazwa": "STS II Żernica",
-          "mecze": 9,
+          "mecze": 10,
           "punkty": 1,
-          "stosunek": "21:69"
+          "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-09T02:06:15.028Z"
+      "zaktualizowano": "2026-12-09T21:18:36.607Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-09T02:06:15.028Z"
+      "zaktualizowano": "2026-12-09T21:18:36.607Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-09T02:06:15.028Z",
+      "zaktualizowano": "2026-12-09T21:18:36.607Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1365,8 +1365,8 @@
       "kolejka": 10,
       "gospodarz": "ATS Ligota Łabędzka",
       "gosc": "KTS VI Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "10:0",
+      "rozegrany": true,
       "liga": "4. Liga Mężczyzn · gr. IV",
       "zespoly": [
         "KTS VI"
@@ -1378,8 +1378,8 @@
       "kolejka": 10,
       "gospodarz": "STS II Żernica",
       "gosc": "KTS KA Krokus VII Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "1:9",
+      "rozegrany": true,
       "liga": "4. Liga Mężczyzn · gr. IV",
       "zespoly": [
         "KA Krokus VII"
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-09T02:06:15.028Z",
+      "zaktualizowano": "2026-12-09T21:18:36.607Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2255,7 +2255,7 @@
     {
       "zespol": "KTS VI",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/142/1564/kts-vi-gliwice/",
-      "zaktualizowano": "2026-12-05T03:40:30.954Z",
+      "zaktualizowano": "2026-12-09T21:18:36.607Z",
       "zawodnicy": [
         {
           "nazwisko": "Wojciech Wieczorek",
@@ -2263,8 +2263,8 @@
           "narodowosc": "Polska",
           "rok": 2013,
           "zwyciestwa": 8,
-          "porazki": 10,
-          "punkty": "8:10",
+          "porazki": 12,
+          "punkty": "8:12",
           "skutecznosc": null
         },
         {
@@ -2273,8 +2273,8 @@
           "narodowosc": "Polska",
           "rok": 2005,
           "zwyciestwa": 4,
-          "porazki": 14,
-          "punkty": "4:14",
+          "porazki": 16,
+          "punkty": "4:16",
           "skutecznosc": null
         },
         {
@@ -2283,8 +2283,8 @@
           "narodowosc": "Polska",
           "rok": 1979,
           "zwyciestwa": 2,
-          "porazki": 16,
-          "punkty": "2:16",
+          "porazki": 17,
+          "punkty": "2:17",
           "skutecznosc": null
         },
         {
@@ -2303,8 +2303,8 @@
           "narodowosc": "Polska",
           "rok": 1987,
           "zwyciestwa": 2,
-          "porazki": 4,
-          "punkty": "2:4",
+          "porazki": 6,
+          "punkty": "2:6",
           "skutecznosc": null
         },
         {
@@ -2323,8 +2323,8 @@
           "narodowosc": "Polska",
           "rok": 2009,
           "zwyciestwa": 0,
-          "porazki": 0,
-          "punkty": "0:0",
+          "porazki": 1,
+          "punkty": "0:1",
           "skutecznosc": null
         }
       ]
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-09T02:06:15.028Z",
-    "pzts": "2026-12-09T02:06:15.028Z"
+    "szts": "2026-12-09T21:18:36.607Z",
+    "pzts": "2026-12-09T21:18:36.607Z"
   },
   "zrodla": {
     "szts": "ok",
