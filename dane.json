@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-09T21:18:36.607Z",
+  "wygenerowano": "2026-12-10T06:26:06.838Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -33,7 +33,7 @@
       "nazwa": "KTS IV",
       "liga": "3. Liga Mężczyzn · gr. II",
       "tryb": "ŚZTS · automat",
-      "stan": "3. miejsce · 15 pkt",
+      "stan": "5. miejsce · 15 pkt",
       "url": "https://ligi.slzts.pl/liga/18/138/",
       "tabela": "18/138",
       "wiersz": "KTS IV Gliwice"
@@ -193,7 +193,7 @@
           "stosunek": "13:97"
         }
       ],
-      "zaktualizowano": "2026-12-09T21:18:36.607Z"
+      "zaktualizowano": "2026-12-10T06:26:06.838Z"
     },
     {
       "klucz": "18/138",
@@ -202,9 +202,9 @@
         {
           "pozycja": 1,
           "nazwa": "UKS Huragan Sosnowiec",
-          "mecze": 10,
-          "punkty": 18,
-          "stosunek": "69:31"
+          "mecze": 11,
+          "punkty": 20,
+          "stosunek": "75:35"
         },
         {
           "pozycja": 2,
@@ -215,24 +215,24 @@
         },
         {
           "pozycja": 3,
+          "nazwa": "UKS Feniks Pyskowice",
+          "mecze": 11,
+          "punkty": 16,
+          "stosunek": "77:33"
+        },
+        {
+          "pozycja": 4,
+          "nazwa": "MKS Skarbek III Tarnowskie Góry",
+          "mecze": 11,
+          "punkty": 16,
+          "stosunek": "70:40"
+        },
+        {
+          "pozycja": 5,
           "nazwa": "KTS IV Gliwice",
           "mecze": 10,
           "punkty": 15,
           "stosunek": "62:38"
-        },
-        {
-          "pozycja": 4,
-          "nazwa": "UKS Feniks Pyskowice",
-          "mecze": 10,
-          "punkty": 14,
-          "stosunek": "69:31"
-        },
-        {
-          "pozycja": 5,
-          "nazwa": "MKS Skarbek III Tarnowskie Góry",
-          "mecze": 10,
-          "punkty": 14,
-          "stosunek": "63:37"
         },
         {
           "pozycja": 6,
@@ -244,9 +244,9 @@
         {
           "pozycja": 7,
           "nazwa": "KU AZS UJD Częstochowa",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 11,
-          "stosunek": "54:46"
+          "stosunek": "56:54"
         },
         {
           "pozycja": 8,
@@ -258,9 +258,9 @@
         {
           "pozycja": 9,
           "nazwa": "AKS Mikołów",
-          "mecze": 10,
-          "punkty": 9,
-          "stosunek": "45:55"
+          "mecze": 11,
+          "punkty": 11,
+          "stosunek": "51:59"
         },
         {
           "pozycja": 10,
@@ -286,23 +286,23 @@
         {
           "pozycja": 13,
           "nazwa": "TTS Polonia II Bytom",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 7,
-          "stosunek": "36:64"
+          "stosunek": "40:70"
         },
         {
           "pozycja": 14,
           "nazwa": "MKS Siemianowiczanka Siemianowice Śl.",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 6,
-          "stosunek": "40:60"
+          "stosunek": "43:67"
         },
         {
           "pozycja": 15,
           "nazwa": "MUKSTS Czerwionka Leszczyny",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 4,
-          "stosunek": "43:57"
+          "stosunek": "47:63"
         },
         {
           "pozycja": 16,
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-09T21:18:36.607Z"
+      "zaktualizowano": "2026-12-10T06:26:06.838Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-09T21:18:36.607Z"
+      "zaktualizowano": "2026-12-10T06:26:06.838Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-09T21:18:36.607Z"
+      "zaktualizowano": "2026-12-10T06:26:06.838Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-09T21:18:36.607Z",
+      "zaktualizowano": "2026-12-10T06:26:06.838Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1402,19 +1402,6 @@
       "dataMeczu": "2026-12-11",
       "godzina": "19:00",
       "kolejka": 12,
-      "gospodarz": "LZS Chespa Żywocice",
-      "gosc": "KTS II Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
-      "liga": "2. Liga Mężczyzn",
-      "zespoly": [
-        "KTS II"
-      ]
-    },
-    {
-      "dataMeczu": "2026-12-11",
-      "godzina": "19:00",
-      "kolejka": 12,
       "gospodarz": "KTS III Gliwice",
       "gosc": "KS Mysław Mysłowice",
       "wynik": "-:-",
@@ -1578,6 +1565,19 @@
       "liga": "4. Liga Mężczyzn · gr. IV",
       "zespoly": [
         "KTS VI"
+      ]
+    },
+    {
+      "dataMeczu": "2027-01-21",
+      "godzina": "19:00",
+      "kolejka": 12,
+      "gospodarz": "LZS Chespa Żywocice",
+      "gosc": "KTS II Gliwice",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "2. Liga Mężczyzn",
+      "zespoly": [
+        "KTS II"
       ]
     },
     {
@@ -1830,7 +1830,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-09T21:18:36.607Z",
+      "zaktualizowano": "2026-12-10T06:26:06.838Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2515,8 +2515,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-09T21:18:36.607Z",
-    "pzts": "2026-12-09T21:18:36.607Z"
+    "szts": "2026-12-10T06:26:06.838Z",
+    "pzts": "2026-12-10T06:26:06.838Z"
   },
   "zrodla": {
     "szts": "ok",
