@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-11T04:47:00.862Z",
+  "wygenerowano": "2026-12-11T21:53:40.255Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -33,7 +33,7 @@
       "nazwa": "KTS IV",
       "liga": "3. Liga Mężczyzn · gr. II",
       "tryb": "ŚZTS · automat",
-      "stan": "6. miejsce · 15 pkt",
+      "stan": "2. miejsce · 17 pkt",
       "url": "https://ligi.slzts.pl/liga/18/138/",
       "tabela": "18/138",
       "wiersz": "KTS IV Gliwice"
@@ -132,37 +132,37 @@
         {
           "pozycja": 8,
           "nazwa": "KTS Olimpijczyk Zawiercie",
-          "mecze": 10,
-          "punkty": 12,
-          "stosunek": "59:41"
+          "mecze": 11,
+          "punkty": 13,
+          "stosunek": "64:46"
         },
         {
           "pozycja": 9,
+          "nazwa": "MKS Tajfun Kuźnia Raciborska",
+          "mecze": 12,
+          "punkty": 11,
+          "stosunek": "63:57"
+        },
+        {
+          "pozycja": 10,
           "nazwa": "LZS Chespa Żywocice",
           "mecze": 10,
           "punkty": 11,
           "stosunek": "50:50"
         },
         {
-          "pozycja": 10,
-          "nazwa": "MKS Tajfun Kuźnia Raciborska",
-          "mecze": 11,
-          "punkty": 10,
-          "stosunek": "58:52"
-        },
-        {
           "pozycja": 11,
           "nazwa": "MKS Skarbek II Tarnowskie Góry",
-          "mecze": 11,
-          "punkty": 6,
-          "stosunek": "44:66"
+          "mecze": 12,
+          "punkty": 8,
+          "stosunek": "50:70"
         },
         {
           "pozycja": 12,
           "nazwa": "LUKS Węgierska Górka",
-          "mecze": 11,
+          "mecze": 12,
           "punkty": 6,
-          "stosunek": "39:71"
+          "stosunek": "43:77"
         },
         {
           "pozycja": 13,
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-11T04:47:00.862Z"
+      "zaktualizowano": "2026-12-11T21:53:40.255Z"
     },
     {
       "klucz": "18/138",
@@ -208,38 +208,38 @@
         },
         {
           "pozycja": 2,
+          "nazwa": "KTS IV Gliwice",
+          "mecze": 11,
+          "punkty": 17,
+          "stosunek": "71:39"
+        },
+        {
+          "pozycja": 3,
           "nazwa": "LKS Strażak Mikołów",
           "mecze": 11,
           "punkty": 16,
           "stosunek": "78:32"
         },
         {
-          "pozycja": 3,
+          "pozycja": 4,
           "nazwa": "UKS Feniks Pyskowice",
           "mecze": 11,
           "punkty": 16,
           "stosunek": "77:33"
         },
         {
-          "pozycja": 4,
+          "pozycja": 5,
           "nazwa": "MKS Skarbek III Tarnowskie Góry",
           "mecze": 11,
           "punkty": 16,
           "stosunek": "70:40"
         },
         {
-          "pozycja": 5,
+          "pozycja": 6,
           "nazwa": "KS Mysław II Mysłowice",
           "mecze": 11,
           "punkty": 16,
           "stosunek": "69:41"
-        },
-        {
-          "pozycja": 6,
-          "nazwa": "KTS IV Gliwice",
-          "mecze": 10,
-          "punkty": 15,
-          "stosunek": "62:38"
         },
         {
           "pozycja": 7,
@@ -279,9 +279,9 @@
         {
           "pozycja": 12,
           "nazwa": "UKS Dąbrowiak Dąbrowa Górnicza",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 7,
-          "stosunek": "41:59"
+          "stosunek": "42:68"
         },
         {
           "pozycja": 13,
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-11T04:47:00.862Z"
+      "zaktualizowano": "2026-12-11T21:53:40.255Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-11T04:47:00.862Z"
+      "zaktualizowano": "2026-12-11T21:53:40.255Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-11T04:47:00.862Z"
+      "zaktualizowano": "2026-12-11T21:53:40.255Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-11T04:47:00.862Z",
+      "zaktualizowano": "2026-12-11T21:53:40.255Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1417,8 +1417,8 @@
       "kolejka": 11,
       "gospodarz": "UKS Dąbrowiak Dąbrowa Górnicza",
       "gosc": "KTS IV Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "1:9",
+      "rozegrany": true,
       "liga": "3. Liga Mężczyzn · gr. II",
       "zespoly": [
         "KTS IV"
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-11T04:47:00.862Z",
+      "zaktualizowano": "2026-12-11T21:53:40.255Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2528,8 +2528,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-11T04:47:00.862Z",
-    "pzts": "2026-12-11T04:47:00.862Z"
+    "szts": "2026-12-11T21:53:40.255Z",
+    "pzts": "2026-12-11T21:53:40.255Z"
   },
   "zrodla": {
     "szts": "ok",
