@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-11T21:53:40.255Z",
+  "wygenerowano": "2026-12-11T23:42:38.780Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -82,17 +82,17 @@
       "wiersze": [
         {
           "pozycja": 1,
-          "nazwa": "LITS Meble Anders Żywiec",
-          "mecze": 11,
-          "punkty": 20,
-          "stosunek": "83:27"
+          "nazwa": "MKS Skarbek Tarnowskie Góry",
+          "mecze": 12,
+          "punkty": 22,
+          "stosunek": "86:34"
         },
         {
           "pozycja": 2,
-          "nazwa": "MKS Skarbek Tarnowskie Góry",
-          "mecze": 11,
+          "nazwa": "LITS Meble Anders Żywiec",
+          "mecze": 12,
           "punkty": 20,
-          "stosunek": "80:30"
+          "stosunek": "87:33"
         },
         {
           "pozycja": 3,
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-11T21:53:40.255Z"
+      "zaktualizowano": "2026-12-11T23:42:38.780Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-11T21:53:40.255Z"
+      "zaktualizowano": "2026-12-11T23:42:38.780Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-11T21:53:40.255Z"
+      "zaktualizowano": "2026-12-11T23:42:38.780Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-11T21:53:40.255Z"
+      "zaktualizowano": "2026-12-11T23:42:38.780Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-11T21:53:40.255Z",
+      "zaktualizowano": "2026-12-11T23:42:38.780Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-11T21:53:40.255Z",
+      "zaktualizowano": "2026-12-11T23:42:38.780Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2528,8 +2528,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-11T21:53:40.255Z",
-    "pzts": "2026-12-11T21:53:40.255Z"
+    "szts": "2026-12-11T23:42:38.780Z",
+    "pzts": "2026-12-11T23:42:38.780Z"
   },
   "zrodla": {
     "szts": "ok",
