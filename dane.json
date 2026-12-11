@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-10T06:26:06.838Z",
+  "wygenerowano": "2026-12-11T04:47:00.862Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -33,7 +33,7 @@
       "nazwa": "KTS IV",
       "liga": "3. Liga Mężczyzn · gr. II",
       "tryb": "ŚZTS · automat",
-      "stan": "5. miejsce · 15 pkt",
+      "stan": "6. miejsce · 15 pkt",
       "url": "https://ligi.slzts.pl/liga/18/138/",
       "tabela": "18/138",
       "wiersz": "KTS IV Gliwice"
@@ -42,7 +42,7 @@
       "nazwa": "KTS V",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "9. miejsce · 10 pkt",
+      "stan": "9. miejsce · 11 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS V Gliwice"
@@ -97,30 +97,30 @@
         {
           "pozycja": 3,
           "nazwa": "MKS Czechowice Dziedzice",
-          "mecze": 10,
-          "punkty": 16,
-          "stosunek": "67:33"
+          "mecze": 11,
+          "punkty": 18,
+          "stosunek": "73:37"
         },
         {
           "pozycja": 4,
+          "nazwa": "MUKS Jedynka Pszów",
+          "mecze": 12,
+          "punkty": 17,
+          "stosunek": "85:35"
+        },
+        {
+          "pozycja": 5,
           "nazwa": "KS Mysław Mysłowice",
           "mecze": 11,
           "punkty": 16,
           "stosunek": "67:43"
         },
         {
-          "pozycja": 5,
-          "nazwa": "MUKS Jedynka Pszów",
-          "mecze": 11,
-          "punkty": 15,
-          "stosunek": "75:35"
-        },
-        {
           "pozycja": 6,
           "nazwa": "KS Naprzód II Borucin",
-          "mecze": 11,
+          "mecze": 12,
           "punkty": 15,
-          "stosunek": "66:44"
+          "stosunek": "70:50"
         },
         {
           "pozycja": 7,
@@ -188,12 +188,12 @@
         {
           "pozycja": 16,
           "nazwa": "LUKS GK Logistics Bodzanów",
-          "mecze": 11,
+          "mecze": 12,
           "punkty": 0,
-          "stosunek": "13:97"
+          "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-10T06:26:06.838Z"
+      "zaktualizowano": "2026-12-11T04:47:00.862Z"
     },
     {
       "klucz": "18/138",
@@ -229,17 +229,17 @@
         },
         {
           "pozycja": 5,
+          "nazwa": "KS Mysław II Mysłowice",
+          "mecze": 11,
+          "punkty": 16,
+          "stosunek": "69:41"
+        },
+        {
+          "pozycja": 6,
           "nazwa": "KTS IV Gliwice",
           "mecze": 10,
           "punkty": 15,
           "stosunek": "62:38"
-        },
-        {
-          "pozycja": 6,
-          "nazwa": "KS Mysław II Mysłowice",
-          "mecze": 10,
-          "punkty": 14,
-          "stosunek": "60:40"
         },
         {
           "pozycja": 7,
@@ -264,17 +264,17 @@
         },
         {
           "pozycja": 10,
-          "nazwa": "KS Unia Kalety",
-          "mecze": 10,
-          "punkty": 8,
-          "stosunek": "42:58"
-        },
-        {
-          "pozycja": 11,
           "nazwa": "GLKS Lot Konopiska",
           "mecze": 10,
           "punkty": 8,
           "stosunek": "39:61"
+        },
+        {
+          "pozycja": 11,
+          "nazwa": "KS Unia Kalety",
+          "mecze": 11,
+          "punkty": 8,
+          "stosunek": "43:67"
         },
         {
           "pozycja": 12,
@@ -312,7 +312,7 @@
           "stosunek": "14:86"
         }
       ],
-      "zaktualizowano": "2026-12-10T06:26:06.838Z"
+      "zaktualizowano": "2026-12-11T04:47:00.862Z"
     },
     {
       "klucz": "18/142",
@@ -334,31 +334,31 @@
         },
         {
           "pozycja": 3,
-          "nazwa": "LKS Naprzód Świbie",
-          "mecze": 9,
-          "punkty": 13,
-          "stosunek": "64:26"
+          "nazwa": "ULKS Ruch Pniów",
+          "mecze": 10,
+          "punkty": 14,
+          "stosunek": "66:34"
         },
         {
           "pozycja": 4,
           "nazwa": "ULKS Tajfun Ligota Łabędzka",
-          "mecze": 9,
-          "punkty": 13,
-          "stosunek": "53:37"
+          "mecze": 10,
+          "punkty": 14,
+          "stosunek": "58:42"
         },
         {
           "pozycja": 5,
+          "nazwa": "LKS Naprzód Świbie",
+          "mecze": 10,
+          "punkty": 13,
+          "stosunek": "68:32"
+        },
+        {
+          "pozycja": 6,
           "nazwa": "LKS Młodość Rudno",
           "mecze": 10,
           "punkty": 13,
           "stosunek": "53:47"
-        },
-        {
-          "pozycja": 6,
-          "nazwa": "ULKS Ruch Pniów",
-          "mecze": 9,
-          "punkty": 12,
-          "stosunek": "60:30"
         },
         {
           "pozycja": 7,
@@ -377,9 +377,9 @@
         {
           "pozycja": 9,
           "nazwa": "KTS V Gliwice",
-          "mecze": 8,
-          "punkty": 10,
-          "stosunek": "46:34"
+          "mecze": 9,
+          "punkty": 11,
+          "stosunek": "51:39"
         },
         {
           "pozycja": 10,
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-10T06:26:06.838Z"
+      "zaktualizowano": "2026-12-11T04:47:00.862Z"
     },
     {
       "klucz": "18/144",
@@ -426,9 +426,9 @@
         {
           "pozycja": 1,
           "nazwa": "Bartek II Siemianowice",
-          "mecze": 7,
-          "punkty": 12,
-          "stosunek": "51:19"
+          "mecze": 8,
+          "punkty": 14,
+          "stosunek": "61:19"
         },
         {
           "pozycja": 2,
@@ -475,9 +475,9 @@
         {
           "pozycja": 8,
           "nazwa": "Speed Team 43 Stolarzowice",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 5,
-          "stosunek": "32:38"
+          "stosunek": "32:48"
         },
         {
           "pozycja": 9,
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-10T06:26:06.838Z"
+      "zaktualizowano": "2026-12-11T04:47:00.862Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-10T06:26:06.838Z",
+      "zaktualizowano": "2026-12-11T04:47:00.862Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1391,8 +1391,8 @@
       "kolejka": 10,
       "gospodarz": "KTS V Gliwice",
       "gosc": "ULKS Tajfun Ligota Łabędzka",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "5:5",
+      "rozegrany": true,
       "liga": "4. Liga Mężczyzn · gr. IV",
       "zespoly": [
         "KTS V"
@@ -1487,6 +1487,19 @@
       "liga": "3. Liga Mężczyzn · gr. II",
       "zespoly": [
         "KTS IV"
+      ]
+    },
+    {
+      "dataMeczu": "2026-12-17",
+      "godzina": "19:00",
+      "kolejka": 8,
+      "gospodarz": "KTS V Gliwice",
+      "gosc": "LKS Strażak II Mikołów",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "4. Liga Mężczyzn · gr. IV",
+      "zespoly": [
+        "KTS V"
       ]
     },
     {
@@ -1830,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-10T06:26:06.838Z",
+      "zaktualizowano": "2026-12-11T04:47:00.862Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2332,16 +2345,16 @@
     {
       "zespol": "KA Krokus VII",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/142/1558/kts-ka-krokus-vii-gliwice/",
-      "zaktualizowano": "2026-12-07T03:35:55.384Z",
+      "zaktualizowano": "2026-12-11T04:47:00.862Z",
       "zawodnicy": [
         {
           "nazwisko": "Andrzej Żamojda",
           "licencja": "11334",
           "narodowosc": "Polska",
           "rok": 1962,
-          "zwyciestwa": 12,
+          "zwyciestwa": 14,
           "porazki": 4,
-          "punkty": "12:4",
+          "punkty": "14:4",
           "skutecznosc": null
         },
         {
@@ -2349,9 +2362,9 @@
           "licencja": "11324",
           "narodowosc": "Polska",
           "rok": 1986,
-          "zwyciestwa": 10,
+          "zwyciestwa": 12,
           "porazki": 4,
-          "punkty": "10:4",
+          "punkty": "12:4",
           "skutecznosc": null
         },
         {
@@ -2359,9 +2372,9 @@
           "licencja": "11331",
           "narodowosc": "Polska",
           "rok": 1973,
-          "zwyciestwa": 8,
+          "zwyciestwa": 10,
           "porazki": 8,
-          "punkty": "8:8",
+          "punkty": "10:8",
           "skutecznosc": null
         },
         {
@@ -2379,9 +2392,9 @@
           "licencja": "11326",
           "narodowosc": "Polska",
           "rok": 1971,
-          "zwyciestwa": 1,
-          "porazki": 5,
-          "punkty": "1:5",
+          "zwyciestwa": 2,
+          "porazki": 6,
+          "punkty": "2:6",
           "skutecznosc": null
         },
         {
@@ -2515,8 +2528,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-10T06:26:06.838Z",
-    "pzts": "2026-12-10T06:26:06.838Z"
+    "szts": "2026-12-11T04:47:00.862Z",
+    "pzts": "2026-12-11T04:47:00.862Z"
   },
   "zrodla": {
     "szts": "ok",
