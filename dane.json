@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-11T23:42:38.780Z",
+  "wygenerowano": "2026-12-12T04:31:25.567Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-11T23:42:38.780Z"
+      "zaktualizowano": "2026-12-12T04:31:25.567Z"
     },
     {
       "klucz": "18/138",
@@ -265,9 +265,9 @@
         {
           "pozycja": 10,
           "nazwa": "GLKS Lot Konopiska",
-          "mecze": 10,
-          "punkty": 8,
-          "stosunek": "39:61"
+          "mecze": 11,
+          "punkty": 10,
+          "stosunek": "47:63"
         },
         {
           "pozycja": 11,
@@ -307,12 +307,12 @@
         {
           "pozycja": 16,
           "nazwa": "LKS Ciężkowianka Jaworzno",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 0,
-          "stosunek": "14:86"
+          "stosunek": "16:94"
         }
       ],
-      "zaktualizowano": "2026-12-11T23:42:38.780Z"
+      "zaktualizowano": "2026-12-12T04:31:25.567Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-11T23:42:38.780Z"
+      "zaktualizowano": "2026-12-12T04:31:25.567Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-11T23:42:38.780Z"
+      "zaktualizowano": "2026-12-12T04:31:25.567Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-11T23:42:38.780Z",
+      "zaktualizowano": "2026-12-12T04:31:25.567Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-11T23:42:38.780Z",
+      "zaktualizowano": "2026-12-12T04:31:25.567Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2037,7 +2037,7 @@
     {
       "zespol": "KTS III",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/136/1481/kts-iii-gliwice/",
-      "zaktualizowano": "2026-11-21T18:13:50.228Z",
+      "zaktualizowano": "2026-12-12T04:31:25.567Z",
       "zawodnicy": [
         {
           "nazwisko": "Michał Rosiek",
@@ -2080,13 +2080,13 @@
           "skutecznosc": null
         },
         {
-          "nazwisko": "Robert Bukowski",
-          "licencja": "08884",
+          "nazwisko": "Adam Makselon",
+          "licencja": "08891",
           "narodowosc": "Polska",
-          "rok": 1992,
+          "rok": 1972,
           "zwyciestwa": 0,
-          "porazki": 6,
-          "punkty": "0:12",
+          "porazki": 0,
+          "punkty": "0:0",
           "skutecznosc": null
         },
         {
@@ -2098,22 +2098,32 @@
           "porazki": 2,
           "punkty": "0:4",
           "skutecznosc": null
+        },
+        {
+          "nazwisko": "Robert Bukowski",
+          "licencja": "08884",
+          "narodowosc": "Polska",
+          "rok": 1992,
+          "zwyciestwa": 0,
+          "porazki": 6,
+          "punkty": "0:12",
+          "skutecznosc": null
         }
       ]
     },
     {
       "zespol": "KTS IV",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/138/1518/kts-iv-gliwice/",
-      "zaktualizowano": "2026-12-05T03:40:30.954Z",
+      "zaktualizowano": "2026-12-12T04:31:25.567Z",
       "zawodnicy": [
         {
           "nazwisko": "Krzysztof Piwowarski",
           "licencja": "08893",
           "narodowosc": "Polska",
           "rok": 1979,
-          "zwyciestwa": 14,
+          "zwyciestwa": 16,
           "porazki": 6,
-          "punkty": "14:6",
+          "punkty": "16:6",
           "skutecznosc": null
         },
         {
@@ -2121,9 +2131,9 @@
           "licencja": "08898",
           "narodowosc": "Polska",
           "rok": 1968,
-          "zwyciestwa": 12,
+          "zwyciestwa": 14,
           "porazki": 8,
-          "punkty": "12:8",
+          "punkty": "14:8",
           "skutecznosc": null
         },
         {
@@ -2131,9 +2141,9 @@
           "licencja": "08897",
           "narodowosc": "Polska",
           "rok": 1975,
-          "zwyciestwa": 11,
-          "porazki": 5,
-          "punkty": "11:5",
+          "zwyciestwa": 12,
+          "porazki": 6,
+          "punkty": "12:6",
           "skutecznosc": null
         },
         {
@@ -2151,9 +2161,9 @@
           "licencja": "08887",
           "narodowosc": "Polska",
           "rok": 1975,
-          "zwyciestwa": 3,
+          "zwyciestwa": 5,
           "porazki": 6,
-          "punkty": "3:6",
+          "punkty": "5:6",
           "skutecznosc": null
         },
         {
@@ -2191,16 +2201,16 @@
     {
       "zespol": "KTS V",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/142/1557/kts-v-gliwice/",
-      "zaktualizowano": "2026-12-05T03:40:30.954Z",
+      "zaktualizowano": "2026-12-12T04:31:25.567Z",
       "zawodnicy": [
         {
           "nazwisko": "Grzegorz Machał",
           "licencja": "08890",
           "narodowosc": "Polska",
           "rok": 1982,
-          "zwyciestwa": 12,
+          "zwyciestwa": 14,
           "porazki": 3,
-          "punkty": "12:3",
+          "punkty": "14:3",
           "skutecznosc": null
         },
         {
@@ -2208,9 +2218,9 @@
           "licencja": "08895",
           "narodowosc": "Polska",
           "rok": 1976,
-          "zwyciestwa": 11,
-          "porazki": 5,
-          "punkty": "11:5",
+          "zwyciestwa": 12,
+          "porazki": 6,
+          "punkty": "12:6",
           "skutecznosc": null
         },
         {
@@ -2218,9 +2228,9 @@
           "licencja": "11330",
           "narodowosc": "Polska",
           "rok": 2007,
-          "zwyciestwa": 8,
-          "porazki": 8,
-          "punkty": "8:8",
+          "zwyciestwa": 9,
+          "porazki": 9,
+          "punkty": "9:9",
           "skutecznosc": null
         },
         {
@@ -2234,6 +2244,16 @@
           "skutecznosc": null
         },
         {
+          "nazwisko": "Marcin Machał",
+          "licencja": "07756",
+          "narodowosc": "Polska",
+          "rok": 2011,
+          "zwyciestwa": 3,
+          "porazki": 6,
+          "punkty": "3:6",
+          "skutecznosc": null
+        },
+        {
           "nazwisko": "Piotr Łagowski",
           "licencja": "08889",
           "narodowosc": "Polska",
@@ -2241,16 +2261,6 @@
           "zwyciestwa": 2,
           "porazki": 0,
           "punkty": "2:0",
-          "skutecznosc": null
-        },
-        {
-          "nazwisko": "Marcin Machał",
-          "licencja": "07756",
-          "narodowosc": "Polska",
-          "rok": 2011,
-          "zwyciestwa": 2,
-          "porazki": 5,
-          "punkty": "2:5",
           "skutecznosc": null
         },
         {
@@ -2528,8 +2538,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-11T23:42:38.780Z",
-    "pzts": "2026-12-11T23:42:38.780Z"
+    "szts": "2026-12-12T04:31:25.567Z",
+    "pzts": "2026-12-12T04:31:25.567Z"
   },
   "zrodla": {
     "szts": "ok",
