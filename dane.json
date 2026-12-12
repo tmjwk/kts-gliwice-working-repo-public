@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-12T04:31:25.567Z",
+  "wygenerowano": "2026-12-12T08:25:21.372Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -103,17 +103,17 @@
         },
         {
           "pozycja": 4,
+          "nazwa": "KS Mysław Mysłowice",
+          "mecze": 12,
+          "punkty": 18,
+          "stosunek": "77:43"
+        },
+        {
+          "pozycja": 5,
           "nazwa": "MUKS Jedynka Pszów",
           "mecze": 12,
           "punkty": 17,
           "stosunek": "85:35"
-        },
-        {
-          "pozycja": 5,
-          "nazwa": "KS Mysław Mysłowice",
-          "mecze": 11,
-          "punkty": 16,
-          "stosunek": "67:43"
         },
         {
           "pozycja": 6,
@@ -181,9 +181,9 @@
         {
           "pozycja": 15,
           "nazwa": "KTS III Gliwice",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 2,
-          "stosunek": "18:82"
+          "stosunek": "18:92"
         },
         {
           "pozycja": 16,
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-12T04:31:25.567Z"
+      "zaktualizowano": "2026-12-12T08:25:21.372Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "16:94"
         }
       ],
-      "zaktualizowano": "2026-12-12T04:31:25.567Z"
+      "zaktualizowano": "2026-12-12T08:25:21.372Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-12T04:31:25.567Z"
+      "zaktualizowano": "2026-12-12T08:25:21.372Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-12T04:31:25.567Z"
+      "zaktualizowano": "2026-12-12T08:25:21.372Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-12T04:31:25.567Z",
+      "zaktualizowano": "2026-12-12T08:25:21.372Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1404,8 +1404,8 @@
       "kolejka": 12,
       "gospodarz": "KTS III Gliwice",
       "gosc": "KS Mysław Mysłowice",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "0:10",
+      "rozegrany": true,
       "liga": "2. Liga Mężczyzn",
       "zespoly": [
         "KTS III"
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-12T04:31:25.567Z",
+      "zaktualizowano": "2026-12-12T08:25:21.372Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2538,8 +2538,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-12T04:31:25.567Z",
-    "pzts": "2026-12-12T04:31:25.567Z"
+    "szts": "2026-12-12T08:25:21.372Z",
+    "pzts": "2026-12-12T08:25:21.372Z"
   },
   "zrodla": {
     "szts": "ok",
