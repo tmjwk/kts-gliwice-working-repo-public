@@ -1,5 +1,5 @@
 {
-  "wersja": "1.38.1",
-  "data": "2026-11-24T19:10:00Z",
-  "opis": "Porządki — usunięty baner i sekcja ankiety wersji testowej."
+  "wersja": "1.38.2",
+  "data": "2026-12-13T22:10:00Z",
+  "opis": "KTS TV: archiwum transmisji — 7 VOD-ów 1LM 2026/27 (zasiew + merge po videoId), tv.js trzyma ostatni niepusty stan; przepięczenie PZTS na most 1NQw (usunięty stary most i r.jina)"
 }
