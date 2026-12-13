@@ -11,8 +11,7 @@
  *  - PZTS (1. liga, KTS Gliwice I): pzts.pl jest za Cloudflare — runner
  *    Actions nie odczyta go bezpośrednio. Kolejność prób (v2.1, 13.12.2026
  *    — usunięcie starego mostu formułowego i czytnika r.jina.ai):
- *    a) zmienna PZTS_MECZE (JSON z wklejki ręcznej — najwyższy priorytet,
- *       backup gdyby nowy most zawiózł),
+ * *       backup gdyby nowy most zawiózł — USUNIĘTE v2.2),
  *    b) MOST KTS→SLZTS (gviz CSV; Apps Script v1.7.x, arkusz publiczny
  *       1NQw…): zakładka „PZTS 1LM” — tabela Z–R–P + terminarz + skład
  *       ze Skutecznością; strażnik świeżości na Puls (tyka co 15 min),
@@ -31,11 +30,10 @@
  *    tabele, terminarze, mecze, stany i składy w jednym odczycie, z Puls
  *    jako strażnikiem świeżości (Zarządca tyka co 15 min). Scraping
  *    bezpośredni (ten plik, v1.x) zostaje fallbackiem 1:1 — włączenie
- *    jednym env: KANAL_SZTS=scrape (albo „shadow” = scraping publikuje,
  *    most tylko porównywany — diff w runs.json).
  *  - PZTS: przed starym mostem formułowym wchodzi ten sam nowy most
  *    (zakładka „PZTS 1LM”: tabela Z–R–P + terminarz + skład ze
- *    Skutecznością z „Zawodników”). Kolejność: wklejka PZTS_MECZE →
+ *    Skutecznością z „Zawodników”). Kolejność: wklejka (usunięta v2.2) →
  *    NOWY most → stary most (formuły) → czytnik jina → zachowano.
  *  - Okres obserwacji: do meczu PZTS 1LM z 27.11.2026 (kryterium końca
  *    testu — dane z tego meczu mają przyjść na stronę nową metodą).
@@ -78,31 +76,18 @@
  *   tylko ZESPOLY (nazwa karty i NAZWA ligi do wyświetlenia — most zna
  *   URL-e, nie nazwy) oraz ewentualnie LIGI_SZTS w szts-core.ts (ŚZTS nie
  *   ma własnej sondy).
+ 
+ * v2.2 (13.12, Task 231): STARY KANAŁ ŚZTS USUNIĘTY — scraping
+ * liga.slzts.pl (blok 1b), tryby scrape/shadow (KANAL_SZTS), wklejka
+ * ręczna PZTS_MECZE i raport korekt/retry: ŚZTS czyta WYŁĄCZNIE most
+ * „Most KTS do SLZTS-PZTS GS” (gviz), PZTS wyłącznie jego zakładkę
+ * „PZTS 1LM”; awaria każdego = „zachowano” (dane przytrzymane).
+ * Decyzja właściciela z 13.12 (kontynuacja 50/50 z Tasku 228).
  */
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import {
-  LIGI_SZTS,
-  dopasujZespoly,
-  meczeZespolu,
-  parsujTabele,
-  parsujTerminarz,
-  pobierzHtml,
-  parsujSklad,
-  parsujLinkiDruzyn,
-  pobierzHtmlDruzyny,
-  type ZawodnikSkladu,
-  STATYSTYKI_POBIERANIA,
-  KOREKTY_ZASTOSOWANE,
-  type MeczLigi,
-} from "./szts-core";
-import {
-  czytajMostSzts,
-  czytajMostPzts,
-  mapujNaDaneSzts,
-  porownajZMostem,
-  type MapaMostu,
-} from "./most-szts";
+import { LIGI_SZTS, type MeczLigi, type ZawodnikSkladu } from "./szts-core";
+import { czytajMostSzts, czytajMostPzts, mapujNaDaneSzts } from "./most-szts";
 
 // ====== KONFIGURACJA SEZONU 2026/27 (edytuj przy nowym sezonie) ======
 const SEZON = "2026/27";
@@ -133,7 +118,6 @@ const WYJSCIE = process.env.DANE_WYJSCIE ?? "dane.json";
 // shadow  — publikuje scraping, most tylko porównywany (diff w runs.json);
 // scrape  — wymusza stary kanał (plan awaryjny: jedna zmienna, zero kodu).
 // Domyślnie „most” — okres obserwacji nowej metody (do meczu PZTS 27.11).
-const KANAL_SZTS = (process.env.KANAL_SZTS ?? "most").toLowerCase();
 
 // ====== Dziennik przebiegów (runs.json) — panel „Automat: ✓/✗" na stronie ======
 const RUNY_WYJSCIE = process.env.RUNY_WYJSCIE ?? "runs.json";
@@ -148,14 +132,12 @@ interface WpisRunu {
   pzts: StanPzts;
   zmieniono: boolean; // czy dane.json został zapisany (realna zmiana danych)
   zmiany: string; // „bez zmian" / „+2 wyniki (ŚZTS)" / „—"
-  blad: string | null; // treść błędu, gdy szts === "blad"
-  retry?: string | null; // v1.6.1: użycie ponowień, np. „ŚZTS: sukces po 2. próbie (18/138)"
+  blad: string | null; // treść błędu, gdy szts === "blad" // v1.6.1: użycie ponowień, np. „ŚZTS: sukces po 2. próbie (18/138)"
   // v1.7.5 (Task 94, „sprytny kod”): jawny stan korekt godzin w ŻYWYM
   // odczycie — "data gospodarz–gość: źródło X → korekta Y" albo
   // "źródło przejęło Y — wpis można zdjąć". Pole opcjonalne: wpis
   // bez korekt (mapa pusta / meczów brak) go pomija — runs.json
   // pozostaje wstecznie zgodny z dotychczasowym frontem.
-  korekty?: string[];
   /** v1.9: moment ostatniego ODŚWIEŻENIA składów ŚZTS (zegar TTL —
    *  runs.json zapisywany przy każdym przebiegu, więc zegar przetrzyma
    *  nawet przebieg bez commita dane.json). null = jeszcze nie czytano. */
@@ -264,27 +246,19 @@ interface WierszTabeliPzts {
   punkty: number;
 }
 
-// v1.8: stan mostu dla runs.json (wpis.most — wstecznie zgodne, pole opcjonalne)
-let MOST_KANAL: string = "brak"; // most-nowy | recznie | zachowano | brak (v2.1: most/czytnik usunięte)
-// v2.1: MOST_UWAGA zostaje — blok shadow ŚZTS raportuje w niej diff;
-// MOST_SLOTY wygasły ze starym mostem (Skan!I2:I5 nie istnieje).
-let MOST_UWAGA: string | undefined;
-// v2.0: kanał ŚZTS faktycznie użyty w tym runie + mapa mostu dla trybu shadow
-let KANAL_SZTS_UZYTY = "scrape"; // most | scrape | „most→scrape” | shadow
-let MOST_SHADOW: MapaMostu | null = null;
+// v2.2: kanał ŚZTS — WYŁĄCZNIE most arkuszowy (stary kanał scrapingowy
+// liga.slzts.pl i tryby scrape/shadow USUNIĘTE po 50/50 przebiegów bez
+// użycia; awaria mostu = „zachowano”, jak PZTS). Stan dla runs.json:
+let KANAL_SZTS_UZYTY = "most"; // most | zachowano (awaria, dane przytrzymane)
+let MOST_KANAL: string = "brak"; // most-nowy | zachowano | brak (v2.2: recznie/wklejka usunięte)
 // v1.9: zegar TTL składów (modułowo — widoczny też w wrapperze błędów;
 // ustawiany w main() po ≥1 udanym odczycie składu)
 let SKLADY_ODCZYT_TS: string | null = null;
 
-function opiszMost(): { kanal: string; uwaga?: string; kanalSzts?: string } {
-  // v2.1: sloty wygasły ze starym mostem; uwaga zostaje (shadow ŚZTS).
-  // Panel (app.js) czyta kanal/kanalSzts — kształt runs.json zachowany.
-  const o: { kanal: string; uwaga?: string; kanalSzts?: string } = {
-    kanal: MOST_KANAL,
-    kanalSzts: KANAL_SZTS_UZYTY,
-  };
-  if (MOST_UWAGA) o.uwaga = MOST_UWAGA;
-  return o;
+function opiszMost(): { kanal: string; kanalSzts?: string } {
+  // v2.2: uwaga usunięta (shadow nie istnieje). Panel (app.js) czyta
+  // kanal/kanalSzts z ETYKIETAMI_SZTS — kształt runs.json zachowany.
+  return { kanal: MOST_KANAL, kanalSzts: KANAL_SZTS_UZYTY };
 }
 
 /** Krótki, ludzki opis różnicy między dwoma stanami danych (do runs.json). */
@@ -394,45 +368,9 @@ type WynikRunu = {
   pzts: StanPzts;
   zmieniono: boolean;
   zmiany: string;
-  blad: string | null; // treść błędu źródła (izolacja: błąd NIE ubija runu)
-  retry: string | null; // opis użycia ponowień („ŚZTS: sukces po 2. próbie…”)
-  korekty: string[]; // v1.7.5: stan korekt godzin (opiszKorekty) — jawnie
+  blad: string | null; // treść błędu źródła (izolacja: błąd NIE ubija runu) // opis użycia ponowień („ŚZTS: sukces po 2. próbie…”)
   skladyOdczyt: string | null; // v1.9: zegar TTL składów (do runs.json)
 };
-
-/** Opis użycia ponowień dla runs.json — pomiar błędów przejściowych w locie. */
-function opiszRetry(): string | null {
-  const czesci: string[] = [];
-  if (STATYSTYKI_POBIERANIA.length > 0) {
-    const klucze = STATYSTYKI_POBIERANIA.map((s) => s.url.match(/\d+\/\d+/)?.[0] ?? s.url);
-    czesci.push(`ŚZTS: sukces po ${STATYSTYKI_POBIERANIA[0].proby}. próbie (${klucze.join(", ")})`);
-  }
-  return czesci.length > 0 ? czesci.join(" · ") : null;
-}
-
-/**
- * Stan korekt godzin po ŻYWYM odczycie (v1.7.5, Task 94) — z rejestru
- * wypełnianego przez parsujTerminarz. Cel: właściciel w dzienniku przebiegów
- * (runs.json) widzi bez zaglądania w kod, czy korekta wiedzy klubowej:
- *  - nadal pracuje („źródło 19:15 → korekta 19:00”) — źródło kłamie,
- *  - stała się zbędna („źródło przejęło 19:00 — wpis można zdjąć”) —
- *    ŚZTS poprawił dane i mapę można oczyścić przy najbliższych porządkach,
- *  - źródło zgłosiło wartość trzecią (np. 19:30) — jawnie wprost, bo
- *    korekta zamaskowałaby ją w danych; tu prawda pozostaje widoczna.
- * Puste gdy mapa pusta lub mecze nieobjęte korektą (pole pomijane we wpisie).
- */
-function opiszKorekty(): string[] {
-  return KOREKTY_ZASTOSOWANE.map((k) => {
-    const kto = `${k.data} ${k.gospodarz}–${k.gosc}`;
-    if (k.zeZrodla === k.korekta) {
-      return `${kto}: źródło przejęło ${k.korekta} — wpis można zdjąć z KOREKTY_GODZIN`;
-    }
-    if (k.zeZrodla === null) {
-      return `${kto}: źródło BEZ godziny — korekta ${k.korekta}`;
-    }
-    return `${kto}: źródło ${k.zeZrodla} → korekta ${k.korekta}`;
-  });
-}
 
 async function main(): Promise<WynikRunu> {
   const teraz = new Date().toISOString();
@@ -479,11 +417,12 @@ async function main(): Promise<WynikRunu> {
   for (const s of staryPlik?.sklady ?? []) skladyStare.set(s.zespol, s);
   const skladyNowe = new Map<string, SkladDruzyny | null>();
 
-  // ===== 1a. v2.0: MOST KTS→SLZTS — kanał główny ŚZTS (nowa metoda) =====
+  // ===== 1a. v2.2: MOST KTS→SLZTS — JEDYNY kanał ŚZTS =====
   // Jeden odczyt gviz (Puls + Drużyny + 4 ligi + Mecze KTS + Zawodnicy)
   // zamiast ~13 zapytań scrapingowych; strażnik świeżości na Puls (Zarządca
-  // tyka co 15 min). Porażka = cichy fallback na 1b (scraping, bez zmian).
-  if (KANAL_SZTS !== "scrape") {
+  // tyka co 15 min). Awaria = „zachowano” (dane przytrzymane z poprzedniego
+  // pliku, jak PZTS) — stary fallback scrapingowy USUNIĘTY (v2.2).
+  {
     try {
       const odczyt = await czytajMostSzts(LIGI_SZTS, { swiezoscMinut: 60 });
       const mapa = mapujNaDaneSzts(
@@ -491,11 +430,7 @@ async function main(): Promise<WynikRunu> {
         ZESPOLY.map((z) => ({ karta: z.nazwa, liga: z.liga, ligaKlucz: z.ligaKlucz })),
         { teraz, stareSklady: skladyStare },
       );
-      if (KANAL_SZTS === "shadow") {
-        MOST_SHADOW = mapa; // publikuje poniższy scraping; diff po jego sukcesie
-        KANAL_SZTS_UZYTY = "shadow";
-        console.log(`ŚZTS (shadow): most przeczytany (${mapa.mecze.length} meczów) — diff po scrapingu`);
-      } else {
+      {
         tabele = mapa.tabele.map((t) => ({ ...t, zaktualizowano: teraz }));
         meczeSzts = mapa.mecze as MeczSzts[];
         stany.clear();
@@ -523,118 +458,19 @@ async function main(): Promise<WynikRunu> {
         );
       }
     } catch (err) {
+      // v2.2: awaria mostu — „zachowano” (jak PZTS). Dane przytrzymane
+      // z poprzedniego pliku (tabele/meczeSzts już zainicjowane starym
+      // plikiem na początku main()); run czerwienieje dalej w wrapperze.
       const msg = err instanceof Error ? err.message : String(err);
-      KANAL_SZTS_UZYTY = "most→scrape";
-      console.warn(
-        `ŚZTS: most arkuszowy niedostępny (${msg}) — ` +
-          (KANAL_SZTS === "shadow"
-            ? "shadow bez porównania"
-            : "fallback na scraping bezpośredni (stary kanał)"),
-      );
+      KANAL_SZTS_UZYTY = "zachowano";
+      sztsBlad = msg;
+      console.warn(`ŚZTS: most arkuszowy niedostępny (${msg}) — dane przytrzymane (zachowano)`);
     }
   }
 
-  // ===== 1b. Scraping bezpośredni — fallback v1.x (kod bez zmian) =====
-  if (KANAL_SZTS_UZYTY !== "most")
-  try {
-    const tabeleNowe: Dane["tabele"] = [];
-    const meczeMap = new Map<string, MeczSzts>();
-    const stanyNowe = new Map<string, string>();
-    // v1.9: wiersz OUR w tabeli per zespół (jawne wiązanie dla frontu)
-    const wierszeNasze = new Map<string, string>();
+  // (v2.2) blok 1b scrapingowy USUNIĘTY — ŚZTS czyta wyłącznie most.
 
-    for (const liga of LIGI_SZTS) {
-      const html = await pobierzHtml(liga.url);
-      const tabela = parsujTabele(html);
-      if (tabela.length === 0) throw new Error(`pusta tabela ${liga.klucz} — zmiana struktury ligi.slzts.pl?`);
-      tabeleNowe.push({ klucz: liga.klucz, nazwa: liga.nazwa, wiersze: tabela, zaktualizowano: teraz });
-
-      const nasi = ZESPOLY.filter((z) => z.ligaKlucz === liga.klucz);
-      if (nasi.length === 0) continue;
-      const pary = dopasujZespoly(
-        nasi.map((z) => z.nazwa),
-        tabela,
-      );
-      const terminarz = parsujTerminarz(html);
-
-      // v1.9: linki do podstron drużyn (sekcja „Tabela ligowa”)
-      const linkiDruzyn = parsujLinkiDruzyn(html);
-
-      for (const { nasza, szts } of pary) {
-        const z = nasi.find((x) => x.nazwa === nasza);
-        const wiersz = tabela.find((t) => t.nazwa === szts);
-        if (z && wiersz) stanyNowe.set(nasza, `${wiersz.pozycja}. miejsce · ${wiersz.punkty} pkt`);
-        wierszeNasze.set(nasza, szts);
-        for (const m of meczeZespolu(terminarz, szts)) {
-          const klucz = `${m.dataMeczu}|${m.gospodarz}|${m.gosc}`;
-          const istniejacy = meczeMap.get(klucz);
-          if (istniejacy) {
-            if (!istniejacy.zespoly.includes(nasza)) istniejacy.zespoly.push(nasza); // derby
-          } else {
-            meczeMap.set(klucz, { ...m, liga: z?.liga ?? liga.nazwa, zespoly: [nasza] });
-          }
-        }
-
-        // v1.9: skład drużyny — TYLKO w oknie odświeżania (zegar TTL w
-        // runs.json, patrz blok konfiguracji wyżej); poza oknem trzymamy
-        // stary wpis 1:1 (bez dotykania zaktualizowano → brak szumu w
-        // dane.json). Awaria podstrony = stare dane lub brak — NIE ubija
-        // runu (składy to dodatek, nie fundament).
-        const starySklad = skladyStare.get(nasza);
-        if (!ODSWIEZ_SKLADY) {
-          skladyNowe.set(nasza, starySklad ?? null);
-          continue;
-        }
-        const urlDruzyny = linkiDruzyn.get(szts);
-        if (!urlDruzyny) {
-          console.warn(`SKŁAD: brak linku podstrony dla „${szts}” w ${liga.klucz} — pomijam`);
-          skladyNowe.set(nasza, starySklad ?? null);
-          continue;
-        }
-        try {
-          const htmlDruzyny = await pobierzHtmlDruzyny(urlDruzyny);
-          const zawodnicy = parsujSklad(htmlDruzyny);
-          if (zawodnicy.length === 0) throw new Error("0 zawodników — zmiana struktury strony drużyny?");
-          skladyNowe.set(nasza, { zespol: nasza, zrodlo: urlDruzyny, zaktualizowano: teraz, zawodnicy });
-          SKLADY_ODCZYT_TS = teraz; // ≥1 sukces = zegar TYKA (totalna awaria
-                                    // zostawia zegar — następna próba w runie)
-          console.log(`SKŁAD ${nasza}: ${zawodnicy.length} zawodników (${urlDruzyny})`);
-        } catch (errSklad) {
-          console.warn(`SKŁAD ${nasza}: odczyt nieudany (${(errSklad as Error).message}) — ${starySklad ? "trzymam stary" : "pomijam"}`);
-          skladyNowe.set(nasza, starySklad ?? null);
-        }
-      }
-      console.log(`${liga.klucz}: tabela ${tabela.length} drużyn, terminarz ${terminarz.length} meczów, dopasowano ${pary.length}/${nasi.length}`);
-    }
-
-    tabele = tabeleNowe;
-    meczeSzts = [...meczeMap.values()];
-    stany.clear();
-    for (const [k, v] of stanyNowe) stany.set(k, v);
-    WIERSZE_NASZE.clear();
-    for (const [k, v] of wierszeNasze) WIERSZE_NASZE.set(k, v);
-    sztsSync = teraz;
-  } catch (err) {
-    sztsBlad = err instanceof Error ? err.message : String(err);
-    if (!staryPlik) throw err; // brak danych do przytrzymania — totalna awaria = fail loud
-    console.warn(`ŚZTS: awaria odczytu (${sztsBlad}) — przytrzymuję dane z poprzedniego pliku`);
-  }
-
-  // ===== 1c. v2.0: shadow — diff most ↔ scraping (bez publikacji mostu) =====
-  if (MOST_SHADOW && KANAL_SZTS === "shadow" && !sztsBlad) {
-    const d = porownajZMostem(MOST_SHADOW, {
-      tabele: tabele.map((t) => ({ klucz: t.klucz, wiersze: t.wiersze })),
-      meczeSzts,
-      sklady: [...skladyNowe.values()].filter((s): s is SkladDruzyny => s !== null),
-    });
-    const txt =
-      `shadow: tabele różne ${d.tabeleRozne}/${LIGI_SZTS.length} · mecze różne ${d.meczeRozne} · ` +
-      `tylko scraping ${d.meczeTylkoDirect} · tylko most ${d.meczeTylkoMost} · składy różne ${d.skladyRozne}`;
-    console.log(`ŚZTS ${txt}`);
-    MOST_UWAGA = MOST_UWAGA ? `${MOST_UWAGA}; ${txt}` : txt;
-  }
-
-  // ===== 2. PZTS — v2.1: wklej (env) → NOWY most → zachowano =====
+  // ===== 2. PZTS — v2.2: NOWY most → zachowano (wklejka env usunięta) =====
   FAZA_RUNU = "pzts";
   let meczePzts: MeczPzts[] = [];
   let pztsSync: string | null = staryPlik?.ostatniSync?.pzts ?? null;
@@ -674,12 +510,8 @@ async function main(): Promise<WynikRunu> {
     console.log(`PZTS: przyjęto ${meczePzts.length} meczów (${zrodlo})`);
   };
 
-  if (process.env.PZTS_MECZE) {
-    // (a) ręczna wklejka — najwyższy priorytet (backup)
-    const zEnv = JSON.parse(process.env.PZTS_MECZE) as MeczLigi[];
-    przyjmijMecze(zEnv, "zmienna PZTS_MECZE — wklejka ręczna", "recznie");
-    MOST_KANAL = "recznie";
-  } else {
+  { // v2.2: wklejka ręczna PZTS_MECZE USUNIĘTA — wyłącznie most (Task 231)
+    {
     // (b0) v2.0 — NOWY MOST KTS→SLZTS (Apps Script v1.7.x): ten sam arkusz
     // co kanał ŚZTS 1a (strażnik świeżości na Puls), zakładka „PZTS 1LM”
     // (tabela Z–R–P + terminarz) + skład 1. drużyny z „Zawodników” (ze
@@ -733,9 +565,10 @@ async function main(): Promise<WynikRunu> {
         const starySklad = (staryPlik.sklady ?? []).find((s) => s.zespol === "KTS Gliwice I");
         if (starySklad) skladPzts = starySklad;
       } else {
-        console.log("PZTS: brak danych (przekaż PZTS_MECZE przy uruchomieniu ręcznym)");
+        console.log("PZTS: brak danych (most nieosiągalny i brak poprzedniego pliku)");
       }
     }
+  }
   }
 
   // ===== 3. Skład danych + zapis =====
@@ -807,7 +640,7 @@ async function main(): Promise<WynikRunu> {
       console.log("Dane bez zmian — pomijam zapis (brak commita/przebudowy).");
       return {
         szts: sztsBlad ? "blad" : "ok", pzts: pztsStan, zmieniono: false,
-        zmiany: zmianyPelne, blad: sztsBlad, retry: opiszRetry(), korekty: opiszKorekty(),
+        zmiany: zmianyPelne, blad: sztsBlad,
         skladyOdczyt: SKLADY_ODCZYT_TS,
       };
     }
@@ -820,7 +653,7 @@ async function main(): Promise<WynikRunu> {
   );
   return {
     szts: sztsBlad ? "blad" : "ok", pzts: pztsStan, zmieniono: true,
-    zmiany: zmianyPelne, blad: sztsBlad, retry: opiszRetry(), korekty: opiszKorekty(),
+    zmiany: zmianyPelne, blad: sztsBlad,
     skladyOdczyt: SKLADY_ODCZYT_TS,
   };
 }
@@ -841,12 +674,9 @@ if (import.meta.main) {
       const wpis: WpisRunu = {
         start: startIso(), czasS: czasTrwania(),
         szts: w.szts, pzts: w.pzts, zmieniono: w.zmieniono, zmiany: w.zmiany,
-        blad: w.blad, retry: w.retry,
+        blad: w.blad,
         skladyOdczyt: w.skladyOdczyt,
       };
-      // pole jawne tylko gdy korekty wystąpiły (wsteczna zgodność runs.json)
-      const korekty = opiszKorekty();
-      if (korekty.length > 0) wpis.korekty = korekty;
       wpis.most = opiszMost();
       zapiszRun(wpis);
       // v1.6.1: awaria któregokolwiek źródła = świadomie czerwony run
@@ -860,11 +690,9 @@ if (import.meta.main) {
         start: startIso(), czasS: czasTrwania(),
         szts: FAZA_RUNU === "szts" ? "blad" : "ok",
         pzts: FAZA_RUNU === "pzts" ? "blad-czytnika" : "pominieto",
-        zmieniono: false, zmiany: "—", blad: msg.slice(0, 300), retry: opiszRetry(),
+        zmieniono: false, zmiany: "—", blad: msg.slice(0, 300), 
         skladyOdczyt: SKLADY_ODCZYT_TS,
       };
-      const korekty = opiszKorekty();
-      if (korekty.length > 0) wpis.korekty = korekty;
       wpis.most = opiszMost();
       zapiszRun(wpis);
       process.exit(1);
