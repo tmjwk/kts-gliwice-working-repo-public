@@ -1,19 +1,10 @@
 {
-  "aktualizacja": "2026-12-05T04:40:32.108Z",
+  "aktualizacja": "2026-12-13T00:19:49.117Z",
   "zrodlo": "arkusz KTS TV · 3 zakładki (Transmisje/Mecze/Ustawienia) · wersja opublikowana (pub)",
   "zrodloMeczy": "arkusz KTS TV · zakładka TV_Mecze · wersja opublikowana (pub)",
   "formularz": "https://docs.google.com/forms/d/e/1FAIpQLSf94l-9wYjL3ptLZ4JSxLtIrvUCFKz9LfuGch0Cf0n-IDWy3A/viewform",
   "transmisje": [],
-  "mecze": [
-    {
-      "data": "2026-12-12",
-      "godzina": "16:00",
-      "liga": "1LM",
-      "kolejka": "10",
-      "gospodarz": "UKS Piast Poprawa Ostrzeszów",
-      "gosc": "KTS Gliwice"
-    }
-  ],
+  "mecze": [],
   "statystyka": {
     "transmisji": 0,
     "live": 0,
