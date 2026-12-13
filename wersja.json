@@ -1,5 +1,5 @@
 {
-  "wersja": "1.38.2",
-  "data": "2026-12-13T22:10:00Z",
-  "opis": "KTS TV: archiwum transmisji — 7 VOD-ów 1LM 2026/27 (zasiew + merge po videoId), tv.js trzyma ostatni niepusty stan; przepięczenie PZTS na most 1NQw (usunięty stary most i r.jina)"
+  "wersja": "1.38.3",
+  "data": "2026-12-13T23:45:00Z",
+  "opis": "sync v2.2: ŚZTS/PZTS wyłącznie most „Most KTS do SLZTS-PZTS GS” — usunięty scraping liga.slzts.pl, r.jina, PZTS_MECZE i KANAL_SZTS/scrape/shadow; awaria=zachowano. KTS TV v1.2.7: vod_dni żywe z TV_Ustawienia (forever) + wersja dogania w Patrolu"
 }
