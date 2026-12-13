@@ -1,14 +1,13 @@
 name: Sync danych ligowych (KTS Gliwice)
 
 # Pełna automatyzacja dla hostingu statycznego (GitHub Pages):
-#   ŚZTS (ligi 2–4 + amatorzy) — Actions sam pobiera ligi.slzts.pl,
-#   PZTS (1. liga) — Actions pobiera pzts.pl PRZEZ CZYTNIK r.jina.ai
-#   (usługa headless-browser omijająca Cloudflare; parsuje Markdown:
-#   terminarz + tabela 1. ligi gr. południowej).
-#   Zmienna PZTS_MECZE (wklejka ręczna) pozostaje jako BACKUP —
-#   ma priorytet nad czytnikiem, gdy jest podana.
-#   Opcjonalny sekret JINA_API_KEY (Authorization: Bearer) zabezpiecza
-#   na wypadek blokady anonimowego ruchu z IP runnera.
+#   v2.2 (13.12): ŚZTS i PZTS czytają WYŁĄCZNIE arkusz mostu
+#   „Most KTS do SLZTS-PZTS GS” (gviz; 1 zapytanie na zakładkę).
+#   Usunięte (martwe asocjacje z Tasku 228/231): scraping
+#   liga.slzts.pl, czytnik r.jina.ai, sekret JINA_API_KEY,
+#   wklejka PZTS_MECZE, przełącznik KANAL_SZTS/scrape/shadow.
+#   Awaria mostu = „zachowano” (dane przytrzymane z poprzedniego
+#   pliku, run czerwienieje w panelu).
 #   Rollback strony: osobny workflow „Rollback strony” (rollback.yml).
 
 on:
@@ -44,16 +43,7 @@ on:
     # stronie z „do 13:35” do maks. ~2 h.
     - cron: "07 5-8 * * *"
     - cron: "49 11-14 * * *"
-  workflow_dispatch:
-    inputs:
-      pzts_mecze:
-        description: "Opcjonalnie: JSON z meczami PZTS 1. ligi (wklej z warsztatu)"
-        required: false
-        default: ""
-      kanal_szts:
-        description: "Kanał ŚZTS (v2.0): most (domyślnie) | shadow | scrape"
-        required: false
-        default: ""
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -78,15 +68,7 @@ jobs:
       - name: Pobierz dane ligowe
         id: sync
         run: bun scripts/sync_statyczny.ts
-        env:
-          PZTS_MECZE: ${{ inputs.pzts_mecze }}
-          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
-          # v2.0 (14.11): kanał ŚZTS — most arkuszowy jako podstawowy („nowa
-          # metoda”, okres obserwacji do meczu PZTS 27.11). Przełączenie awaryjne
-          # BEZ zmiany kodu: zmienna repo KANAL_SZTS=scrape (Settings → Actions
-          # → Variables); ręczny dispatch może nadpisać inputem kanal_szts.
-          # „shadow” = scraping publikuje, most tylko porównywany (diff w runs).
-          KANAL_SZTS: ${{ inputs.kanal_szts || vars.KANAL_SZTS || 'most' }}
+        env: {}
 
       # 1.16.0: licznik zdjęć CAŁEJ galerii FB (badge sekcji Galeria na
       # stronie głównej — decyzja właściciela: „ile zdjęć w całej galerii,
