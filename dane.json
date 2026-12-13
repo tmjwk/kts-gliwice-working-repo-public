@@ -1,12 +1,12 @@
 {
-  "wygenerowano": "2026-12-12T08:25:21.372Z",
+  "wygenerowano": "2026-12-13T03:19:32.854Z",
   "sezon": "2026/27",
   "zespoly": [
     {
       "nazwa": "KTS Gliwice I",
       "liga": "1. Liga Mężczyzn · gr. południowa",
       "tryb": "PZTS · automat",
-      "stan": "6. miejsce · 7 pkt",
+      "stan": "7. miejsce · 7 pkt",
       "url": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
       "tabela": "pzts/1lm",
       "wiersz": "KTS Gliwice"
@@ -159,24 +159,24 @@
         },
         {
           "pozycja": 12,
+          "nazwa": "MKS II Czechowice Dziedzice",
+          "mecze": 12,
+          "punkty": 7,
+          "stosunek": "50:70"
+        },
+        {
+          "pozycja": 13,
           "nazwa": "LUKS Węgierska Górka",
           "mecze": 12,
           "punkty": 6,
           "stosunek": "43:77"
         },
         {
-          "pozycja": 13,
-          "nazwa": "MKS II Czechowice Dziedzice",
-          "mecze": 11,
-          "punkty": 5,
-          "stosunek": "43:67"
-        },
-        {
           "pozycja": 14,
           "nazwa": "GUKS Byczyna",
-          "mecze": 10,
+          "mecze": 11,
           "punkty": 2,
-          "stosunek": "24:76"
+          "stosunek": "27:83"
         },
         {
           "pozycja": 15,
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-12T08:25:21.372Z"
+      "zaktualizowano": "2026-12-13T03:19:32.854Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "16:94"
         }
       ],
-      "zaktualizowano": "2026-12-12T08:25:21.372Z"
+      "zaktualizowano": "2026-12-13T03:19:32.854Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-12T08:25:21.372Z"
+      "zaktualizowano": "2026-12-13T03:19:32.854Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-12T08:25:21.372Z"
+      "zaktualizowano": "2026-12-13T03:19:32.854Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -503,20 +503,20 @@
         {
           "pozycja": 1,
           "nazwa": "UKS Piast Poprawa Ostrzeszów",
+          "mecze": 9,
+          "punkty": 16,
+          "stosunek": "8-0-1"
+        },
+        {
+          "pozycja": 2,
+          "nazwa": "BKS Stal Bielsko-Biała",
           "mecze": 8,
           "punkty": 14,
           "stosunek": "7-0-1"
         },
         {
-          "pozycja": 2,
-          "nazwa": "MATS UR Rzeszów",
-          "mecze": 7,
-          "punkty": 12,
-          "stosunek": "6-0-1"
-        },
-        {
           "pozycja": 3,
-          "nazwa": "BKS Stal Bielsko-Biała",
+          "nazwa": "MATS UR Rzeszów",
           "mecze": 7,
           "punkty": 12,
           "stosunek": "6-0-1"
@@ -524,44 +524,44 @@
         {
           "pozycja": 4,
           "nazwa": "KS Naprzód Borucin",
+          "mecze": 8,
+          "punkty": 10,
+          "stosunek": "5-0-3"
+        },
+        {
+          "pozycja": 5,
+          "nazwa": "Advatech ZKS Zielona Góra",
           "mecze": 7,
           "punkty": 8,
           "stosunek": "4-0-3"
         },
         {
-          "pozycja": 5,
-          "nazwa": "J. Sz. AZS Politechnika KATS Kraków",
-          "mecze": 7,
-          "punkty": 7,
-          "stosunek": "3-1-3"
-        },
-        {
           "pozycja": 6,
-          "nazwa": "KTS Gliwice",
+          "nazwa": "J. Sz. AZS Politechnika KATS Kraków",
           "mecze": 8,
           "punkty": 7,
           "stosunek": "3-1-4"
         },
         {
           "pozycja": 7,
-          "nazwa": "Advatech ZKS Zielona Góra",
-          "mecze": 6,
-          "punkty": 6,
-          "stosunek": "3-0-3"
+          "nazwa": "KTS Gliwice",
+          "mecze": 9,
+          "punkty": 7,
+          "stosunek": "3-1-5"
         },
         {
           "pozycja": 8,
           "nazwa": "GMKS Strzelec Frysztak",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 4,
-          "stosunek": "2-0-5"
+          "stosunek": "2-0-6"
         },
         {
           "pozycja": 9,
           "nazwa": "PGE Fibrain AZS Politechnika Rzeszów",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 0,
-          "stosunek": "0-0-7"
+          "stosunek": "0-0-8"
         },
         {
           "pozycja": 10,
@@ -571,7 +571,7 @@
           "stosunek": "0-0-6"
         }
       ],
-      "zaktualizowano": "2026-12-12T08:25:21.372Z",
+      "zaktualizowano": "2026-12-13T03:19:32.854Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1833,8 +1833,8 @@
       "kolejka": 10,
       "gospodarz": "UKS Piast Poprawa Ostrzeszów",
       "gosc": "KTS Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "6:4",
+      "rozegrany": true,
       "liga": "1. Liga Mężczyzn · gr. południowa",
       "zespol": "KTS Gliwice I"
     }
@@ -1843,25 +1843,25 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-12T08:25:21.372Z",
+      "zaktualizowano": "2026-12-13T03:19:32.854Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
           "licencja": "1597",
           "narodowosc": "Ukraina",
           "rok": null,
-          "zwyciestwa": 11,
+          "zwyciestwa": 13,
           "porazki": 5,
           "punkty": null,
-          "skutecznosc": "69%"
+          "skutecznosc": "72%"
         },
         {
           "nazwisko": "Białek Artur",
           "licencja": "1591",
           "narodowosc": "Polska",
           "rok": null,
-          "zwyciestwa": 8,
-          "porazki": 8,
+          "zwyciestwa": 9,
+          "porazki": 9,
           "punkty": null,
           "skutecznosc": "50%"
         },
@@ -1871,9 +1871,9 @@
           "narodowosc": "Polska",
           "rok": null,
           "zwyciestwa": 6,
-          "porazki": 10,
+          "porazki": 12,
           "punkty": null,
-          "skutecznosc": "38%"
+          "skutecznosc": "33%"
         },
         {
           "nazwisko": "Szary Piotr",
@@ -1881,9 +1881,9 @@
           "narodowosc": "Polska",
           "rok": null,
           "zwyciestwa": 5,
-          "porazki": 11,
+          "porazki": 13,
           "punkty": null,
-          "skutecznosc": "31%"
+          "skutecznosc": "28%"
         },
         {
           "nazwisko": "Kwodawski Bartosz",
@@ -2037,7 +2037,7 @@
     {
       "zespol": "KTS III",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/136/1481/kts-iii-gliwice/",
-      "zaktualizowano": "2026-12-12T04:31:25.567Z",
+      "zaktualizowano": "2026-12-13T03:19:32.854Z",
       "zawodnicy": [
         {
           "nazwisko": "Michał Rosiek",
@@ -2045,8 +2045,8 @@
           "narodowosc": "Polska",
           "rok": 1995,
           "zwyciestwa": 6,
-          "porazki": 10,
-          "punkty": "12:20",
+          "porazki": 12,
+          "punkty": "12:26",
           "skutecznosc": null
         },
         {
@@ -2075,8 +2075,8 @@
           "narodowosc": "Polska",
           "rok": 1994,
           "zwyciestwa": 1,
-          "porazki": 17,
-          "punkty": "3:51",
+          "porazki": 19,
+          "punkty": "3:57",
           "skutecznosc": null
         },
         {
@@ -2085,8 +2085,8 @@
           "narodowosc": "Polska",
           "rok": 1972,
           "zwyciestwa": 0,
-          "porazki": 0,
-          "punkty": "0:0",
+          "porazki": 2,
+          "punkty": "0:4",
           "skutecznosc": null
         },
         {
@@ -2105,8 +2105,8 @@
           "narodowosc": "Polska",
           "rok": 1992,
           "zwyciestwa": 0,
-          "porazki": 6,
-          "punkty": "0:12",
+          "porazki": 8,
+          "punkty": "0:16",
           "skutecznosc": null
         }
       ]
@@ -2538,8 +2538,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-12T08:25:21.372Z",
-    "pzts": "2026-12-12T08:25:21.372Z"
+    "szts": "2026-12-13T03:19:32.854Z",
+    "pzts": "2026-12-13T03:19:32.854Z"
   },
   "zrodla": {
     "szts": "ok",
