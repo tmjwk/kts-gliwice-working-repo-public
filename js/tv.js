@@ -41,6 +41,11 @@
 
   var scena, meta, statusEl, archiwum, archiwumLista, archiwumCount,
       mecze, meczeLista, meczeCount, zglos, zglosLink;
+  // v1.1 (Task 228): ostatni niepusty stan archiwum. Warstwa 2 (pub co 90 s)
+  // czyta TV_Transmisje, która ma 0 wierszy, dopóki GS nie przetworzy
+  // zgłoszeń — bez tej pamięci pusty odczyt kasowałby archiwum z tv.json
+  // (zasiew 7 VOD-ów) po 90 s od wejścia na stronę.
+  var ostatnieArchiwum = [];
 
   /* ---------- narzędzia ---------- */
 
@@ -197,9 +202,14 @@
     meta.innerHTML = linie.join("");
   }
 
-  /** Archiwum: lista VOD/ZAKOŃCZONYCH (najnowsze z góry). */
+  /** Archiwum: lista VOD/ZAKOŃCZONYCH (najnowsze z góry).
+   *  v1.1: pusta lista wejściowa NIE kasuje archiwum — trzymamy ostatni
+   *  niepusty stan (tv.json/zasiew). Pusty pub (arkusz 0 wierszy) nie ma
+   *  prawa wygasić archiwum z innego źródła. */
   function renderArchiwum(tr) {
     var vod = tr.filter(function (t) { return t.stan === "VOD" || t.stan === "ZAKOŃCZONA"; });
+    if (vod.length) ostatnieArchiwum = vod;
+    vod = ostatnieArchiwum;
     if (!vod.length) { archiwum.hidden = true; return; }
     archiwum.hidden = false;
     archiwumCount.textContent = vod.length;
