@@ -1,5 +1,5 @@
 /* ============================================================
- * KTS TV · js/tv.js · v1.38.2 (v1.1 logiki: archiwum trzyma ostatni niepusty stan — Task 228)
+ * KTS TV · js/tv.js · v1.38.3 (v1.1 logiki: archiwum trzyma ostatni niepusty stan — Task 228)
  * ------------------------------------------------------------
  * Podstrona tv.html: renderuje stany transmisji z tv.json.
  *
