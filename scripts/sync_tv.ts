@@ -13,16 +13,31 @@
  *   udostępnianie „każdy z linkiem” → wyłączone. Publikacja działa
  *   niezależnie od ustawień udostępniania (również przy arkuszu prywatnym).
  * Zakładki TV_Zgłoszenia / TV_Zgłaszający / TV_Log zawierają dane
- * osobowe i NIE są czytane z żadnego kanału (RODO).
+ *   osobowe i NIE są czytane z żadnego kanału (RODO).
+ *
+ * v1.1 (13.12.2026, Task 228 — ARCHIWUM STREAMÓW):
+ *   Strona /tv.html pokazywała puste archiwum, bo TV_Transmisje (pub)
+ *   nie miała ani jednego wiersza — GS nie przetworzył zgłoszeń przed
+ *   publicznym startem (linki do zgłoszeń krążą dopiero od v1.2.6).
+ *   Naprawa: tv.json dostaje ZASIEW archiwum — 7 transmisji 1LM sezonu
+ *   2026/27, zweryfikowanych 13.12.2026 NA ŻYWO (oEmbed 200 + daty
+ *   streamów z watch; kolejki 2,3,4,5,6,8,10). Braki jawnie odnotowane
+ *   w zrodloArchiwum: kolejka 1 (19.09 KATS Kraków) i 7 (28.11 Borucin)
+ *   nie istnieją w wyszukiwarce YT.
+ *   MERGE: po videoId — wiersz z arkusza WYGRYWA z zasiewem (arkusz
+ *   to źródło prawdy, gdy GS zacznie pisać); zasiew dokłada tylko to,
+ *   czego arkusz nie zna. Gdy arkusz zaśnie na stałe, archiwum i tak
+ *   jest pełne. Usunięcie zasiewu: jedna tablica poniżej (historia
+ *   decyzji w worklog Task 228).
  *
  * Zapis: tv.json TYLKO przy realnej zmianie treści (porównanie stringify) —
- * puste przebiegi nie commitują, zero szumu w historii repo.
+ *   puste przebiegi nie commitują, zero szumu w historii repo.
  *
  * Uruchomienie (lokalny test):  bun scripts/sync_tv.ts
  * Uruchomienie (Actions):       .github/workflows/tv-sync.yml
  *
  * Awaria pub (HTTP != 200): process exit 1, tv.json zostaje ostatni
- * znany stan — strona trzyma dane, run czerwienieje (widoczne w badge).
+ *   znany stan — strona trzyma dane, run czerwienieje (widoczne w badge).
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -38,7 +53,60 @@ const GID_TRANSMISJE = "191595212";
 const GID_MECZE = "994938779";
 const GID_USTAWIENIA = "114494092";
 const WYJSCIE = process.env.TV_WYJSCIE ?? "tv.json";
-const UA = "KTS-Gliwice-TV-Sync/1.0 (+strona: tmjwk.github.io)";
+const UA = "KTS-Gliwice-TV-Sync/1.1 (+strona: tmjwk.github.io)";
+
+/**
+ * ZASIEW ARCHIWUM v1.1 (Task 228, 13.12.2026) — transmisje 1LM sezonu
+ * 2026/27, zweryfikowane NA ŻYWO 13.12: oEmbed HTTP 200 (tytuł + kanał)
+ * + dataTransmisji z watch.dateText (zgadza się z datą meczu co do dnia).
+ * Kolejność pól 1:1 jak wiersz TV_Transmisje (sync_tv mapuje wez()).
+ * Brakujące (nie istnieją w wyszukiwarce YT — jawnie, nie zmyślam):
+ *   kolejka 1 (19.09 KATS Kraków), kolejka 7 (28.11 Borucin).
+ */
+const ARCHIWUM_ZASIEW: Array<Record<string, string>> = [
+  {
+    videoId: "w1GtFk73bT0", Kanał: "Artur Białek - Table Tennis Lifestyle",
+    Tytuł: "KTS Gliwice 🆚 GMKS Strzelec Frysztak | 2. Kolejka 1. Ligi | LIVE",
+    Stan: "VOD", Mecz: "KTS Gliwice – GMKS Strzelec Frysztak",
+    Liga: "1LM", Kolejka: "2", DataMeczu: "2026-09-20", DataTransmisji: "2026-09-20",
+  },
+  {
+    videoId: "rn_I6eINcp8", Kanał: "Artur Białek - Table Tennis Lifestyle",
+    Tytuł: "Advatech ZKS Zielona Góra 🆚 KTS Gliwice | 3. Kolejka 1. Ligi | LIVE",
+    Stan: "VOD", Mecz: "Advatech ZKS Zielona Góra – KTS Gliwice",
+    Liga: "1LM", Kolejka: "3", DataMeczu: "2026-10-03", DataTransmisji: "2026-10-03",
+  },
+  {
+    videoId: "rk-hUf3Vkcs", Kanał: "Artur Białek - Table Tennis Lifestyle",
+    Tytuł: "Jom-Elektro Orzeł Lizawice 🆚 KTS Gliwice | 4. Kolejka 1. Ligi | LIVE",
+    Stan: "VOD", Mecz: "Jom-Elektro Orzeł Lizawice – KTS Gliwice",
+    Liga: "1LM", Kolejka: "4", DataMeczu: "2026-10-04", DataTransmisji: "2026-10-04",
+  },
+  {
+    videoId: "r7L0vedJjz4", Kanał: "Artur Białek - Table Tennis Lifestyle",
+    Tytuł: "KTS Gliwice 🆚 PGE Fibrain AZS Politechnika Rzeszów | 5. Kolejka 1. Ligi | LIVE",
+    Stan: "VOD", Mecz: "KTS Gliwice – PGE Fibrain AZS Politechnika Rzeszów",
+    Liga: "1LM", Kolejka: "5", DataMeczu: "2026-10-17", DataTransmisji: "2026-10-17",
+  },
+  {
+    videoId: "cY36gTvmu14", Kanał: "Artur Białek - Table Tennis Lifestyle",
+    Tytuł: "KTS Gliwice 🆚 MATS UR Rzeszów | 6. Kolejka 1. Ligi | LIVE",
+    Stan: "VOD", Mecz: "KTS Gliwice – MATS UR Rzeszów",
+    Liga: "1LM", Kolejka: "6", DataMeczu: "2026-10-18", DataTransmisji: "2026-10-18",
+  },
+  {
+    videoId: "bnmbwiROtzg", Kanał: "BKS Stal Bielsko-Biała",
+    Tytuł: "BKS STAL Vs GLIWICE KLUB TENISA STOŁOWEGO ST1",
+    Stan: "VOD", Mecz: "BKS Stal Bielsko-Biała – KTS Gliwice",
+    Liga: "1LM", Kolejka: "8", DataMeczu: "2026-11-27", DataTransmisji: "2026-11-27",
+  },
+  {
+    videoId: "QQm1Cs6fc14", Kanał: "UKS Piast Ostrzeszów",
+    Tytuł: "1 LIGA MĘŻCZYZN - UKS PIAST POPRAWA OSTRZESZÓW - KTS GLIWICE",
+    Stan: "VOD", Mecz: "UKS Piast Poprawa Ostrzeszów – KTS Gliwice",
+    Liga: "1LM", Kolejka: "10", DataMeczu: "2026-12-12", DataTransmisji: "2026-12-12",
+  },
+];
 
 /** Pobierz zakładkę z wersji opublikowanej jako macierz CSV. */
 async function pubArkusz(gid: string, nazwa: string): Promise<string[][]> {
@@ -130,6 +198,31 @@ async function main() {
     });
   }
 
+  // --- v1.1: ZASIEW ARCHIWUM — merge po videoId, arkusz wygrywa ---
+  // GS nie przetworzył zgłoszeń (linki krążą dopiero od v1.2.6) →
+  // TV_Transmisje puste → strona pokazywała puste archiwum. Zasiew
+  // dokłada zweryfikowane VOD-y 1LM; gdy arkusz zacznie pisać, jego
+  // wiersze nadpisują zasiew (arkusz = źródło prawdy).
+  const zArkusza = new Set(transmisje.map((t) => t.videoId));
+  let dodanychZZasiewu = 0;
+  for (const z of ARCHIWUM_ZASIEW) {
+    if (zArkusza.has(z.videoId)) continue;
+    transmisje.push({
+      videoId: z.videoId,
+      kanal: z.Kanał,
+      tytul: z["Tytuł"],
+      url: `https://www.youtube.com/watch?v=${z.videoId}`,
+      stan: (z.Stan || "VOD").toUpperCase(),
+      mecz: z.Mecz,
+      liga: z.Liga,
+      kolejka: z.Kolejka,
+      dataMeczu: z.DataMeczu,
+      dataTransmisji: z.DataTransmisji,
+      zaktualizowano: "",
+    });
+    dodanychZZasiewu++;
+  }
+
   // --- TV_Mecze (kontekst „najbliższe mecze” przy braku transmisji) ---
   // pub — odporny na ukrycie zakładek i na wyłączenie udostępniania.
   let mecze: Mecz[] = [];
@@ -189,6 +282,11 @@ async function main() {
     aktualizacja: new Date().toISOString(),
     zrodlo: "arkusz KTS TV · 3 zakładki (Transmisje/Mecze/Ustawienia) · wersja opublikowana (pub)",
     zrodloMeczy,
+    // v1.1: skąd archiwum (jasność dla właściciela; braki k1/k7 jawnie)
+    zrodloArchiwum:
+      `arkusz (0 wierszy po przetworzeniu) + ZASIEW 7 VOD-ów 1LM 2026/27 ` +
+      `(zweryfikowane 13.12 oEmbed+watch: kolejki 2,3,4,5,6,8,10; ` +
+      `brak w YT: k1 19.09 KATS Kraków, k7 28.11 Borucin)`,
     formularz,
     transmisje,
     mecze: mecze.slice(0, 5), // najbliższe 5 nierozegranych
@@ -209,7 +307,8 @@ async function main() {
   }
   writeFileSync(WYJSCIE, JSON.stringify(json, null, 2) + "\n");
   console.log(`tv.json: ZAPISANY · transmisje: ${transmisje.length} ` +
-    `(LIVE ${json.statystyka.live} · WKRÓTCE ${json.statystyka.wkrotce} · archiwum ${json.statystyka.archiwum}) · mecze: ${mecze.length}`);
+    `(LIVE ${json.statystyka.live} · WKRÓTCE ${json.statystyka.wkrotce} · archiwum ${json.statystyka.archiwum}) · mecze: ${mecze.length}` +
+    (dodanychZZasiewu > 0 ? ` · zasiew: +${dodanychZZasiewu} z ${ARCHIWUM_ZASIEW.length} (arkusz ${zArkusza.size} wierszy)` : " · zasiew wyczerpany (arkusz przejął)"));
 }
 
 main().catch((e) => {
