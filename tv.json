@@ -1,14 +1,107 @@
 {
-  "aktualizacja": "2026-12-13T00:19:49.117Z",
+  "aktualizacja": "2026-12-13T20:59:11.203Z",
   "zrodlo": "arkusz KTS TV · 3 zakładki (Transmisje/Mecze/Ustawienia) · wersja opublikowana (pub)",
   "zrodloMeczy": "arkusz KTS TV · zakładka TV_Mecze · wersja opublikowana (pub)",
+  "zrodloArchiwum": "arkusz (0 wierszy po przetworzeniu) + ZASIEW 7 VOD-ów 1LM 2026/27 (zweryfikowane 13.12 oEmbed+watch: kolejki 2,3,4,5,6,8,10; brak w YT: k1 19.09 KATS Kraków, k7 28.11 Borucin)",
   "formularz": "https://docs.google.com/forms/d/e/1FAIpQLSf94l-9wYjL3ptLZ4JSxLtIrvUCFKz9LfuGch0Cf0n-IDWy3A/viewform",
-  "transmisje": [],
+  "transmisje": [
+    {
+      "videoId": "w1GtFk73bT0",
+      "kanal": "Artur Białek - Table Tennis Lifestyle",
+      "tytul": "KTS Gliwice 🆚 GMKS Strzelec Frysztak | 2. Kolejka 1. Ligi | LIVE",
+      "url": "https://www.youtube.com/watch?v=w1GtFk73bT0",
+      "stan": "VOD",
+      "mecz": "KTS Gliwice – GMKS Strzelec Frysztak",
+      "liga": "1LM",
+      "kolejka": "2",
+      "dataMeczu": "2026-09-20",
+      "dataTransmisji": "2026-09-20",
+      "zaktualizowano": ""
+    },
+    {
+      "videoId": "rn_I6eINcp8",
+      "kanal": "Artur Białek - Table Tennis Lifestyle",
+      "tytul": "Advatech ZKS Zielona Góra 🆚 KTS Gliwice | 3. Kolejka 1. Ligi | LIVE",
+      "url": "https://www.youtube.com/watch?v=rn_I6eINcp8",
+      "stan": "VOD",
+      "mecz": "Advatech ZKS Zielona Góra – KTS Gliwice",
+      "liga": "1LM",
+      "kolejka": "3",
+      "dataMeczu": "2026-10-03",
+      "dataTransmisji": "2026-10-03",
+      "zaktualizowano": ""
+    },
+    {
+      "videoId": "rk-hUf3Vkcs",
+      "kanal": "Artur Białek - Table Tennis Lifestyle",
+      "tytul": "Jom-Elektro Orzeł Lizawice 🆚 KTS Gliwice | 4. Kolejka 1. Ligi | LIVE",
+      "url": "https://www.youtube.com/watch?v=rk-hUf3Vkcs",
+      "stan": "VOD",
+      "mecz": "Jom-Elektro Orzeł Lizawice – KTS Gliwice",
+      "liga": "1LM",
+      "kolejka": "4",
+      "dataMeczu": "2026-10-04",
+      "dataTransmisji": "2026-10-04",
+      "zaktualizowano": ""
+    },
+    {
+      "videoId": "r7L0vedJjz4",
+      "kanal": "Artur Białek - Table Tennis Lifestyle",
+      "tytul": "KTS Gliwice 🆚 PGE Fibrain AZS Politechnika Rzeszów | 5. Kolejka 1. Ligi | LIVE",
+      "url": "https://www.youtube.com/watch?v=r7L0vedJjz4",
+      "stan": "VOD",
+      "mecz": "KTS Gliwice – PGE Fibrain AZS Politechnika Rzeszów",
+      "liga": "1LM",
+      "kolejka": "5",
+      "dataMeczu": "2026-10-17",
+      "dataTransmisji": "2026-10-17",
+      "zaktualizowano": ""
+    },
+    {
+      "videoId": "cY36gTvmu14",
+      "kanal": "Artur Białek - Table Tennis Lifestyle",
+      "tytul": "KTS Gliwice 🆚 MATS UR Rzeszów | 6. Kolejka 1. Ligi | LIVE",
+      "url": "https://www.youtube.com/watch?v=cY36gTvmu14",
+      "stan": "VOD",
+      "mecz": "KTS Gliwice – MATS UR Rzeszów",
+      "liga": "1LM",
+      "kolejka": "6",
+      "dataMeczu": "2026-10-18",
+      "dataTransmisji": "2026-10-18",
+      "zaktualizowano": ""
+    },
+    {
+      "videoId": "bnmbwiROtzg",
+      "kanal": "BKS Stal Bielsko-Biała",
+      "tytul": "BKS STAL Vs GLIWICE KLUB TENISA STOŁOWEGO ST1",
+      "url": "https://www.youtube.com/watch?v=bnmbwiROtzg",
+      "stan": "VOD",
+      "mecz": "BKS Stal Bielsko-Biała – KTS Gliwice",
+      "liga": "1LM",
+      "kolejka": "8",
+      "dataMeczu": "2026-11-27",
+      "dataTransmisji": "2026-11-27",
+      "zaktualizowano": ""
+    },
+    {
+      "videoId": "QQm1Cs6fc14",
+      "kanal": "UKS Piast Ostrzeszów",
+      "tytul": "1 LIGA MĘŻCZYZN - UKS PIAST POPRAWA OSTRZESZÓW - KTS GLIWICE",
+      "url": "https://www.youtube.com/watch?v=QQm1Cs6fc14",
+      "stan": "VOD",
+      "mecz": "UKS Piast Poprawa Ostrzeszów – KTS Gliwice",
+      "liga": "1LM",
+      "kolejka": "10",
+      "dataMeczu": "2026-12-12",
+      "dataTransmisji": "2026-12-12",
+      "zaktualizowano": ""
+    }
+  ],
   "mecze": [],
   "statystyka": {
-    "transmisji": 0,
+    "transmisji": 7,
     "live": 0,
     "wkrotce": 0,
-    "archiwum": 0
+    "archiwum": 7
   }
 }
