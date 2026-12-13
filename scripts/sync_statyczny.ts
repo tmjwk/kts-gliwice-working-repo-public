@@ -9,18 +9,18 @@
  *  - ŚZTS (ligi 2–4 + amatorzy): pełny automat — ten skrypt pobiera
  *    tabele i terminarze przy każdym uruchomieniu (cron Actions).
  *  - PZTS (1. liga, KTS Gliwice I): pzts.pl jest za Cloudflare — runner
- *    Actions nie odczyta go bezpośrednio. Kolejność prób (v1.8, 20.10.2026):
+ *    Actions nie odczyta go bezpośrednio. Kolejność prób (v2.1, 13.12.2026
+ *    — usunięcie starego mostu formułowego i czytnika r.jina.ai):
  *    a) zmienna PZTS_MECZE (JSON z wklejki ręcznej — najwyższy priorytet,
- *       backup gdyby i most, i czytnik zawiodły),
- *    b) MOST GOOGLE SHEETS (gviz) — kanał główny: skoroszyt „Most KTS do
- *       PZTS” z formułami IMPORTXML/IMPORTHTML (pzts.pl czytany z adresów
- *       Google — Cloudflare nie blokuje; samosanujący się na nowe sezony:
- *       sonda hubu w Skan!A3 sama podchwytuje ligi nowego sezonu, sloty
- *       I2:I7 przepinają się same); robot czyta zakładki Terminarz/Tabela
- *       publicznym kanałem gviz CSV — bez kluczy i bez autoryzacji,
- *    c) czytnik r.jina.ai — fallback gdy most nie odpowie (renderuje
- *       strony headless browserem omijając Cloudflare; parsujemy Markdown),
- *    d) zachowanie ostatniego znanego stanu z poprzedniego dane.json.
+ *       backup gdyby nowy most zawiózł),
+ *    b) MOST KTS→SLZTS (gviz CSV; Apps Script v1.7.x, arkusz publiczny
+ *       1NQw…): zakładka „PZTS 1LM” — tabela Z–R–P + terminarz + skład
+ *       ze Skutecznością; strażnik świeżości na Puls (tyka co 15 min),
+ *    c) zachowanie ostatniego znanego stanu z poprzedniego dane.json.
+ *    Usunięte w v2.1 (decyzja właściciela 13.12.2026, po 50/50 przebiegów
+ *    „most-nowy” bez ani jednego użycia fallbacku): stary most formułowy
+ *    14ub… (ImportXML), czytnik r.jina.ai (darmowy limit 401/429 na IP
+ *    runnerów — bezużyteczny) i ich parsery (gviz/Markdown).
  *
  * Uruchomienie:  bun scripts/sync_statyczny.ts
  *   (z katalogu głównego repo; wymaga bun albo: npx tsx scripts/sync_statyczny.ts)
@@ -39,6 +39,19 @@
  *    NOWY most → stary most (formuły) → czytnik jina → zachowano.
  *  - Okres obserwacji: do meczu PZTS 1LM z 27.11.2026 (kryterium końca
  *    testu — dane z tego meczu mają przyjść na stronę nową metodą).
+ *    Wniosku dokonano 13.12 (Task 228): 50/50 „most-nowy”, zero użyć
+ *    fallbacków, wynik 12.12 przepłynął nowym mostem.
+ *
+ * v2.1 (13.12.2026 — porządki po zakończonym okresie obserwacji):
+ *  - USUNIĘTY stary most formułowy (arkusz 14ub…) i czytnik r.jina.ai
+ *    wraz z ich parserami (parsujTerminarzGviz/parsujTabeleGviz/
+ *    slotyZSkanu/parsujSkladGviz/parseMD). Decyzja właściciela: „możemy
+ *    usunąć stary most i r.jinę z kodu (jina ma limit i jest bezużyteczna)”
+ *    — po 50/50 przebiegów „most-nowy” bez użycia fallbacków. Łańcuch
+ *    PZTS: wklejka → nowy most → zachowano. Awaria nowego mostu trzyma
+ *    ostatni stan (semantyka „zachowano” przeniesiona do catch(b0)).
+ *  - runs.json bez zmian kształtu; opiszMost nie wypełnia już slotów
+ *    (panel czyta wyłącznie kanal/kanalSzts — zweryfikowane w app.js).
  *
  * Od v1.5.2: KAŻDE uruchomienie (także puste, bez zmian danych) dopisuje
  * wpis do runs.json — dziennik przebiegów dla panelu na stronie:
@@ -94,10 +107,9 @@ import {
 // ====== KONFIGURACJA SEZONU 2026/27 (edytuj przy nowym sezonie) ======
 const SEZON = "2026/27";
 
-// 1. Liga Mężczyzn gr. południowa — strona tabeli i terminarza na pzts.pl
-const PZTS_LIGA_URL = "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=82";
-// Czytnik omijający Cloudflare (bez klucza API, format: Markdown)
-const JINA_URL = `https://r.jina.ai/${PZTS_LIGA_URL}`;
+// 1. Liga Mężczyzn gr. południowa — od v2.1 czytana WYŁĄCZNIE przez nowy
+// most KTS→SLZTS (zakładka „PZTS 1LM”); bezpośredni URL pzts.pl służy
+// tylko jako odnośnik „zrodlo” składu w dane.json.
 
 const ZESPOLY = [
   // ligaKlucz od v1.9 = KLUCZ TABELI w dane.tabele (jawne wiązanie dla
@@ -149,11 +161,13 @@ interface WpisRunu {
    *  nawet przebieg bez commita dane.json). null = jeszcze nie czytano. */
   skladyOdczyt?: string | null;
   /** v1.8: diagnostyka mostu Google Sheets — kanał, który obsłużył PZTS
-   *  (most-nowy | most | czytnik | recznie | zachowano | brak), sloty
+   *  (most-nowy | recznie | zachowano | brak), bez slotów od v2.1
    *  drużyn ze Skanu starego mostu oraz alarm o nowej drużynie; v2.0:
    *  + kanalSzts — kanał, który faktycznie obsłużył ŚZTS (most | scrape |
    *  „most→scrape” | shadow) — panel obserwacji nowej metody. */
-  most?: { kanal: string; sloty: string[]; uwaga?: string; kanalSzts?: string };
+  // v2.1: sloty wygasły ze starym mostem — pole opcjonalne;
+  // uwaga zostaje (shadow ŚZTS), kanalSzts bez zmian.
+  most?: { kanal: string; uwaga?: string; kanalSzts?: string };
 }
 
 // ====== Typy danych wyjściowych (kontrakt dla strony statycznej) ======
@@ -233,11 +247,10 @@ function bilansPzts(mecze: MeczPzts[]): string {
 }
 
 /* ============================================================
- * PZTS przez czytnik r.jina.ai (Markdown) — czysty parser,
- * testowalny na zapisanym pliku (jesteśmy offline-friendly).
- * Format potwierdzony inspekcją 29.09.2026 (liga id=82):
- *  - terminarz: | 2026-09-19 g. 16:00 | 503 1 | …[**GOSPODARZ**](url) | …[**GOŚĆ**](url) | **5:5** / -:- | [Szczegóły](…) |
- *  - tabela:    | 4. | …[**KTS Gliwice**](url) | 2 | 1 | 1 | 0 | 12:8 | **3** |
+ * PZTS — od v2.1 WYŁĄCZNIE nowy most KTS→SLZTS (most-szts.ts,
+ * czytajMostPzts). Stary most formułowy 14ub…, czytnik r.jina.ai
+ * i ich parsery (gviz/Markdown) USUNIĘTE po 50/50 przebiegów
+ * „most-nowy” bez użycia fallbacków (decyzja właściciela 13.12.2026).
  * ============================================================ */
 
 interface WierszTabeliPzts {
@@ -251,255 +264,10 @@ interface WierszTabeliPzts {
   punkty: number;
 }
 
-/** Ostatnia nazwa w **pogrubieniu** z komórki Markdown (np. „…[**KTS Gliwice**](url)”). */
-function ostatniaPogrubiona(komorka: string): string | null {
-  const trafienia = [...komorka.matchAll(/\*\*([^*]+)\*\*/g)];
-  return trafienia.length > 0 ? trafienia[trafienia.length - 1][1].trim() : null;
-}
-
-/** Parser terminarza 1. ligi z Markdownu czytnika. */
-export function parsujTerminarzPzts(md: string): Array<MeczLigi> {
-  const mecze: Array<MeczLigi> = [];
-  for (const linia of md.split("\n")) {
-    if (!/^\| \d{4}-\d{2}-\d{2} g\. \d{2}:\d{2}/.test(linia.trim())) continue;
-    const c = linia.split("|").map((x) => x.trim());
-    // c: [", data, numer+kolejka, gospodarz, gość, wynik, szczegóły, ']
-    if (c.length < 7) continue;
-    const dm = c[1].match(/^(\d{4}-\d{2}-\d{2}) g\. (\d{2}:\d{2})/);
-    if (!dm) continue;
-    const gospodarz = ostatniaPogrubiona(c[3]);
-    const gosc = ostatniaPogrubiona(c[4]);
-    if (!gospodarz || !gosc) continue; // wiersz uszkodzony — pomijamy jawnie
-    const wynikRaw = c[5].replace(/\*\*/g, "").trim();
-    const rozegrany = /^\d+\s*:\s*\d+$/.test(wynikRaw);
-    const kolejka = c[2].match(/(\d+)\s*$/);
-    mecze.push({
-      dataMeczu: dm[1],
-      godzina: dm[2],
-      kolejka: kolejka ? parseInt(kolejka[1], 10) : null,
-      gospodarz,
-      gosc,
-      wynik: rozegrany ? wynikRaw.replace(/\s/g, "") : "-:-",
-      rozegrany,
-    });
-  }
-  return mecze;
-}
-
-/** Parser tabeli ligowej (stan: pozycja + punkty) z Markdownu czytnika. */
-export function parsujTabelePzts(md: string): WierszTabeliPzts[] {
-  const wiersze: WierszTabeliPzts[] = [];
-  for (const linia of md.split("\n")) {
-    if (!/^\| \d+\. /.test(linia.trim())) continue;
-    const c = linia.split("|").map((x) => x.trim());
-    if (c.length < 9) continue;
-    const nazwa = ostatniaPogrubiona(c[2]);
-    const pozycja = parseInt(c[1], 10);
-    if (!nazwa || !Number.isFinite(pozycja)) continue;
-    const liczba = (x: string): number => parseInt(x.replace(/\*/g, ""), 10);
-    wiersze.push({
-      pozycja,
-      nazwa,
-      mecze: liczba(c[3]),
-      zwyciestwa: liczba(c[4]),
-      remisy: liczba(c[5]),
-      porazki: liczba(c[6]),
-      pojedynki: c[7],
-      punkty: liczba(c[8]),
-    });
-  }
-  return wiersze;
-}
-
-/* ============================================================
- * PZTS przez MOST GOOGLE SHEETS (gviz CSV) — kanał główny v1.8.0.
- * Skoroszyt „Most KTS do PZTS” (Task 113–120, 19–20.10.2026): formuły
- * IMPORTXML/IMPORTHTML w arkuszu ściągają pzts.pl z adresów Google,
- * robot czyta gotowe tabele publicznym kanałem gviz — bez kluczy.
- *  - Zakładka „Terminarz”: terminarz KTS (tabela 2 z druzyna/960).
- *  - Zakładka „Tabela”: tabela ligowa (tabela 1 z ligi drużyny 1).
- *  - Zakładka „Skan”: sloty I2:I5 — slot 2+ niepusty = NOWA DRUŻYNA PZTS
- *    (alarm w runs.json do czasu rozszerzenia importu w arkuszu).
- * Specyfika gviz (QA 20.10): pierwsza linia CSV = wiersz 2 arkusza;
- * pogrubienia opakowane w *gwiazdki*; daty z osadzonym „\ng. HH:MM”;
- * kolejka jako „matchID\nnumer”; przecinek dziesiętny w Poj.
- * ============================================================ */
-const ARKUSZ_MOSTU = "14ubTtWQr7G_9_AytvqDn59pbMjdWR_nJfTtW1u0RIjo";
-const GVIZ = `https://docs.google.com/spreadsheets/d/${ARKUSZ_MOSTU}/gviz/tq?tqx=out:csv`;
-
-/** CSV z cudzysłowami (gviz osadza nowe linie w polach — częste). */
-export function csvNaWiersze(tekst: string): string[][] {
-  const wiersze: string[][] = [];
-  let wiersz: string[] = [];
-  let pole = "";
-  let wCudzyslowie = false;
-  for (let i = 0; i < tekst.length; i++) {
-    const znak = tekst[i];
-    if (wCudzyslowie) {
-      if (znak === '"' && tekst[i + 1] === '"') { pole += '"'; i++; }
-      else if (znak === '"') wCudzyslowie = false;
-      else pole += znak;
-    } else if (znak === '"') wCudzyslowie = true;
-    else if (znak === ",") { wiersz.push(pole); pole = ""; }
-    else if (znak === "\n") { wiersz.push(pole); wiersze.push(wiersz); pole = ""; wiersz = []; }
-    else if (znak !== "\r") pole += znak;
-  }
-  if (pole !== "" || wiersz.length > 0) { wiersz.push(pole); wiersze.push(wiersz); }
-  return wiersze;
-}
-
-/** Zakładka mostu przez gviz (retry + cache-buster — gviz potrafi
- *  oddać pustą odpowiedź w trakcie przeliczania formuł; QA 20.10). */
-async function pobierzZakladkeMostu(nazwa: string, proby = 3): Promise<string[][]> {
-  let ostatniBlad: unknown = null;
-  for (let i = 1; i <= proby; i++) {
-    const url = `${GVIZ}&sheet=${encodeURIComponent(nazwa)}&_cb=${Date.now()}`;
-    try {
-      const res = await fetch(url, {
-        headers: { "User-Agent": "KTS-Gliwice-Sync/1.8 (most gviz)" },
-        signal: AbortSignal.timeout(30_000),
-      });
-      if (!res.ok) throw new Error(`gviz HTTP ${res.status}`);
-      const wiersze = csvNaWiersze(await res.text());
-      if (wiersze.length === 0 || wiersze.every((w) => w.every((c) => !c.trim())))
-        throw new Error("gviz pusto (formuły się przeliczają?)");
-      return wiersze;
-    } catch (err) {
-      ostatniBlad = err;
-      if (i < proby) await new Promise((r) => setTimeout(r, 5_000 * i));
-    }
-  }
-  throw ostatniBlad ?? new Error("gviz: nieznany błąd");
-}
-
-/** Zdejmuje *pogrubienia* gviz („*KTS Gliwice*” → „KTS Gliwice”). */
-function bezGwiazdek(pole: string): string {
-  return pole.replace(/\*/g, "").trim();
-}
-
-/** Parser terminarza z CSV gviz (zakładka „Terminarz”). */
-export function parsujTerminarzGviz(wiersze: string[][]): Array<MeczLigi> {
-  const mecze: Array<MeczLigi> = [];
-  for (const w of wiersze) {
-    if (w.length < 6) continue;
-    // data: „2026-09-19\ng. 16:00” (nowy wiersz osadzony w polu CSV)
-    const dm = (w[0] ?? "").match(/^(\d{4}-\d{2}-\d{2})(?:\s+g\.\s+(\d{2}:\d{2}))?/s);
-    if (!dm) continue; // wiersz nagłówka rozlania / obcy
-    const gospodarz = bezGwiazdek(w[2] ?? "");
-    const gosc = bezGwiazdek(w[3] ?? "");
-    if (!gospodarz || !gosc) continue;
-    const wynikRaw = bezGwiazdek(w[4] ?? "");
-    const rozegrany = /^\d+\s*:\s*\d+$/.test(wynikRaw);
-    // kolejka: „503\n1” — numer kolejki to OSTATNIA liczba pola (503 = match-ID)
-    const kol = (w[1] ?? "").match(/(\d+)\s*$/s);
-    mecze.push({
-      dataMeczu: dm[1],
-      godzina: dm[2] ?? null,
-      kolejka: kol ? parseInt(kol[1], 10) : null,
-      gospodarz,
-      gosc,
-      wynik: rozegrany ? wynikRaw.replace(/\s/g, "") : "-:-",
-      rozegrany,
-    });
-  }
-  return mecze;
-}
-
-/** Parser tabeli ligowej z CSV gviz (zakładka „Tabela”). */
-export function parsujTabeleGviz(wiersze: string[][]): WierszTabeliPzts[] {
-  const wynik: WierszTabeliPzts[] = [];
-  for (const w of wiersze) {
-    if (w.length < 8) continue;
-    const pozycja = parseInt(bezGwiazdek(w[0] ?? ""), 10); // „4.”
-    if (!Number.isFinite(pozycja)) continue;
-    const nazwa = bezGwiazdek(w[1] ?? "");
-    if (!nazwa) continue;
-    const liczba = (x: string): number => parseInt(bezGwiazdek(x), 10);
-    wynik.push({
-      pozycja,
-      nazwa,
-      mecze: liczba(w[2] ?? ""),
-      zwyciestwa: liczba(w[3] ?? ""),
-      remisy: liczba(w[4] ?? ""),
-      porazki: liczba(w[5] ?? ""),
-      pojedynki: bezGwiazdek(w[6] ?? ""), // „1,35…” — ratio; niewykorzystywane w dół
-      punkty: liczba(w[7] ?? ""),
-    });
-  }
-  return wynik;
-}
-
-/** Sloty drużyn PZTS ze Skanu (I2:I5; pierwsza linia CSV = wiersz 2).
- *  Zwraca [slot1..slot4]; pusty string = slot wolny. */
-export function slotyZSkanu(wiersze: string[][]): string[] {
-  const sloty: string[] = [];
-  for (let r = 0; r < 4; r++) sloty.push((wiersze[r]?.[8] ?? "").trim());
-  return sloty;
-}
-
-/** v1.9: Parser składu 1. drużyny z zakładki „Skład 960” mostu (gviz CSV).
- *  Zakładkę tworzy właściciel w arkuszu mostu formułą w A1:
- *  =IMPORTHTML("https://pzts.pl/rozgrywki-ligowe/druzyna/960/";"table";1)
- *  (tabela 1 strony drużyny = skład; tabela 2 = terminarz — ten czyta już
- *  istniejąca zakładka „Terminarz”). Pierwsza linia CSV to nagłówek
- *  tabeli źródłowej („Nazwisko i imię”, „Nr licencji”, „Pojedynki”,
- *  „Zwycięstwa”, „Porażki”, „Skuteczność”). Komórka zawodnika u PZTS jest
- *  zbita (imię i nazwisko + wiek w klamrze + kraj) — IMPORTHTML skleja ją
- *  w jeden ciąg, więc nazwisko oczyszczamy z „(NN l.)” i kraju. Wiek NIE
- *  jest przeliczany na rok ur. (ekstrapolacja = fałszywa dokładność —
- *  ŚZTS podaje prawdziwy rok, PZTS wiek).
- *  UWAGA (QA 01.11): nazwa celowo „Skład 960”, nie „Skład” — w moście
- *  istnieje już zakładka „Skład” będąca KOPIĄ Skanu (ścieżki discovery).
- *  Parser dodatkowo waliduje, że wiersze wyglądają na zawodników. */
-export function parsujSkladGviz(wiersze: string[][]): ZawodnikSkladu[] {
-  const KRAJE = new Set([
-    "Polska", "Ukraina", "Białoruś", "Czechy", "Słowacja", "Niemcy",
-    "Francja", "Chorwacja", "Litwa", "Łotwa", "Rosja",
-  ]);
-  const wynik: ZawodnikSkladu[] = [];
-  for (const w of wiersze) {
-    if (w.length < 6) continue;
-    const surowy = bezGwiazdek(w[0] ?? "");
-    if (!surowy || /nazwisko i imi[ęe]/i.test(surowy)) continue; // nagłówek
-    // ścieżka/URL (skan discovery, nie skład) — odrzucamy jawnie (QA 01.11:
-    // zakładka „Skład” w moście okazała się kopią Skanu — ścieżki lig)
-    if (surowy.includes("/") || /^https?/i.test(surowy)) continue;
-    if (/^(ścieżka|liga url|herb|id|url drużyny)$/i.test(surowy)) continue;
-    const bezWieku = surowy.replace(/\(\s*\d+\s*(?:l\.|lat)\s*\)/gi, " ");
-    const czesci = bezWieku.split(/[\s\n]+/).map((c) => c.trim()).filter(Boolean);
-    let narodowosc: string | null = null;
-    if (czesci.length > 1 && KRAJE.has(czesci[czesci.length - 1])) {
-      narodowosc = czesci.pop() ?? null;
-    }
-    const nazwisko = czesci.join(" ");
-    if (!nazwisko || !/[a-ząćęłńóśźż]/i.test(nazwisko)) continue;
-    const liczba = (x: string): number | null => {
-      const n = parseInt(bezGwiazdek(x ?? ""), 10);
-      return Number.isFinite(n) ? n : null;
-    };
-    wynik.push({
-      nazwisko,
-      licencja: /^\d{3,6}$/.test(bezGwiazdek(w[1] ?? "")) ? bezGwiazdek(w[1]) : null,
-      narodowosc,
-      rok: null,
-      zwyciestwa: liczba(w[3]),
-      porazki: liczba(w[4]),
-      punkty: null,
-      skutecznosc: bezGwiazdek(w[5] ?? "") || null,
-    });
-  }
-  // walidacja sensowności: prawdziwy skład ma statystyki liczbowe; gdy
-  // wiersze ich nie mają (ktoś wkleił w zakładkę co innego), zwracamy
-  // pustkę — skład po prostu nie płynie (front go ukryje)
-  const zLiczbami = wynik.filter(
-    (z) => z.licencja !== null || z.zwyciestwa !== null || z.porazki !== null || z.skutecznosc !== null,
-  );
-  return zLiczbami.length >= Math.max(1, Math.ceil(wynik.length / 2)) ? wynik : [];
-}
-
 // v1.8: stan mostu dla runs.json (wpis.most — wstecznie zgodne, pole opcjonalne)
-let MOST_KANAL: string = "brak"; // most-nowy | most | czytnik | recznie | zachowano | brak
-let MOST_SLOTY: string[] = [];
+let MOST_KANAL: string = "brak"; // most-nowy | recznie | zachowano | brak (v2.1: most/czytnik usunięte)
+// v2.1: MOST_UWAGA zostaje — blok shadow ŚZTS raportuje w niej diff;
+// MOST_SLOTY wygasły ze starym mostem (Skan!I2:I5 nie istnieje).
 let MOST_UWAGA: string | undefined;
 // v2.0: kanał ŚZTS faktycznie użyty w tym runie + mapa mostu dla trybu shadow
 let KANAL_SZTS_UZYTY = "scrape"; // most | scrape | „most→scrape” | shadow
@@ -508,53 +276,15 @@ let MOST_SHADOW: MapaMostu | null = null;
 // ustawiany w main() po ≥1 udanym odczycie składu)
 let SKLADY_ODCZYT_TS: string | null = null;
 
-function opiszMost(): { kanal: string; sloty: string[]; uwaga?: string; kanalSzts?: string } {
-  const o: { kanal: string; sloty: string[]; uwaga?: string; kanalSzts?: string } = {
+function opiszMost(): { kanal: string; uwaga?: string; kanalSzts?: string } {
+  // v2.1: sloty wygasły ze starym mostem; uwaga zostaje (shadow ŚZTS).
+  // Panel (app.js) czyta kanal/kanalSzts — kształt runs.json zachowany.
+  const o: { kanal: string; uwaga?: string; kanalSzts?: string } = {
     kanal: MOST_KANAL,
-    sloty: MOST_SLOTY,
     kanalSzts: KANAL_SZTS_UZYTY,
   };
   if (MOST_UWAGA) o.uwaga = MOST_UWAGA;
   return o;
-}
-
-/** Pobiera Markdown ligi przez czytnik (ponawia — darmowy limit bywa wąski).
- *  Opcjonalny klucz: sekret JINA_API_KEY w repo (Authorization: Bearer …)
- *  — zabezpieczenie na wypadek blokad anonimowego ruchu z IP runnera.
- *  v1.6.1: liczba prób sukcesu exposed przez JINA_PROBY (do runs.json). */
-let JINA_PROBY = 0; // 1 = sukces za pierwszym razem; 2+ = po ponowieniu
-
-async function pobierzPztsPrzezJine(proby = 3): Promise<string> {
-  let ostatniBlad: unknown = null;
-  const klucz = process.env.JINA_API_KEY?.trim();
-  for (let i = 1; i <= proby; i++) {
-    try {
-      const res = await fetch(JINA_URL, {
-        headers: {
-          // KLUCZOWE (29.09.2026, testy A/B): bez „Accept: text/plain"
-          // czytnik odrzuca zapytania anonimowe 401 „bad IP reputation";
-          // z nim — 200 nawet z niestandardowym User-Agent.
-          "Accept": "text/plain",
-          "User-Agent": "KTS-Gliwice-Sync/1.0 (strona klubowa; tabela 1. ligi)",
-          ...(klucz ? { Authorization: `Bearer ${klucz}` } : {}),
-        },
-        signal: AbortSignal.timeout(90_000),
-      });
-      // 429 = limit zapytań; 401 bywa nietrwałym odrzuceniem darmowego ruchu
-      if (res.status === 429 || res.status === 401) {
-        throw new Error(`czytnik odrzucił zapytanie (HTTP ${res.status}) — próba ${i}/${proby}`);
-      }
-      if (!res.ok) throw new Error(`czytnik HTTP ${res.status}`);
-      const tekst = await res.text();
-      if (tekst.length < 5000 || !tekst.includes("Liga")) throw new Error("czytnik zwrócił podejrzanie krótką odpowiedź");
-      JINA_PROBY = i;
-      return tekst;
-    } catch (err) {
-      ostatniBlad = err;
-      if (i < proby) await new Promise((r) => setTimeout(r, 10_000 * i)); // 10 s, 20 s
-    }
-  }
-  throw ostatniBlad ?? new Error("czytnik: nieznany błąd");
 }
 
 /** Krótki, ludzki opis różnicy między dwoma stanami danych (do runs.json). */
@@ -677,7 +407,6 @@ function opiszRetry(): string | null {
     const klucze = STATYSTYKI_POBIERANIA.map((s) => s.url.match(/\d+\/\d+/)?.[0] ?? s.url);
     czesci.push(`ŚZTS: sukces po ${STATYSTYKI_POBIERANIA[0].proby}. próbie (${klucze.join(", ")})`);
   }
-  if (JINA_PROBY > 1) czesci.push(`PZTS: czytnik sukces po ${JINA_PROBY}. próbie`);
   return czesci.length > 0 ? czesci.join(" · ") : null;
 }
 
@@ -905,7 +634,7 @@ async function main(): Promise<WynikRunu> {
     MOST_UWAGA = MOST_UWAGA ? `${MOST_UWAGA}; ${txt}` : txt;
   }
 
-  // ===== 2. PZTS — kolejność: wklej (env) → czytnik (jina) → stary stan =====
+  // ===== 2. PZTS — v2.1: wklej (env) → NOWY most → zachowano =====
   FAZA_RUNU = "pzts";
   let meczePzts: MeczPzts[] = [];
   let pztsSync: string | null = staryPlik?.ostatniSync?.pzts ?? null;
@@ -987,111 +716,24 @@ async function main(): Promise<WynikRunu> {
       }
       if (pzts.skladUwaga) console.warn(`PZTS: ${pzts.skladUwaga}`);
     } catch (err) {
-      console.warn(`MOST NOWY: niedostępny (${err instanceof Error ? err.message : String(err)}) — próbuję starego mostu (formuły)`);
-    }
-
-    // (b) STARY MOST GOOGLE SHEETS (formuły IMPORTXML) — fallback v1.8,
-    //     tylko gdy nowy most nie odpowiedział
-    if (meczePzts.length === 0)
-    try {
-      const skan = await pobierzZakladkeMostu("Skan");
-      MOST_SLOTY = slotyZSkanu(skan);
-      if (!MOST_SLOTY[0]) throw new Error("Skan!I2 (DRUŻYNA 1) pusty — most nie zeskanował lig");
-      const nowaDruzyna = MOST_SLOTY.findIndex((s, i) => i > 0 && s.length > 0);
-      if (nowaDruzyna > 0) {
-        MOST_UWAGA = `slot ${nowaDruzyna + 1} niepusty — nowa drużyna PZTS wykryta; import wymaga rozszerzenia arkusza (daj znać robotowi)`;
-        console.warn(`MOST: ${MOST_UWAGA}: ${MOST_SLOTY[nowaDruzyna]}`);
-      }
-      const terminarz = parsujTerminarzGviz(await pobierzZakladkeMostu("Terminarz"));
-      const nasi = terminarz.filter(
-        (m) => m.gospodarz.includes("KTS Gliwice") || m.gosc.includes("KTS Gliwice"),
-      );
-      if (nasi.length === 0) throw new Error("most: brak meczów KTS w zakładce Terminarz (formuła się przelicza?)");
-      // Ochrona przed partial read (QA 20.10): gviz potrafi oddać STAN
-      // CZĘŚCIOWY w trakcie przeliczania formuł (np. samo A/B, reszta
-      // jeszcze pusta). Liczba meczów drużyny w sezonie nie maleje —
-      // mniej niż znamy = odrzucamy odczyt, fallback na czytnik.
-      if (staryPlik?.meczePzts && nasi.length < staryPlik.meczePzts.length) {
-        throw new Error(`most oddał mniej meczów niż znamy (${nasi.length} < ${staryPlik.meczePzts.length}) — przeliczanie w trakcie`);
-      }
-      przyjmijMecze(nasi, `most gviz: ${terminarz.length} meczów ligi, ${nasi.length} naszych`, "ok");
-      MOST_KANAL = "most";
-      const tabela = parsujTabeleGviz(await pobierzZakladkeMostu("Tabela"));
-      const my = tabela.find((w) => w.nazwa.includes("KTS Gliwice"));
-      if (my && Number.isFinite(my.pozycja) && Number.isFinite(my.punkty)) {
-        stanPztsTabela = `${my.pozycja}. miejsce · ${my.punkty} pkt`;
-        WIERSZE_NASZE.set("KTS Gliwice I", my.nazwa);
-        tabelaPzts = zbudujTabelePzts(tabela, teraz);
-        console.log(`PZTS: tabela ligowa z mostu OK (${tabela.length} drużyn) — KTS: ${stanPztsTabela}`);
-      }
-      // v1.9: zakładka „Skład 960” mostu (formuła IMPORTHTML tabela 1
-      // strony drużyny 960 — instrukcja w worklogu 01.11) — tolerancyjnie:
-      // brak zakładki / błąd / dane niesensowne = pomijamy, run trwa dalej
-      try {
-        const wierszeSkladu = await pobierzZakladkeMostu("Skład 960");
-        const zawodnicy = parsujSkladGviz(wierszeSkladu);
-        if (zawodnicy.length > 0) {
-          skladPzts = {
-            zespol: "KTS Gliwice I",
-            zrodlo: "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-            zaktualizowano: teraz,
-            zawodnicy,
-          };
-          console.log(`PZTS: skład z mostu OK (${zawodnicy.length} zawodników)`);
-        } else {
-          // gviz dla NIEISTNIEJĄCEJ zakładki oddaje pierwszą (Skan) bez
-          // błędu (zweryfikowane 01.11) — rozróżniamy to jawnie w logu
-          console.warn('PZTS: zakładka „Skład 960” bez zawodników (najpewniej nie istnieje — gviz oddał zawartość innej zakładki). Instrukcja: nowa zakładka „Skład 960”, w A1 formuła =IMPORTHTML("https://pzts.pl/rozgrywki-ligowe/druzyna/960/";"table";1)');
-        }
-      } catch (errSklad) {
-        console.warn(`PZTS: zakładka „Skład 960” mostu niedostępna (${(errSklad as Error).message}) — skład 1. drużyny pominięty (instrukcja: w A1 nowej zakładki „Skład 960” wklej =IMPORTHTML("https://pzts.pl/rozgrywki-ligowe/druzyna/960/";"table";1))`);
-      }
-    } catch (err) {
-      console.warn(`MOST: gviz zawiódł (${err instanceof Error ? err.message : String(err)}) — fallback na czytnik r.jina.ai`);
-    }
-    // koniec if (meczePzts.length === 0) — stary most tylko gdy nowy nie odpowiedział
-
-    // (c) czytnik r.jina.ai — fallback, gdy most nie odpowiedział
-    if (meczePzts.length === 0) {
-      try {
-        const md = await pobierzPztsPrzezJine();
-        const terminarz = parsujTerminarzPzts(md);
-        const nasi = terminarz.filter(
-          (m) => m.gospodarz.includes("KTS Gliwice") || m.gosc.includes("KTS Gliwice"),
-        );
-        if (nasi.length === 0) throw new Error("parser nie znalazł meczów KTS Gliwice — zmiana strony pzts.pl?");
-        przyjmijMecze(nasi, `czytnik r.jina.ai: ${terminarz.length} meczów ligi, ${nasi.length} naszych`, "ok");
-        MOST_KANAL = "czytnik";
-        const tabela = parsujTabelePzts(md);
-        const my = tabela.find((w) => w.nazwa.includes("KTS Gliwice"));
-        if (my && Number.isFinite(my.pozycja) && Number.isFinite(my.punkty)) {
-          stanPztsTabela = `${my.pozycja}. miejsce · ${my.punkty} pkt`;
-          WIERSZE_NASZE.set("KTS Gliwice I", my.nazwa);
-          tabelaPzts = zbudujTabelePzts(tabela, teraz);
-          console.log(`PZTS: tabela ligowa OK (${tabela.length} drużyn) — KTS: ${stanPztsTabela}`);
-        }
-      } catch (err) {
-        // (d) awaria OBU kanałów — przytrzymanie ostatniego stanu
-        pztsStan = "blad-czytnika";
-        console.warn(`PZTS: most i czytnik zawiodły (${(err as Error).message}) —${staryPlik?.meczePzts?.length ? " zachowuję ostatni znany stan" : " brak danych"}`);
-        if (staryPlik?.meczePzts) {
-          meczePzts = staryPlik.meczePzts;
-          MOST_KANAL = "zachowano";
-          console.log(`PZTS: zachowano ${meczePzts.length} meczów z poprzedniego pliku`);
-          // Zachowujemy też ostatni DOBRY stan 1. drużyny („4. miejsce · 3 pkt")
-          // zamiast degradować go do bilansu z zachowanych meczów — awaria
-          // kanałów nie może tasować karty na stronie (zbędny zapis danych).
-          const staryStan = staryPlik.zespoly?.find((z) => z.nazwa === "KTS Gliwice I")?.stan;
-          if (staryStan) stanPztsTabela = staryStan;
-          // v1.9: awaria mostu przytrzymuje też ostatnią znaną tabelę
-          // i skład 1. ligi (izolacja awarii — jak mecze)
-          const staraTabela = (staryPlik.tabele ?? []).find((t) => t.klucz === "pzts/1lm");
-          if (staraTabela) tabelaPzts = staraTabela;
-          const starySklad = (staryPlik.sklady ?? []).find((s) => s.zespol === "KTS Gliwice I");
-          if (starySklad) skladPzts = starySklad;
-        } else {
-          console.log("PZTS: brak danych (przekaż PZTS_MECZE przy uruchomieniu ręcznym)");
-        }
+      // (d) v2.1: awaria nowego mostu — przytrzymanie ostatniego stanu.
+      // Semantyka „zachowano” przeniesiona z usuniętego bloku (c) jin-y;
+      // izolacja awarii (v1.9): karta drużyny, tabela i skład 1. ligi NIE
+      // są tasowane — trzymamy ostatnie DOBRE wartości.
+      pztsStan = "blad-czytnika";
+      console.warn(`PZTS: nowy most zawiózł (${err instanceof Error ? err.message : String(err)}) —${staryPlik?.meczePzts?.length ? " zachowuję ostatni znany stan" : " brak danych"}`);
+      if (staryPlik?.meczePzts) {
+        meczePzts = staryPlik.meczePzts;
+        MOST_KANAL = "zachowano";
+        console.log(`PZTS: zachowano ${meczePzts.length} meczów z poprzedniego pliku`);
+        const staryStan = staryPlik.zespoly?.find((z) => z.nazwa === "KTS Gliwice I")?.stan;
+        if (staryStan) stanPztsTabela = staryStan;
+        const staraTabela = (staryPlik.tabele ?? []).find((t) => t.klucz === "pzts/1lm");
+        if (staraTabela) tabelaPzts = staraTabela;
+        const starySklad = (staryPlik.sklady ?? []).find((s) => s.zespol === "KTS Gliwice I");
+        if (starySklad) skladPzts = starySklad;
+      } else {
+        console.log("PZTS: brak danych (przekaż PZTS_MECZE przy uruchomieniu ręcznym)");
       }
     }
   }
@@ -1140,7 +782,7 @@ async function main(): Promise<WynikRunu> {
     // zmienia treść → realny commit dokładnie wtedy, gdy warto to pokazać.
     zrodla: {
       szts: sztsBlad ? `blad: ${sztsBlad.slice(0, 120)}` : "ok",
-      pzts: pztsStan === "blad-czytnika" ? "blad: most i czytnik PZTS — dane przytrzymane" : (pztsStan === "pominieto" ? "pominieto" : "ok"),
+      pzts: pztsStan === "blad-czytnika" ? "blad: most PZTS — dane przytrzymane" : (pztsStan === "pominieto" ? "pominieto" : "ok"),
     },
   };
 
