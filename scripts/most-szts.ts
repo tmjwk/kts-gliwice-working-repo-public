@@ -783,5 +783,7 @@ export function porownajZMostem(
     }
   }
 
-  return { tabeleRozne, meczeRozne, meczeTylkoDirect, meczeTylkoMost, skladyRozne };
+  // v2.1 fix: nazwy zmiennych zgodne z interfejsem (latent TS2552 —
+  // bun nie typecheckuje; wybuchało w trybie shadow)
+  return { tabeleRozne, meczeRozne, meczeTylkoDirect: tylkoDirect, meczeTylkoMost: tylkoMost, skladyRozne };
 }
