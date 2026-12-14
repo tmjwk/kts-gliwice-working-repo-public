@@ -1,23 +1,7 @@
 {
-  "wygenerowano": "2026-12-14T14:27:35.190Z",
+  "wygenerowano": "2026-12-14T22:23:06.415Z",
   "przechowuje": 50,
   "runs": [
-    {
-      "start": "2026-12-08T00:47:55.955Z",
-      "czasS": 2,
-      "szts": "ok",
-      "pzts": "ok",
-      "zmieniono": false,
-      "zmiany": "bez zmian",
-      "blad": null,
-      "retry": null,
-      "skladyOdczyt": "2026-12-08T00:47:55.960Z",
-      "most": {
-        "kanal": "most-nowy",
-        "sloty": [],
-        "kanalSzts": "most"
-      }
-    },
     {
       "start": "2026-12-08T05:08:56.169Z",
       "czasS": 3,
@@ -783,6 +767,20 @@
       "zmiany": "bez zmian",
       "blad": null,
       "skladyOdczyt": "2026-12-14T14:27:33.446Z",
+      "most": {
+        "kanal": "most-nowy",
+        "kanalSzts": "most"
+      }
+    },
+    {
+      "start": "2026-12-14T22:23:02.409Z",
+      "czasS": 4,
+      "szts": "ok",
+      "pzts": "ok",
+      "zmieniono": true,
+      "zmiany": "tabele: 18/144",
+      "blad": null,
+      "skladyOdczyt": "2026-12-14T22:23:02.410Z",
       "most": {
         "kanal": "most-nowy",
         "kanalSzts": "most"

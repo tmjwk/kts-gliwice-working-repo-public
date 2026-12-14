@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-14T02:39:57.457Z",
+  "wygenerowano": "2026-12-14T22:23:02.410Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-14T02:39:57.457Z"
+      "zaktualizowano": "2026-12-14T22:23:02.410Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "16:94"
         }
       ],
-      "zaktualizowano": "2026-12-14T02:39:57.457Z"
+      "zaktualizowano": "2026-12-14T22:23:02.410Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-14T02:39:57.457Z"
+      "zaktualizowano": "2026-12-14T22:23:02.410Z"
     },
     {
       "klucz": "18/144",
@@ -433,9 +433,9 @@
         {
           "pozycja": 2,
           "nazwa": "LKS Strażak II Mikołów",
-          "mecze": 7,
-          "punkty": 11,
-          "stosunek": "40:30"
+          "mecze": 8,
+          "punkty": 13,
+          "stosunek": "48:32"
         },
         {
           "pozycja": 3,
@@ -460,14 +460,14 @@
         },
         {
           "pozycja": 6,
-          "nazwa": "AKS Mikołów",
-          "mecze": 7,
+          "nazwa": "UKS Huragan I Sosnowiec",
+          "mecze": 8,
           "punkty": 6,
-          "stosunek": "32:38"
+          "stosunek": "34:46"
         },
         {
           "pozycja": 7,
-          "nazwa": "UKS Huragan I Sosnowiec",
+          "nazwa": "AKS Mikołów",
           "mecze": 8,
           "punkty": 6,
           "stosunek": "34:46"
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-14T02:39:57.457Z"
+      "zaktualizowano": "2026-12-14T22:23:02.410Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-14T02:39:57.457Z",
+      "zaktualizowano": "2026-12-14T22:23:02.410Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-14T02:39:57.457Z",
+      "zaktualizowano": "2026-12-14T22:23:02.410Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2538,8 +2538,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-14T02:39:57.457Z",
-    "pzts": "2026-12-14T02:39:57.457Z"
+    "szts": "2026-12-14T22:23:02.410Z",
+    "pzts": "2026-12-14T22:23:02.410Z"
   },
   "zrodla": {
     "szts": "ok",
