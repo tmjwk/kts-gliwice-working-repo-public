@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-13T03:19:32.854Z",
+  "wygenerowano": "2026-12-14T02:39:57.457Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-13T03:19:32.854Z"
+      "zaktualizowano": "2026-12-14T02:39:57.457Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "16:94"
         }
       ],
-      "zaktualizowano": "2026-12-13T03:19:32.854Z"
+      "zaktualizowano": "2026-12-14T02:39:57.457Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-13T03:19:32.854Z"
+      "zaktualizowano": "2026-12-14T02:39:57.457Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-13T03:19:32.854Z"
+      "zaktualizowano": "2026-12-14T02:39:57.457Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -502,45 +502,45 @@
       "wiersze": [
         {
           "pozycja": 1,
-          "nazwa": "UKS Piast Poprawa Ostrzeszów",
+          "nazwa": "BKS Stal Bielsko-Biała",
           "mecze": 9,
           "punkty": 16,
           "stosunek": "8-0-1"
         },
         {
           "pozycja": 2,
-          "nazwa": "BKS Stal Bielsko-Biała",
-          "mecze": 8,
-          "punkty": 14,
-          "stosunek": "7-0-1"
+          "nazwa": "UKS Piast Poprawa Ostrzeszów",
+          "mecze": 9,
+          "punkty": 16,
+          "stosunek": "8-0-1"
         },
         {
           "pozycja": 3,
           "nazwa": "MATS UR Rzeszów",
-          "mecze": 7,
-          "punkty": 12,
-          "stosunek": "6-0-1"
+          "mecze": 9,
+          "punkty": 16,
+          "stosunek": "8-0-1"
         },
         {
           "pozycja": 4,
           "nazwa": "KS Naprzód Borucin",
-          "mecze": 8,
-          "punkty": 10,
-          "stosunek": "5-0-3"
+          "mecze": 9,
+          "punkty": 12,
+          "stosunek": "6-0-3"
         },
         {
           "pozycja": 5,
           "nazwa": "Advatech ZKS Zielona Góra",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 8,
-          "stosunek": "4-0-3"
+          "stosunek": "4-0-4"
         },
         {
           "pozycja": 6,
           "nazwa": "J. Sz. AZS Politechnika KATS Kraków",
-          "mecze": 8,
+          "mecze": 9,
           "punkty": 7,
-          "stosunek": "3-1-4"
+          "stosunek": "3-1-5"
         },
         {
           "pozycja": 7,
@@ -552,26 +552,26 @@
         {
           "pozycja": 8,
           "nazwa": "GMKS Strzelec Frysztak",
-          "mecze": 8,
+          "mecze": 9,
           "punkty": 4,
-          "stosunek": "2-0-6"
+          "stosunek": "2-0-7"
         },
         {
           "pozycja": 9,
           "nazwa": "PGE Fibrain AZS Politechnika Rzeszów",
-          "mecze": 8,
-          "punkty": 0,
-          "stosunek": "0-0-8"
+          "mecze": 9,
+          "punkty": 2,
+          "stosunek": "1-0-8"
         },
         {
           "pozycja": 10,
           "nazwa": "Jom-Elektro Orzeł Lizawice",
-          "mecze": 6,
+          "mecze": 8,
           "punkty": 0,
-          "stosunek": "0-0-6"
+          "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-13T03:19:32.854Z",
+      "zaktualizowano": "2026-12-14T02:39:57.457Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-13T03:19:32.854Z",
+      "zaktualizowano": "2026-12-14T02:39:57.457Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2538,8 +2538,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-13T03:19:32.854Z",
-    "pzts": "2026-12-13T03:19:32.854Z"
+    "szts": "2026-12-14T02:39:57.457Z",
+    "pzts": "2026-12-14T02:39:57.457Z"
   },
   "zrodla": {
     "szts": "ok",
