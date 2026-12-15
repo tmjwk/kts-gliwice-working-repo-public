@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-14T22:23:02.410Z",
+  "wygenerowano": "2026-12-15T07:54:41.162Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -33,7 +33,7 @@
       "nazwa": "KTS IV",
       "liga": "3. Liga Mężczyzn · gr. II",
       "tryb": "ŚZTS · automat",
-      "stan": "2. miejsce · 17 pkt",
+      "stan": "3. miejsce · 17 pkt",
       "url": "https://ligi.slzts.pl/liga/18/138/",
       "tabela": "18/138",
       "wiersz": "KTS IV Gliwice"
@@ -69,7 +69,7 @@
       "nazwa": "KTS Gliwice · amatorzy",
       "liga": "2. Śląska Liga Amatorów",
       "tryb": "ŚZTS · automat",
-      "stan": "4. miejsce · 10 pkt",
+      "stan": "3. miejsce · 12 pkt",
       "url": "https://ligi.slzts.pl/liga/18/144/",
       "tabela": "18/144",
       "wiersz": "KTS Gliwice"
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-14T22:23:02.410Z"
+      "zaktualizowano": "2026-12-15T07:54:41.162Z"
     },
     {
       "klucz": "18/138",
@@ -202,23 +202,23 @@
         {
           "pozycja": 1,
           "nazwa": "UKS Huragan Sosnowiec",
-          "mecze": 11,
-          "punkty": 20,
-          "stosunek": "75:35"
+          "mecze": 12,
+          "punkty": 22,
+          "stosunek": "85:35"
         },
         {
           "pozycja": 2,
+          "nazwa": "LKS Strażak Mikołów",
+          "mecze": 12,
+          "punkty": 18,
+          "stosunek": "86:34"
+        },
+        {
+          "pozycja": 3,
           "nazwa": "KTS IV Gliwice",
           "mecze": 11,
           "punkty": 17,
           "stosunek": "71:39"
-        },
-        {
-          "pozycja": 3,
-          "nazwa": "LKS Strażak Mikołów",
-          "mecze": 11,
-          "punkty": 16,
-          "stosunek": "78:32"
         },
         {
           "pozycja": 4,
@@ -243,17 +243,17 @@
         },
         {
           "pozycja": 7,
-          "nazwa": "KU AZS UJD Częstochowa",
-          "mecze": 11,
-          "punkty": 11,
-          "stosunek": "56:54"
+          "nazwa": "UKS Wolej Solver Ruda Śląska",
+          "mecze": 12,
+          "punkty": 13,
+          "stosunek": "63:57"
         },
         {
           "pozycja": 8,
-          "nazwa": "UKS Wolej Solver Ruda Śląska",
-          "mecze": 11,
+          "nazwa": "KU AZS UJD Częstochowa",
+          "mecze": 12,
           "punkty": 11,
-          "stosunek": "55:55"
+          "stosunek": "58:62"
         },
         {
           "pozycja": 9,
@@ -278,17 +278,17 @@
         },
         {
           "pozycja": 12,
-          "nazwa": "UKS Dąbrowiak Dąbrowa Górnicza",
-          "mecze": 11,
-          "punkty": 7,
-          "stosunek": "42:68"
-        },
-        {
-          "pozycja": 13,
           "nazwa": "TTS Polonia II Bytom",
           "mecze": 11,
           "punkty": 7,
           "stosunek": "40:70"
+        },
+        {
+          "pozycja": 13,
+          "nazwa": "UKS Dąbrowiak Dąbrowa Górnicza",
+          "mecze": 12,
+          "punkty": 7,
+          "stosunek": "42:78"
         },
         {
           "pozycja": 14,
@@ -307,12 +307,12 @@
         {
           "pozycja": 16,
           "nazwa": "LKS Ciężkowianka Jaworzno",
-          "mecze": 11,
+          "mecze": 12,
           "punkty": 0,
-          "stosunek": "16:94"
+          "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-14T22:23:02.410Z"
+      "zaktualizowano": "2026-12-15T07:54:41.162Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-14T22:23:02.410Z"
+      "zaktualizowano": "2026-12-15T07:54:41.162Z"
     },
     {
       "klucz": "18/144",
@@ -439,24 +439,24 @@
         },
         {
           "pozycja": 3,
+          "nazwa": "KTS Gliwice",
+          "mecze": 9,
+          "punkty": 12,
+          "stosunek": "47:43"
+        },
+        {
+          "pozycja": 4,
           "nazwa": "UKS Wolej Solver II Ruda Śląska",
           "mecze": 8,
           "punkty": 10,
           "stosunek": "44:36"
         },
         {
-          "pozycja": 4,
-          "nazwa": "KTS Gliwice",
-          "mecze": 8,
-          "punkty": 10,
-          "stosunek": "40:40"
-        },
-        {
           "pozycja": 5,
           "nazwa": "TKKF Aut Łagisza Będzin",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 7,
-          "stosunek": "37:33"
+          "stosunek": "40:40"
         },
         {
           "pozycja": 6,
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-14T22:23:02.410Z"
+      "zaktualizowano": "2026-12-15T07:54:41.162Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-14T22:23:02.410Z",
+      "zaktualizowano": "2026-12-15T07:54:41.162Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1430,8 +1430,8 @@
       "kolejka": 9,
       "gospodarz": "KTS Gliwice",
       "gosc": "TKKF Aut Łagisza Będzin",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "7:3",
+      "rozegrany": true,
       "liga": "2. Śląska Liga Amatorów",
       "zespoly": [
         "KTS Gliwice · amatorzy"
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-14T22:23:02.410Z",
+      "zaktualizowano": "2026-12-15T07:54:41.162Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2538,8 +2538,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-14T22:23:02.410Z",
-    "pzts": "2026-12-14T22:23:02.410Z"
+    "szts": "2026-12-15T07:54:41.162Z",
+    "pzts": "2026-12-15T07:54:41.162Z"
   },
   "zrodla": {
     "szts": "ok",
