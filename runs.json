@@ -1,23 +1,7 @@
 {
-  "wygenerowano": "2026-12-16T05:14:31.904Z",
+  "wygenerowano": "2026-12-16T07:01:23.978Z",
   "przechowuje": 50,
   "runs": [
-    {
-      "start": "2026-12-09T02:06:15.025Z",
-      "czasS": 3,
-      "szts": "ok",
-      "pzts": "ok",
-      "zmieniono": true,
-      "zmiany": "przesunięte terminy (ŚZTS): 2026-12-11→2026-12-09 ATS Ligota Łabędzka–KTS VI Gliwice · tabele: 18/144 · stan drużyn · składy (statystyki)",
-      "blad": null,
-      "retry": null,
-      "skladyOdczyt": "2026-12-09T02:06:15.028Z",
-      "most": {
-        "kanal": "most-nowy",
-        "sloty": [],
-        "kanalSzts": "most"
-      }
-    },
     {
       "start": "2026-12-09T02:10:31.656Z",
       "czasS": 3,
@@ -765,6 +749,20 @@
       "zmiany": "bez zmian",
       "blad": null,
       "skladyOdczyt": "2026-12-16T05:14:30.642Z",
+      "most": {
+        "kanal": "most-nowy",
+        "kanalSzts": "most"
+      }
+    },
+    {
+      "start": "2026-12-16T07:01:21.898Z",
+      "czasS": 2,
+      "szts": "ok",
+      "pzts": "ok",
+      "zmieniono": false,
+      "zmiany": "bez zmian",
+      "blad": null,
+      "skladyOdczyt": "2026-12-16T07:01:21.899Z",
       "most": {
         "kanal": "most-nowy",
         "kanalSzts": "most"
