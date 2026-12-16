@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-15T07:54:41.162Z",
+  "wygenerowano": "2026-12-16T03:55:01.848Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-15T07:54:41.162Z"
+      "zaktualizowano": "2026-12-16T03:55:01.848Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-15T07:54:41.162Z"
+      "zaktualizowano": "2026-12-16T03:55:01.848Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-15T07:54:41.162Z"
+      "zaktualizowano": "2026-12-16T03:55:01.848Z"
     },
     {
       "klucz": "18/144",
@@ -426,9 +426,9 @@
         {
           "pozycja": 1,
           "nazwa": "Bartek II Siemianowice",
-          "mecze": 8,
-          "punkty": 14,
-          "stosunek": "61:19"
+          "mecze": 9,
+          "punkty": 16,
+          "stosunek": "68:22"
         },
         {
           "pozycja": 2,
@@ -447,9 +447,9 @@
         {
           "pozycja": 4,
           "nazwa": "UKS Wolej Solver II Ruda Śląska",
-          "mecze": 8,
+          "mecze": 9,
           "punkty": 10,
-          "stosunek": "44:36"
+          "stosunek": "47:43"
         },
         {
           "pozycja": 5,
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-15T07:54:41.162Z"
+      "zaktualizowano": "2026-12-16T03:55:01.848Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-15T07:54:41.162Z",
+      "zaktualizowano": "2026-12-16T03:55:01.848Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-15T07:54:41.162Z",
+      "zaktualizowano": "2026-12-16T03:55:01.848Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2432,16 +2432,16 @@
     {
       "zespol": "KTS Gliwice · amatorzy",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/144/1582/kts-gliwice/",
-      "zaktualizowano": "2026-12-09T02:06:15.028Z",
+      "zaktualizowano": "2026-12-16T03:55:01.848Z",
       "zawodnicy": [
         {
           "nazwisko": "Krzysztof Piwowarski",
           "licencja": null,
           "narodowosc": "Polska",
           "rok": 1979,
-          "zwyciestwa": 9,
+          "zwyciestwa": 12,
           "porazki": 1,
-          "punkty": "9:1",
+          "punkty": "12:1",
           "skutecznosc": null
         },
         {
@@ -2450,8 +2450,8 @@
           "narodowosc": "Polska",
           "rok": 1975,
           "zwyciestwa": 9,
-          "porazki": 1,
-          "punkty": "9:1",
+          "porazki": 2,
+          "punkty": "9:2",
           "skutecznosc": null
         },
         {
@@ -2459,9 +2459,9 @@
           "licencja": null,
           "narodowosc": "Polska",
           "rok": null,
-          "zwyciestwa": 6,
-          "porazki": 18,
-          "punkty": "6:18",
+          "zwyciestwa": 7,
+          "porazki": 20,
+          "punkty": "7:20",
           "skutecznosc": null
         },
         {
@@ -2469,9 +2469,9 @@
           "licencja": null,
           "narodowosc": "Polska",
           "rok": 1982,
-          "zwyciestwa": 4,
+          "zwyciestwa": 6,
           "porazki": 8,
-          "punkty": "4:8",
+          "punkty": "6:8",
           "skutecznosc": null
         },
         {
@@ -2538,8 +2538,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-15T07:54:41.162Z",
-    "pzts": "2026-12-15T07:54:41.162Z"
+    "szts": "2026-12-16T03:55:01.848Z",
+    "pzts": "2026-12-16T03:55:01.848Z"
   },
   "zrodla": {
     "szts": "ok",
