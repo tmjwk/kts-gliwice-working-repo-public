@@ -1,5 +1,5 @@
 {
-  "wersja": "1.38.3",
-  "data": "2026-12-13T23:45:00Z",
-  "opis": "sync v2.2: ŚZTS/PZTS wyłącznie most „Most KTS do SLZTS-PZTS GS” — usunięty scraping liga.slzts.pl, r.jina, PZTS_MECZE i KANAL_SZTS/scrape/shadow; awaria=zachowano. KTS TV v1.2.7: vod_dni żywe z TV_Ustawienia (forever) + wersja dogania w Patrolu"
+  "wersja": "1.38.4",
+  "data": "2026-12-16T21:54:06Z",
+  "opis": "KTS TV v1.2 (front): archiwum transmisji podzielone na lata — grupy malejąco (2026, 2022…), „Bez daty” na końcu, licznik przy każdym roku; usunięta sekcja „Najbliższe mecze” (prośby właściciela 16.12 — terminarz zostaje na stronie głównej, TV_Mecze w arkuszu zostaje dla Patrola); WERSJA_KODU ujednolicony na 1.38.4 — koniec fałszywego komunikatu „nowsza wersja na serwerze” na gra/archiwum/tv (dryf 1.38.0/1.38.2)"
 }

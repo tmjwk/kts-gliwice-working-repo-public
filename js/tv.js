@@ -1,5 +1,6 @@
 /* ============================================================
- * KTS TV · js/tv.js · v1.38.3 (v1.1 logiki: archiwum trzyma ostatni niepusty stan — Task 228)
+ * KTS TV · js/tv.js · v1.38.4 (v1.2 logiki: archiwum w podziale na lata
+ *   + usunięta sekcja „Najbliższe mecze” — prośby właściciela 16.12)
  * ------------------------------------------------------------
  * Podstrona tv.html: renderuje stany transmisji z tv.json.
  *
@@ -16,8 +17,14 @@
  *               z dźwiękiem jest blokowany — zaczynamy plakatem
  *               i przyciskiem, lekkie dla strony);
  *   WKKRÓTCE  → kafelek zapowiedzi z datą/godziną meczu;
- *   VOD/ZAKOŃCZONA → Archiwum transmisji (lista nagrań);
- *   brak      → „cisza w eterze” + najbliższe mecze z tv.json.mecze.
+ *   VOD/ZAKOŃCZONA → Archiwum transmisji, pogrupowane na LATA (v1.2 —
+ *               prośba właściciela 16.12: lata malejąco, najnowsze
+ *               u góry; bez daty → grupa „Bez daty” na końcu);
+ *   brak      → „cisza w eterze” (v1.2: sekcja „najbliższe mecze”
+ *               na stronie usunięta — front ignoruje tv.json.mecze;
+ *               TV_Mecze w arkuszu ZOSTAJE, bo z niego Patrol
+ *               dopasowuje filmy do kalendarza; terminarz dla widza
+ *               = pasek „Najbliższe mecze" na stronie głównej).
  *
  * TRYB DEMO (?tv-demo=LIVE|WKROTCE|VOD) — DO TESTÓW BEZ RUSZANIA
  * ARKUSZA: wypełnia scenę przykładowymi danymi (lofi girl / sky news
@@ -39,13 +46,16 @@
     "/pub?gid=191595212&single=true&output=csv";
   var CO_ILE_S = 90; // odświeżenie warstwy gviz (sekundy)
 
-  var scena, meta, statusEl, archiwum, archiwumLista, archiwumCount,
-      mecze, meczeLista, meczeCount, zglos, zglosLink;
+  var scena, meta, statusEl, archiwum, archiwumLista, archiwumCount, zglos, zglosLink;
   // v1.1 (Task 228): ostatni niepusty stan archiwum. Warstwa 2 (pub co 90 s)
   // czyta TV_Transmisje, która ma 0 wierszy, dopóki GS nie przetworzy
   // zgłoszeń — bez tej pamięci pusty odczyt kasowałby archiwum z tv.json
   // (zasiew 7 VOD-ów) po 90 s od wejścia na stronę.
   var ostatnieArchiwum = [];
+  // v1.2: ostatni niepusty układ lat (kontynuacja pamięci z v1.1 —
+  // żeby pusty odczyt pub nie zostawiał pustej ramki sekcji po
+  // remoncie listy).
+  var ostatnieRoky = [];
 
   /* ---------- narzędzia ---------- */
 
@@ -175,7 +185,8 @@
     renderMeta(t);
   }
 
-  /** BRAK: cisza w eterze + (jeśli są) najbliższe mecze. */
+  /** BRAK: cisza w eterze (v1.2: bez sekcji najbliższych meczów —
+   *  usunięte na prośbę właściciela 16.12; terminarz = strona główna). */
   function renderBrak(dane) {
     scena.innerHTML =
       '<div class="tv-brak">' +
@@ -187,7 +198,6 @@
         "</p>" +
       "</div>";
     meta.hidden = true;
-    if (dane && dane.mecze && dane.mecze.length) renderMecze(dane.mecze);
   }
 
   /** Meta pod sceną: tytuł, mecz, liga, kanał. */
@@ -202,7 +212,19 @@
     meta.innerHTML = linie.join("");
   }
 
-  /** Archiwum: lista VOD/ZAKOŃCZONYCH (najnowsze z góry).
+  /** Rok transmisji (v1.2): dataTransmisji → dataMeczu → „?”.
+   *  Wszystkie 21 VOD-ów w tv.json mają niepustą dataTransmisji,
+   *  ale nowy Patrol dokarmia także z RSS — gdyby dt była pusta,
+   *  wpadnie do grupy „Bez daty”, nie zginie. */
+  function rokTransmisji(t) {
+    var d = tekst(t.dataTransmisji) || tekst(t.dataMeczu);
+    var m = /^(\d{4})-/.exec(d);
+    return m ? m[1] : "?";
+  }
+
+  /** Archiwum: VOD/ZAKOŃCZONE w podziale na LATA (v1.2, prośba
+   *  właściciela 16.12). Lata malejąco (2026 u góry, potem 2022),
+   *  w obrębie roku najnowsze z góry. „?” → sekcja „Bez daty” na końcu.
    *  v1.1: pusta lista wejściowa NIE kasuje archiwum — trzymamy ostatni
    *  niepusty stan (tv.json/zasiew). Pusty pub (arkusz 0 wierszy) nie ma
    *  prawa wygasić archiwum z innego źródła. */
@@ -213,39 +235,60 @@
     if (!vod.length) { archiwum.hidden = true; return; }
     archiwum.hidden = false;
     archiwumCount.textContent = vod.length;
-    vod.sort(function (a, b) { return (b.dataTransmisji || "").localeCompare(a.dataTransmisji || ""); });
-    archiwumLista.innerHTML = vod.map(function (t) {
-      var vid = t.videoId || videoIdZ(t.url);
-      return (
-        '<a class="tv-karta" href="' + esc(t.url) + '" target="_blank" rel="noopener">' +
-          '<span class="tv-karta-miniatura"><img src="https://i.ytimg.com/vi/' + esc(vid) + '/mqdefault.jpg" alt="" loading="lazy"></span>' +
-          '<span class="tv-karta-tresc">' +
-            '<span class="t-body" style="font-weight:600;">' + esc(t.tytul || t.mecz || "Nagranie transmisji") + "</span>" +
-            (t.mecz ? '<span class="t-small muted">' + esc(t.mecz) + "</span>" : "") +
-            '<span class="t-small t-nums muted">' +
-              (t.dataTransmisji ? esc(formatujDate(t.dataTransmisji, "")) : "") +
-              (t.kanal ? " · " + esc(t.kanal) : "") +
-            "</span>" +
-          "</span>" +
-          '<span class="tv-karta-strzalka" aria-hidden="true">↗</span>' +
-        "</a>");
+
+    // grupowanie po roku: { rok: [ transmisje ] }
+    var grupy = {};
+    vod.forEach(function (t) {
+      var r = rokTransmisji(t);
+      (grupy[r] = grupy[r] || []).push(t);
+    });
+
+    // lata malejąco; „?” (bez daty) na końcu, etykieta „Bez daty”
+    var lata = Object.keys(grupy).sort(function (a, b) {
+      if (a === "?") return 1;  // bez daty zawsze na spód
+      if (b === "?") return -1;
+      return b.localeCompare(a); // 2026 przed 2022
+    });
+
+    // sortowanie w obrębie roku: najnowsze u góry
+    lata.forEach(function (rok) {
+      grupy[rok].sort(function (a, b) {
+        return (b.dataTransmisji || "").localeCompare(a.dataTransmisji || "");
+      });
+    });
+
+    ostatnieRoky = lata;
+    archiwumLista.innerHTML = lata.map(function (rok) {
+      var etykieta = rok === "?" ? "Bez daty" : rok;
+      var html =
+        '<div class="tv-rok">' +
+          '<div class="section-head-row" style="margin-top:1.5rem;">' +
+            '<h3 class="t-h4 tv-rok-naglowek">' + esc(etykieta) + "</h3>" +
+            '<span class="badge badge--match t-nums">' + grupy[rok].length + "</span>" +
+          "</div>" +
+          '<div class="tv-lista">';
+      grupy[rok].forEach(function (t) { html += kartaArchiwum(t); });
+      html += "</div></div>";
+      return html;
     }).join("");
   }
 
-  /** Najbliższe mecze (kontekst przy „brak transmisji”). */
-  function renderMecze(lista) {
-    mecze.hidden = false;
-    meczeCount.textContent = lista.length;
-    meczeLista.innerHTML = lista.map(function (m) {
-      return (
-        '<div class="tv-karta tv-karta--mecz">' +
-          '<span class="tv-karta-tresc">' +
-            '<span class="t-body" style="font-weight:600;">' + esc(m.gospodarz) + " – " + esc(m.gosc) + "</span>" +
-            '<span class="t-small t-nums muted">' + esc(formatujDate(m.data, m.godzina)) +
-              " · " + esc(m.liga) + (m.kolejka ? " · " + esc(m.kolejka) + ". kolejka" : "") + "</span>" +
+  /** Karta jednej pozycji archiwum (wydzielone z renderArchiwum v1.2). */
+  function kartaArchiwum(t) {
+    var vid = t.videoId || videoIdZ(t.url);
+    return (
+      '<a class="tv-karta" href="' + esc(t.url) + '" target="_blank" rel="noopener">' +
+        '<span class="tv-karta-miniatura"><img src="https://i.ytimg.com/vi/' + esc(vid) + '/mqdefault.jpg" alt="" loading="lazy"></span>' +
+        '<span class="tv-karta-tresc">' +
+          '<span class="t-body" style="font-weight:600;">' + esc(t.tytul || t.mecz || "Nagranie transmisji") + "</span>" +
+          (t.mecz ? '<span class="t-small muted">' + esc(t.mecz) + "</span>" : "") +
+          '<span class="t-small t-nums muted">' +
+            (t.dataTransmisji ? esc(formatujDate(t.dataTransmisji, "")) : "") +
+            (t.kanal ? " · " + esc(t.kanal) : "") +
           "</span>" +
-        "</div>");
-    }).join("");
+        "</span>" +
+        '<span class="tv-karta-strzalka" aria-hidden="true">↗</span>' +
+      "</a>");
   }
 
   /** Player: IFrame API po kliknięciu (light — do tego momentu zero JS YT). */
@@ -317,7 +360,7 @@
     var wstazka = '<div class="tv-demo-wstazka">DEMO — dane testowe</div>';
     scena.insertAdjacentHTML("beforebegin", wstazka);
     if (typ === "VOD") {
-      renderBrak({ mecze: [] });
+      renderBrak(null);
       renderArchiwum(DEMO.VOD);
     } else {
       (typ === "LIVE" ? renderLive : renderWkrotce)(DEMO[typ]);
@@ -335,9 +378,6 @@
     archiwum = document.getElementById("tv-archiwum");
     archiwumLista = document.getElementById("tv-archiwum-lista");
     archiwumCount = document.getElementById("tv-archiwum-count");
-    mecze = document.getElementById("tv-mecze");
-    meczeLista = document.getElementById("tv-mecze-lista");
-    meczeCount = document.getElementById("tv-mecze-count");
     zglos = document.getElementById("tv-zglos");
     zglosLink = document.getElementById("tv-zglos-link");
 
@@ -356,6 +396,7 @@
         if (s.tryb === "LIVE") { renderLive(s.transmisja); pokazStatus("🔴 NA ŻYWO TERAZ"); }
         else if (s.tryb === "WKROTCE") { renderWkrotce(s.transmisja); pokazStatus("Transmisja zapowiedziana"); }
         else { renderBrak(dane); pokazStatus("Brak transmisji — aktualizacja " + (dane.aktualizacja || "?").slice(0, 16).replace("T", " ") + " UTC"); }
+        // v1.2: dane.mecze ignorowane — sekcja „Najbliższe mecze" usunięta (właściciel 16.12)
         renderArchiwum(dane.transmisje || []);
         // --- warstwa 2: gviz na żywo (CORS zweryfikowany) ---
         odswiezGviz();

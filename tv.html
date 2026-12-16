@@ -17,8 +17,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=1.38.3">
-  <link rel="stylesheet" href="css/tv.css">
+  <link rel="stylesheet" href="css/style.css?v=1.38.4">
+  <link rel="stylesheet" href="css/tv.css?v=1.38.4">
   <script>
     // Tryb dzień/noc — PRZED renderowaniem (bez mignięcia jasnym tłem):
     // wybór z localStorage, domyślnie preferencja systemu (wzór: archiwum.html)
@@ -80,27 +80,14 @@
         <!-- META pod scena: tytuł, mecz, liga — wypełnia js/tv.js -->
         <div id="tv-meta" class="tv-meta" hidden></div>
 
-        <!-- ARCHIWUM TRANSMISJI (VOD / ZAKOŃCZONE) -->
+        <!-- ARCHIWUM TRANSMISJI (VOD / ZAKOŃCZONE) — v1.38.4: podział
+             na lata (renderuje js/tv.js: 2026, 2022…, „Bez daty" na końcu) -->
         <div id="tv-archiwum" class="tv-archiwum" hidden>
           <div class="section-head-row" style="margin-top: 2.5rem;">
             <h2 class="t-h3">Archiwum transmisji</h2>
             <span class="badge badge--match t-nums" id="tv-archiwum-count">0</span>
           </div>
           <div id="tv-archiwum-lista" class="tv-lista"></div>
-        </div>
-
-        <!-- NASTĘPNE MECZE (gdy nic nie gra — kontekst „kiedy najbliższa
-             transmisja”; z tv.json.mecze, nierozegrane mecze 1LM) -->
-        <div id="tv-mecze" class="tv-mecze" hidden>
-          <div class="section-head-row" style="margin-top: 2.5rem;">
-            <h2 class="t-h3">Najbliższe mecze</h2>
-            <span class="badge badge--match t-nums" id="tv-mecze-count">0</span>
-          </div>
-          <div id="tv-mecze-lista" class="tv-lista"></div>
-          <p class="t-small muted" style="margin-top: .75rem;">
-            Transmisje zależą od kanałów nadających — status pojawi się tu,
-            gdy tylko arkusz wykryje stream.
-          </p>
         </div>
 
         <!-- ZGŁOŚ TRANSMISJĘ: link do formularza (TV_Ustawienia →
@@ -187,7 +174,7 @@
           ikona();
         });
       }
-      var WERSJA_KODU = "1.38.0";
+      var WERSJA_KODU = "1.38.4";
       var elW = document.getElementById("wersja-strony");
       fetch("wersja.json", { cache: "no-cache" })
         .then(function (r) { return r.json(); })
@@ -197,8 +184,8 @@
         .catch(function () { /* wersja niezmierzalnie istotna */ });
     })();
   </script>
-  <script src="js/tv.js?v=1.38.3" defer></script>
-  <script src="js/powrot-gora.js?v=1.38.3" defer></script>
-  <script src="js/kontakt-stopki.js?v=1.38.3" defer></script>
+  <script src="js/tv.js?v=1.38.4" defer></script>
+  <script src="js/powrot-gora.js?v=1.38.4" defer></script>
+  <script src="js/kontakt-stopki.js?v=1.38.4" defer></script>
 </body>
 </html>

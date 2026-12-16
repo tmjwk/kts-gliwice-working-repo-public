@@ -1,5 +1,6 @@
 /* ============================================================
- * KTS TV · css/tv.css · v1.0 (wdrożenie testowe, Task 210)
+ * KTS TV · css/tv.css · v1.2 (wdrożenie testowe, Task 210; podział
+ * archiwum na lata — 1.38.4)
  * Styl podstrony tv.html — DOPISEK do css/style.css (ładowany po nim),
  * używa istniejących zmiennych (--kts-*, --bg-card, --kts-line…),
  * więc tryb dzień/noc dziedziczy automatycznie. Osobny plik = łatwe
@@ -89,8 +90,13 @@
 }
 .tv-brak-ikona { font-size: 3rem; line-height: 1; margin-bottom: 1rem; }
 
-/* ----- listy (archiwum + mecze) ----- */
+/* ----- listy (archiwum + lata) ----- */
 .tv-lista { display: grid; gap: 0.75rem; }
+/* v1.2 (1.38.4): archiwum w podziale na lata — nagłówek roku z licznikiem.
+ * Pierwszy rok dostaje margines od „Archiwum transmisji" od <h2> nad nim,
+ * każdy następny od tego stylu (świeży margines widać między latami). */
+.tv-rok + .tv-rok { margin-top: 2rem; }
+.tv-rok-naglowek { margin: 0; letter-spacing: 0.04em; }
 .tv-karta {
   display: flex; align-items: center; gap: 1rem;
   padding: 0.85rem 1rem; border-radius: 12px;
@@ -107,7 +113,6 @@ a.tv-karta:hover { border-color: var(--kts-link); transform: translateY(-1px); }
 .tv-karta-tresc { display: grid; gap: 0.15rem; min-width: 0; }
 .tv-karta-tresc span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tv-karta-strzalka { margin-left: auto; color: var(--kts-text-muted); flex: 0 0 auto; }
-.tv-karta--mecz { cursor: default; }
 
 /* ----- wstążka demo ----- */
 .tv-demo-wstazka {
