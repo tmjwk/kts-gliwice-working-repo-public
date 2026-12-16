@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-16T03:55:01.848Z",
+  "wygenerowano": "2026-12-16T15:36:27.431Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-16T03:55:01.848Z"
+      "zaktualizowano": "2026-12-16T15:36:27.431Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-16T03:55:01.848Z"
+      "zaktualizowano": "2026-12-16T15:36:27.431Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-16T03:55:01.848Z"
+      "zaktualizowano": "2026-12-16T15:36:27.431Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-16T03:55:01.848Z"
+      "zaktualizowano": "2026-12-16T15:36:27.431Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -502,21 +502,21 @@
       "wiersze": [
         {
           "pozycja": 1,
-          "nazwa": "BKS Stal Bielsko-Biała",
+          "nazwa": "MATS UR Rzeszów",
           "mecze": 9,
           "punkty": 16,
           "stosunek": "8-0-1"
         },
         {
           "pozycja": 2,
-          "nazwa": "UKS Piast Poprawa Ostrzeszów",
+          "nazwa": "BKS Stal Bielsko-Biała",
           "mecze": 9,
           "punkty": 16,
           "stosunek": "8-0-1"
         },
         {
           "pozycja": 3,
-          "nazwa": "MATS UR Rzeszów",
+          "nazwa": "UKS Piast Poprawa Ostrzeszów",
           "mecze": 9,
           "punkty": 16,
           "stosunek": "8-0-1"
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-16T03:55:01.848Z",
+      "zaktualizowano": "2026-12-16T15:36:27.431Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1843,7 +1843,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-16T03:55:01.848Z",
+      "zaktualizowano": "2026-12-16T15:36:27.431Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2538,8 +2538,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-16T03:55:01.848Z",
-    "pzts": "2026-12-16T03:55:01.848Z"
+    "szts": "2026-12-16T15:36:27.431Z",
+    "pzts": "2026-12-16T15:36:27.431Z"
   },
   "zrodla": {
     "szts": "ok",
