@@ -1,23 +1,7 @@
 {
-  "wygenerowano": "2026-12-16T23:13:39.875Z",
+  "wygenerowano": "2026-12-16T23:15:35.694Z",
   "przechowuje": 50,
   "runs": [
-    {
-      "start": "2026-12-10T06:26:06.835Z",
-      "czasS": 3,
-      "szts": "ok",
-      "pzts": "ok",
-      "zmieniono": true,
-      "zmiany": "przesunięte terminy (ŚZTS): 2026-12-11→2027-01-21 LZS Chespa Żywocice–KTS II Gliwice · tabele: 18/138 · stan drużyn",
-      "blad": null,
-      "retry": null,
-      "skladyOdczyt": "2026-12-10T06:26:06.838Z",
-      "most": {
-        "kanal": "most-nowy",
-        "sloty": [],
-        "kanalSzts": "most"
-      }
-    },
     {
       "start": "2026-12-10T06:28:24.857Z",
       "czasS": 2,
@@ -749,6 +733,20 @@
       "zmiany": "bez zmian",
       "blad": null,
       "skladyOdczyt": "2026-12-16T23:13:37.708Z",
+      "most": {
+        "kanal": "most-nowy",
+        "kanalSzts": "most"
+      }
+    },
+    {
+      "start": "2026-12-16T23:15:31.216Z",
+      "czasS": 4,
+      "szts": "ok",
+      "pzts": "ok",
+      "zmieniono": false,
+      "zmiany": "bez zmian",
+      "blad": null,
+      "skladyOdczyt": "2026-12-16T23:15:31.217Z",
       "most": {
         "kanal": "most-nowy",
         "kanalSzts": "most"
