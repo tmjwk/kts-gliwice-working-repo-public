@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-16T07:30:31.149Z",
+  "aktualizacja": "2026-12-16T21:00:27.119Z",
   "zrodlo": "arkusz KTS TV · 3 zakładki (Transmisje/Mecze/Ustawienia) · wersja opublikowana (pub)",
   "zrodloMeczy": "arkusz KTS TV · zakładka TV_Mecze · wersja opublikowana (pub)",
   "zrodloArchiwum": "arkusz (0 wierszy po przetworzeniu) + ZASIEW 7 VOD-ów 1LM 2026/27 (zweryfikowane 13.12 oEmbed+watch: kolejki 2,3,4,5,6,8,10; brak w YT: k1 19.09 KATS Kraków, k7 28.11 Borucin)",
@@ -279,7 +279,48 @@
       "zaktualizowano": ""
     }
   ],
-  "mecze": [],
+  "mecze": [
+    {
+      "data": "2027-01-16",
+      "godzina": "16:00",
+      "liga": "1LM",
+      "kolejka": "11",
+      "gospodarz": "J. Sz. AZS Politechnika KATS Kraków",
+      "gosc": "KTS Gliwice"
+    },
+    {
+      "data": "2027-01-17",
+      "godzina": "16:00",
+      "liga": "1LM",
+      "kolejka": "12",
+      "gospodarz": "GMKS Strzelec Frysztak",
+      "gosc": "KTS Gliwice"
+    },
+    {
+      "data": "2027-01-30",
+      "godzina": "16:00",
+      "liga": "1LM",
+      "kolejka": "13",
+      "gospodarz": "KTS Gliwice",
+      "gosc": "Advatech ZKS Zielona Góra"
+    },
+    {
+      "data": "2027-01-31",
+      "godzina": "16:00",
+      "liga": "1LM",
+      "kolejka": "14",
+      "gospodarz": "KTS Gliwice",
+      "gosc": "Jom-Elektro Orzeł Lizawice"
+    },
+    {
+      "data": "2027-02-20",
+      "godzina": "16:00",
+      "liga": "1LM",
+      "kolejka": "15",
+      "gospodarz": "PGE Fibrain AZS Politechnika Rzeszów",
+      "gosc": "KTS Gliwice"
+    }
+  ],
   "statystyka": {
     "transmisji": 21,
     "live": 0,
