@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-16T15:36:27.431Z",
+  "wygenerowano": "2026-12-16T18:59:08.871Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-16T15:36:27.431Z"
+      "zaktualizowano": "2026-12-16T18:59:08.871Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-16T15:36:27.431Z"
+      "zaktualizowano": "2026-12-16T18:59:08.871Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-16T15:36:27.431Z"
+      "zaktualizowano": "2026-12-16T18:59:08.871Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-16T15:36:27.431Z"
+      "zaktualizowano": "2026-12-16T18:59:08.871Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-16T15:36:27.431Z",
+      "zaktualizowano": "2026-12-16T18:59:08.871Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1837,13 +1837,112 @@
       "rozegrany": true,
       "liga": "1. Liga Mężczyzn · gr. południowa",
       "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-01-16",
+      "godzina": "16:00",
+      "kolejka": 11,
+      "gospodarz": "J. Sz. AZS Politechnika KATS Kraków",
+      "gosc": "KTS Gliwice",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-01-17",
+      "godzina": "16:00",
+      "kolejka": 12,
+      "gospodarz": "GMKS Strzelec Frysztak",
+      "gosc": "KTS Gliwice",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-01-30",
+      "godzina": "16:00",
+      "kolejka": 13,
+      "gospodarz": "KTS Gliwice",
+      "gosc": "Advatech ZKS Zielona Góra",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-01-31",
+      "godzina": "16:00",
+      "kolejka": 14,
+      "gospodarz": "KTS Gliwice",
+      "gosc": "Jom-Elektro Orzeł Lizawice",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-02-20",
+      "godzina": "16:00",
+      "kolejka": 15,
+      "gospodarz": "PGE Fibrain AZS Politechnika Rzeszów",
+      "gosc": "KTS Gliwice",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-02-21",
+      "godzina": "16:00",
+      "kolejka": 16,
+      "gospodarz": "MATS UR Rzeszów",
+      "gosc": "KTS Gliwice",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-03-13",
+      "godzina": "16:00",
+      "kolejka": 17,
+      "gospodarz": "KTS Gliwice",
+      "gosc": "KS Naprzód Borucin",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-03-14",
+      "godzina": "16:00",
+      "kolejka": 18,
+      "gospodarz": "KTS Gliwice",
+      "gosc": "BKS Stal Bielsko-Biała",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
+    },
+    {
+      "dataMeczu": "2027-04-04",
+      "godzina": "16:00",
+      "kolejka": 20,
+      "gospodarz": "KTS Gliwice",
+      "gosc": "UKS Piast Poprawa Ostrzeszów",
+      "wynik": "-:-",
+      "rozegrany": false,
+      "liga": "1. Liga Mężczyzn · gr. południowa",
+      "zespol": "KTS Gliwice I"
     }
   ],
   "sklady": [
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-16T15:36:27.431Z",
+      "zaktualizowano": "2026-12-16T18:59:08.871Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2538,8 +2637,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-16T15:36:27.431Z",
-    "pzts": "2026-12-16T15:36:27.431Z"
+    "szts": "2026-12-16T18:59:08.871Z",
+    "pzts": "2026-12-16T18:59:08.871Z"
   },
   "zrodla": {
     "szts": "ok",
