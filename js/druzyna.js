@@ -239,7 +239,7 @@ function ustawIkoneTrybu() {
    wzorzec strony głównej z wynikami. „Odśwież stronę” omija cache
    przeglądarki (GitHub Pages trzyma pliki ~10 min) — dociąga HTML,
    skrypty i styl, dopiero potem przeładowuje. */
-const WERSJA_KODU = "1.38.5";
+const WERSJA_KODU = "1.38.6";
 
 /** Czy wersja „a” jest STRICT nowsza od „b” (numerycznie)? Jak app.js. */
 function nowszaWersja(a, b) {
@@ -311,18 +311,17 @@ function zglosNowaWersje(wersja) {
     });
   }
 
-  // wersja w stopce + 1.28.4: komunikat, gdy na serwerze czeka nowsza wersja
+  // 1.28.4: komunikat, gdy na serwerze czeka nowsza wersja
   // (porównanie z WERSJA_KODU — ten sam skutek co na stronie głównej;
   // ukryta przy otwieraniu karta pomija komunikat — dogoni go przy
   // kolejnym wejściu, bo nawigacja po stronie to pełne przeładowania)
   try {
     const rw = await fetch("wersja.json", { cache: "no-cache" });
-    /* 1.26.2: opis wersji trafia do STOPKI — jedno krótkie zdanie, bez atrybucji (konwencja, szczegóły: app.js pokazWersje) */
+    /* 1.38.6: stopkę rysuje js/stopka-wersja.js (klik w ostatni znak
+       rozwija opis zmian) — tu zostaje tylko toast o nowszej wersji */
     if (rw.ok) {
       const w = await rw.json();
       if (w?.wersja) {
-        $("#wersja-strony").textContent =
-          `wersja v${w.wersja}${w.opis ? " · " + w.opis : ""}`;
         if (!document.hidden && nowszaWersja(w.wersja, WERSJA_KODU)) zglosNowaWersje(w.wersja);
       }
     }

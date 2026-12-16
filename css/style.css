@@ -1172,6 +1172,26 @@ html[data-theme="night"] .team-card.medal-3 {
    od szkieletowego meta (to informacje o danych, nie o stronie). */
 .footer-zrodla { display: block; margin-bottom: 0.35rem; color: rgba(255,255,255,0.55); }
 
+/* 1.38.6: WERSJA W STOPCE — klikalny OSTATNI ZNAK numeru (właściciel
+   17.12: „niech kliknięcie w ostatni znak wersji powoduje rozwinięcie
+   opisu zmian”). Wizualnie wersja pozostaje jednym ciągiem „v1.38.6”
+   — znak dziedziczy kolor stopki, bez tła i ramki; jedyna wskazówka:
+   kropkowane podkreślenie + kursor. Drugi klik zawija (toggle).
+   Dostępność: button type=button (enter/space natywnie), aria-expanded,
+   focus-visible z obrysem. Opis = wersja.json „opis”, rozwija się
+   W LINII stopki. */
+.wersja-znak {
+  font: inherit;                    /* rozmiar/kolor z .footer-bottom */
+  color: inherit;
+  background: none; border: 0; padding: 0; margin: 0;
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+}
+.wersja-znak:hover, .wersja-znak:focus-visible { color: #fff; }
+.wersja-znak:focus-visible { outline: 2px solid var(--kts-link); outline-offset: 2px; border-radius: 3px; }
+.wersja-opis { display: block; margin-top: 0.35rem; color: rgba(255,255,255,0.55); }
+
 /* ===== galeria (v1.2.0 — prototyp) ===== */
 /* 1.37.2: KANONICZNY LINK POWROTU na stronę główną (właściciel 19.11:
    „w wielu miejscach «← Wróć na stronę główną» lub «← Strona główna»

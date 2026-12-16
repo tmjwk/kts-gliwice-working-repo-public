@@ -1,5 +1,5 @@
 {
-  "wersja": "1.38.5",
-  "data": "2026-12-16T22:13:26Z",
-  "opis": "KTS TV v1.3 (front): starsze lata archiwum ZWINIĘTE — na start tylko najnowszy rok (2026), kolejne odsłania przycisk „Pokaż rok X ↓” pod listą (wzór #gal-starsze z galerii: jeden klik = jeden rok w dół + scroll do rocznika; odświeżenie co 90 s nie zwina roku raz odsłoniętego) — prośba właściciela 16.12"
+  "wersja": "1.38.6",
+  "data": "2026-12-16T23:10:19Z",
+  "opis": "Stopka bez źródeł — tylko znacznik ostatniej synchronizacji; wersja skrócona do „KTS Gliwice 2026 · wersja v1.38.6”, a klik w ostatni znak numeru rozwija opis zmian"
 }

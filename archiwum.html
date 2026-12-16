@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=1.38.5">
+  <link rel="stylesheet" href="css/style.css?v=1.38.6">
   <script>
     // Tryb dzień/noc — PRZED renderowaniem (bez mignięcia jasnym tłem):
     // wybór z localStorage, domyślnie preferencja systemu.
@@ -168,13 +168,14 @@
           ikona();
         });
       }
-      /* 1.26.2: opis wersji trafia do STOPKI — jedno krótkie zdanie, bez atrybucji (konwencja, szczegóły: app.js pokazWersje) */
+      /* 1.38.6: stopkę wersji rysuje js/stopka-wersja.js (krótka „wersja
+         vX.Y.Z”, klik w ostatni znak rozwija opis zmian) */
       /* 1.28.4: + komunikat, gdy na serwerze czeka nowsza wersja (WERSJA_KODU —
          konwencja i pełna historia w js/app.js; sprawdzamy PRZY WEJŚCIU, bo
          nawigacja po stronie to pełne przeładowania; „Odśwież stronę” omija
          cache przeglądarki — dociąga HTML, skrypty i styl, dopiero potem
          przeładowuje; toast w stylu .toast-danych z css/style.css). */
-      var WERSJA_KODU = "1.38.5";
+      var WERSJA_KODU = "1.38.6";
       var nowszaWersja = function (a, b) {
         if (!a || !b || a === b) return false;
         var pa = String(a).split("."), pb = String(b).split(".");
@@ -218,8 +219,8 @@
       fetch("wersja.json", { cache: "no-cache" })
         .then(function (r) { return r.json(); })
         .then(function (w) {
-          var el = document.getElementById("wersja-strony");
-          if (el) el.textContent = "wersja v" + w.wersja + (w.opis ? " · " + w.opis : "");
+          /* 1.38.6: STOPKĘ rysuje js/stopka-wersja.js (klik w ostatni
+             znak rozwija opis) — tu zostaje tylko toast nowej wersji */
           /* ukryta przy otwieraniu karta pomija komunikat — dogoni go przy
              kolejnym wejściu (nawigacja = pełne przeładowanie) */
           if (w.wersja && !document.hidden && nowszaWersja(w.wersja, WERSJA_KODU)) {
@@ -229,8 +230,9 @@
         .catch(function () { /* wersja niezmierzalnie istotna */ });
     })();
   </script>
-  <script src="js/lustro-fb.js?v=1.38.5" defer></script>
-  <script src="js/powrot-gora.js?v=1.38.5" defer></script>
-  <script src="js/kontakt-stopki.js?v=1.38.5" defer></script>
+  <script src="js/lustro-fb.js?v=1.38.6" defer></script>
+  <script src="js/powrot-gora.js?v=1.38.6" defer></script>
+  <script src="js/kontakt-stopki.js?v=1.38.6" defer></script>
+  <script src="js/stopka-wersja.js?v=1.38.6" defer></script>
 </body>
 </html>

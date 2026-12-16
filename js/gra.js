@@ -272,7 +272,7 @@ const GRA_KATALOG = "gra";
 const GRA_PLIKI = ["pong.html", "index.html", "game/pong.html"];
 
 /* ===== wersja strony (konwencja v1.28.4) ===== */
-const WERSJA_KODU = "1.38.5";
+const WERSJA_KODU = "1.38.6";
 
 const $ = (sel) => document.querySelector(sel);
 
@@ -329,7 +329,8 @@ async function pokazWersje() {
     if (!res.ok) return;
     const w = await res.json();
     if (w?.wersja) {
-      $("#wersja-strony").textContent = `wersja v${w.wersja}${w.opis ? " · " + w.opis : ""}`;
+      /* 1.38.6: stopkę rysuje js/stopka-wersja.js (klik w ostatni znak
+         rozwija opis zmian) — tu zostaje tylko toast o nowszej wersji */
       if (!document.hidden && nowszaWersja(w.wersja, WERSJA_KODU)) {
         stronaToastWersja = String(w.wersja);   /* 1.32.1: toast z wejścia zapisany — watchdog nie dubluje */
         zglosNowaWersje(w.wersja);
@@ -358,8 +359,7 @@ async function cwykajNowaWersjeStrony() {
     if (!res.ok) return;
     const w = await res.json();
     if (!w?.wersja) return;
-    const stopka = $("#wersja-strony");
-    if (stopka) stopka.textContent = `wersja v${w.wersja}${w.opis ? " · " + w.opis : ""}`;
+    /* 1.38.6: stopki nie ruszamy — rysuje js/stopka-wersja.js */
     if (String(w.wersja) === stronaToastWersja) return;  /* już zgłoszone */
     if (!nowszaWersja(w.wersja, WERSJA_KODU)) return;    /* nie nowsza */
     stronaToastWersja = String(w.wersja);

@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=1.38.5">
+  <link rel="stylesheet" href="css/style.css?v=1.38.6">
   <script>
     // Tryb dzień/noc — PRZED renderowaniem (bez mignięcia jasnym tłem):
     // wybór z localStorage, domyślnie preferencja systemu.
@@ -368,21 +368,17 @@
       </div>
     </div>
     <div class="container">
-      <!-- 1.28.3: źródła danych WYŁĄCZNIE w stopce; 1.29.1 (właściciel
-           05.11: „to jest zbyt długie — zastąp tak: «Źródła: PZTS, ŚlZTS —
-           synchronizacja {timestamp}»”): wersja SKRÓCONA — nazwy
-           organizacji zamiast domen i przypisania lig; znacznik czasu
-           nadal doklejany przez js/app.js z dane.json (ostatniSync —
-           nowszy z odczytów PZTS/ŚZTS), szczegóły po obu źródłach
-           w title po hover.
-           1.34.0 (14.11): po znaczniku czasu doklejany jest KANAŁ
-           poboru danych (js/app.js z runs.json) — „źródło: Engine
-           Swap - 2.0” (nazwa od 1.34.1; dawniej „arkusz mostu”,
-           nowa metoda v2.0) albo „strony lig” (fallback).
-           Pusty = brak danych w runs.json (stary format) — stopka
-           wraca wtedy do wyglądu sprzed 1.34.0. -->
+      <!-- 1.38.6 (właściciel 17.12): bez wzmianek o źródłach — już nie
+           wymieniamy PZTS/ŚlZTS ani kanału poboru („źródło: Engine Swap
+           - 2.0”), podajemy JEDYNIE znacznik ostatniej synchronizacji
+           (js/app.js z dane.json → nowszy z odczytów). Historia: 1.28.3
+           źródła wyłącznie w stopce; 1.29.1 skrócone do nazw organizacji;
+           1.34.0 + kanał poboru z runs.json; 1.38.6 samo „Synchronizacja:”.
+           Druga linia też skrócona: „KTS Gliwice 2026 · wersja v1.38.6”
+           bez opisu — opis zmian rozwija KLIK w ostatni znak wersji
+           (js/stopka-wersja.js, ładowany na wszystkich stronach). -->
       <p class="footer-bottom t-small">
-        <span class="footer-zrodla">Źródła: PZTS, ŚlZTS — synchronizacja: <span class="t-nums" id="zrodla-stopki">—</span><span id="kanal-danych"></span></span>
+        <span class="footer-zrodla">Synchronizacja: <span class="t-nums" id="zrodla-stopki">—</span></span>
         Wdrożenie testowe (hosting statyczny, auto-sync wyników) · KTS Gliwice 2026
         · <span class="t-nums" id="wersja-strony">wersja —</span>
       </p>
@@ -422,17 +418,18 @@
   </svg>
 
   <!-- 1.15.0: wspólny silnik lustra galerii FB (używa go też teaser na tej stronie) -->
-  <script src="js/galeria-fb-core.js?v=1.38.5"></script>
+  <script src="js/galeria-fb-core.js?v=1.38.6"></script>
   <!-- 1.38.0: dane ligowe prosto z arkusza mostu (gviz) — zero tokenów,
        zero crona ligowego; fallback na stary dane.json przy awarii arkusza -->
-  <script src="js/dane-arkusz.js?v=1.38.5"></script>
-  <script src="js/app.js?v=1.38.5"></script>
-  <script src="js/lustro-fb.js?v=1.38.5" defer></script>
-  <script src="js/powrot-gora.js?v=1.38.5" defer></script>
-  <script src="js/kontakt-stopki.js?v=1.38.5" defer></script>
-  <script src="js/sponsorzy.js?v=1.38.5" defer></script>
+  <script src="js/dane-arkusz.js?v=1.38.6"></script>
+  <script src="js/app.js?v=1.38.6"></script>
+  <script src="js/lustro-fb.js?v=1.38.6" defer></script>
+  <script src="js/powrot-gora.js?v=1.38.6" defer></script>
+  <script src="js/kontakt-stopki.js?v=1.38.6" defer></script>
+  <script src="js/stopka-wersja.js?v=1.38.6" defer></script>
+  <script src="js/sponsorzy.js?v=1.38.6" defer></script>
   <!-- 1.19.0: O klubie — lustro dokumentu Google (pierwszy akapit + trójkącik) -->
-  <script src="js/o-klubie.js?v=1.38.5"></script>
+  <script src="js/o-klubie.js?v=1.38.6"></script>
 
   <!-- ===== DIALOG: pełny wpis z Facebooka (1.10.1) =====
        Klik w kafelek → powiększenie na środku ekranu; klik w zdjęcie/

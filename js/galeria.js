@@ -307,7 +307,7 @@ $("#gal-lightbox").addEventListener("click", (e) => {
    nawigacja po stronie to pełne przeładowania, a długo otwarte karty to
    wzorzec strony głównej z wynikami; „Odśwież stronę” omija cache
    przeglądarki — dociąga HTML, skrypty i styl, dopiero potem przeładowuje). */
-const WERSJA_KODU = "1.38.5";
+const WERSJA_KODU = "1.38.6";
 
 /** Czy wersja „a” jest STRICT nowsza od „b” (numerycznie)? Jak app.js. */
 function nowszaWersja(a, b) {
@@ -361,7 +361,8 @@ async function pokazWersje() {
     if (!res.ok) return;
     const w = await res.json();
     if (w?.wersja) {
-      $("#wersja-strony").textContent = `wersja v${w.wersja}${w.opis ? " · " + w.opis : ""}`;
+      // 1.38.6: stopkę rysuje js/stopka-wersja.js (klik w ostatni znak
+      // rozwija opis zmian) — tu zostaje tylko toast o nowszej wersji;
       // ukryta przy otwieraniu karta pomija komunikat — dogoni go przy
       // kolejnym wejściu (nawigacja = pełne przeładowanie)
       if (!document.hidden && nowszaWersja(w.wersja, WERSJA_KODU)) zglosNowaWersje(w.wersja);

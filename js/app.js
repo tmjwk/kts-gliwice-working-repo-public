@@ -1448,29 +1448,20 @@ function renderBadges(dane, ok) {
       "się zmieniać między odczytami — strona zawsze pokazuje najświeższe " +
       "odczytane dane.";
   }
-  // 1.28.3: ŹRÓDŁA TYLKO W STOPCE + ZNACZNIK OSTATNIEJ SYNCHRONIZACJI
-  // (właściciel 05.11: „żródła na stronie głównej (desktop/mobile)
-  // niech będą wymienione tylko w stopce… dodaj timestamp ostatniej
-  // synchronizacji”). Statyczna treść (domeny + przypisanie lig) siedzi
-  // w index.html; tu doklejamy znacznik czasu z danych — NOWSZY z dwóch
-  // odczytów (PZTS/ŚZTS), bo tyle mówi, kiedy dane strony były ostatnio
-  // świeże; oba znaczniki szczegółowo w title (hover).
-  // 1.29.1 (właściciel 05.11: „to jest zbyt długie — zastąp tak: «Źródła:
-  // PZTS, ŚlZTS — synchronizacja {timestamp}»”): statyczna treść w stopce
-  // SKRÓCONA do nazw organizacji (bez domen i przypisania lig — pełne
-  // informacje zostają w title po hover i w dialogach „Pełna tabela”);
-  // logika znacznika bez zmian.
+  // 1.38.6: STOPKA BEZ ŹRÓDEŁ (właściciel 17.12: „nie wspominaj już o
+  // źródłach, podawaj jedynie timestamp ostatniej synchronizacji”) —
+  // znika lista PZTS/ŚZTS i kanał poboru („Engine Swap - 2.0”). Zostaje
+  // SAM znacznik — nowszy z odczytów, jak dotąd; title po hover też
+  // milczy o źródłach (opisuje, co znacznik znaczy).
   const elZrodlaStopki = $("#zrodla-stopki");
   if (elZrodlaStopki) {
     const ts = [dane.ostatniSync?.szts, dane.ostatniSync?.pzts]
       .filter(Boolean).sort().pop();
     elZrodlaStopki.textContent = formatujZnacznik(ts) ?? "—";
     elZrodlaStopki.title =
-      "Moment ostatniego poprawnego odczytu każdego źródła — PZTS: "
-      + `${formatujZnacznik(dane.ostatniSync?.pzts) ?? "—"} · ŚZTS: `
-      + `${formatujZnacznik(dane.ostatniSync?.szts) ?? "—"}. Wyniki nie muszą `
-      + "się zmieniać między odczytami — strona zawsze pokazuje najświeższe "
-      + "odczytane dane.";
+      "Moment ostatniej synchronizacji danych wyników. Wyniki nie muszą się " +
+      "zmieniać między synchronizacjami — strona zawsze pokazuje najświeższe " +
+      "odczytane dane.";
   }
 }
 
@@ -1573,7 +1564,7 @@ function sledzSystemowyTryb() {
    komunikat i sprawdź natychmiast (nie częściej niż co 45 s).
 */
 
-const WERSJA_KODU = "1.38.5";
+const WERSJA_KODU = "1.38.6";
 
 /** Czy wersja „a” jest STRICT nowsza od „b” (numerycznie: 1.28.10 > 1.28.9)?
  *  Odporna na różne długości i śmieci w polu (wtedy false — milczimy). */
@@ -1593,8 +1584,9 @@ async function pokazWersje() {
     const res = await fetch("wersja.json", { cache: "no-cache" });
     if (!res.ok) return null;
     const w = await res.json();
+    // 1.38.6: STOPKI nie ruszamy — linię wersji rysuje js/stopka-wersja.js
+    // (krótka „wersja v1.38.6”, klik w ostatni znak rozwija opis zmian).
     if (w?.wersja) {
-      $("#wersja-strony").textContent = `wersja v${w.wersja}${w.opis ? " · " + w.opis : ""}`;
       // 1.28.4: karta z PRZESTARZAŁYM kodem (cache przeglądarki)? Komunikat
       // od razu przy wejściu — do v1.28.3 ten przypadek był ślepy.
       if (nowszaWersja(w.wersja, WERSJA_KODU) && !SWIEZOSC.wersjaZgloszona) {
@@ -1789,7 +1781,8 @@ async function sprawdzDane() {
         }
       }
     }
-    pokazPrzebiegiSyncu(); // panel „Automat” też na bieżąco (runs.json mały)
+    // 1.38.6: pokazPrzebiegiSyncu usunięte — kanał poboru („Engine Swap”)
+    // zniknął ze stopki wraz z wzmiankami o źródłach (właściciel 17.12).
     // czy na serwerze nie czeka nowsza wersja strony? (1.28.4: porównanie
     // z WERSJĄ URUCHOMIONEGO KODU — do v1.28.3 porównywaliśmy z wersją
     // z chwili załadowania karty, więc gość wchodzący po deployu dostawał
@@ -1837,99 +1830,6 @@ function pilnujSwiezosci() {
   zaplanujSprawdzenie();
 }
 
-/* ===== przebiegi automatu: runs.json (zapisywany przy KAŻDYM uruchomieniu) =====
-   Konwencja uzgodniona z właścicielem (01.10.2026), doprecyzowana 10.10 (1.7.2):
-     ✓ = źródło odczytane poprawnie (także gdy danych nie zmieniło —
-         „bez zmian” to również sukces),
-     „chwilowo nieodczytany” = źródło nie odpowiedziało (timeout / 0 B) —
-         na stronie zostają ostatnie znane dane.
-   Od 1.7.2 linia pokazuje JEDEN ostatni przebieg ze statusem PER ŹRÓDŁO,
-   źródła po imieniu. Poprzedni format „✗ źródło bez odpowiedzi” nie nazywał
-   źródła (atrybucja kłamała przy awarii), a „✓ AWARIA…” kleił sukces ze
-   statusem awarii innego źródła. Szczegóły techniczne pozostają w runs.json. */
-async function pokazPrzebiegiSyncu() {
-  const el = $("#cron-aktywnosc");
-  const elKanal = $("#kanal-danych"); // 1.34.0, etykiety od 1.34.1: kanał poboru w stopce
-  if (!el && !elKanal) return;
-  let runs = null;
-  try {
-    const res = await fetch("runs.json", { cache: "no-cache" });
-    if (res.ok) runs = (await res.json())?.runs ?? null;
-  } catch (e) { /* sieć — sekcja milczy */ }
-
-  /* 1.34.0 (14.11): STOPKA — skąd automat pobrał dane w ostatnim przebiegu
-     (runs.json, pole „most”). 1.34.1: kanał „most” nazywa się „Engine
-     Swap - 2.0” (nazwa właściciela z 14.11; wcześniej „arkusz mostu /
-     nowa metoda v2.0” — sync czyta arkusz Google mostu KTS→SLZTS jednym
-     pakietem gviz), „strony lig” = stary scraping (fallback). Brak pola
-     (wpisy sprzed v2.0) albo awaria sieci = pusty łańcuch — stopka wraca
-     do wyglądu sprzed 1.34.0, bez wiszącego „·”. */
-  if (elKanal) {
-    const m = runs?.[runs.length - 1]?.most;
-    const ETYKIETY_SZTS = {
-      most: "Engine Swap - 2.0",
-      scrape: "strony lig",
-      "most→scrape": "Engine Swap - 2.0 → strony lig (awaryjnie)",
-      shadow: "strony lig (Engine Swap w tle)",
-    };
-    const ETYKIETY_PZTS = {
-      "most-nowy": "Engine Swap - 2.0",
-      most: "Engine Swap - 2.0",
-      czytnik: "czytnik pzts.pl",
-      recznie: "wklejka",
-    };
-    let tekst = "";
-    let title = "";
-    if (m?.kanalSzts) {
-      const szts = ETYKIETY_SZTS[m.kanalSzts] ?? m.kanalSzts;
-      const pzts = m.kanal ? (ETYKIETY_PZTS[m.kanal] ?? m.kanal) : null;
-      tekst = " · źródło: " + szts + (pzts && pzts !== szts ? " + " + pzts : "");
-      title =
-        "Kanał poboru danych w ostatnim przebiegu automatu — ŚZTS: " + szts +
-        (pzts ? "; PZTS: " + pzts : "") +
-        ". „Engine Swap - 2.0” = nowe połączenie arkusz→strona (v2.0); przy awarii " +
-        "automat sam wraca na strony lig.";
-    }
-    elKanal.textContent = tekst;
-    if (title) elKanal.title = title;
-    else elKanal.removeAttribute("title");
-  }
-
-  if (!el) return; // panel „Automat” usunięty z widocznej strony (1.9.0)
-  if (!runs || !runs.length) {
-    el.textContent = "Automat: czekam na pierwszy zapis przebiegu…";
-    el.title =
-      "Od wersji 1.5.2 automat zapisuje każdy przebieg (także pusty) do runs.json. " +
-      "Pierwszy wpis pojawi się po najbliższym uruchomieniu crona (co 2 h).";
-    return;
-  }
-  const etykietaCzasu = (iso) => {
-    const d = new Date(iso);
-    const teraz = new Date();
-    const fmt = (x) =>
-      x.toLocaleDateString("pl-PL", { day: "2-digit", month: "2-digit", timeZone: "Europe/Warsaw" });
-    const godz = d.toLocaleTimeString("pl-PL", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Warsaw" });
-    if (fmt(d) === fmt(teraz)) return `dziś ${godz}`;
-    const wczoraj = new Date(teraz.getTime() - 86_400_000);
-    if (fmt(d) === fmt(wczoraj)) return `wczoraj ${godz}`;
-    return `${fmt(d)} ${godz}`;
-  };
-  const run = runs[runs.length - 1];
-  const sztsStan = run.szts === "ok" ? "ŚZTS ✓" : "ŚZTS chwilowo nieodczytany";
-  const pztsStan =
-    run.pzts === "ok" ? "PZTS ✓" :
-    run.pzts === "recznie" ? "PZTS ✓ (wklejka)" :
-    run.pzts === "pominieto" ? "PZTS pominięty" :
-    "PZTS chwilowo nieodczytany";
-  const przytrzymane = run.szts !== "ok" || (run.pzts !== "ok" && run.pzts !== "recznie" && run.pzts !== "pominieto");
-  el.textContent =
-    `Automat: ostatni przebieg ${etykietaCzasu(run.start)} — ${sztsStan} · ${pztsStan}` +
-    (przytrzymane ? " (pokazuję ostatnie znane dane)" : "");
-  el.title =
-    "Automat czyta źródła co 2 h (cron GitHub Actions). ✓ = odczytane poprawnie — " +
-    "także bez zmian; „chwilowo nieodczytany” = źródło nie odpowiedziało, " +
-    "na stronie zostają ostatnie znane dane. Historia: runs.json w repo.";
-}
 
 /* ===== galeria: licznik CAŁEJ galerii (badge przy nagłówku sekcji) =====
    1.16.0 (decyzja właściciela): badge ma mówić, ile zdjęć jest w CAŁEJ
@@ -2095,8 +1995,8 @@ async function renderTeaserGalerii() {
 async function start() {
   // tryb dzień/noc (ikona + klik) i menu mobilne
   obsluzPrzelacznikTrybu();
-  pokazWersje();   // 1.28.4: stopka + komunikat, gdy na serwerze czeka nowsza wersja
-  pokazPrzebiegiSyncu();
+  pokazWersje();   // 1.28.4: komunikat, gdy na serwerze czeka nowsza wersja
+  // 1.38.6: pokazPrzebiegiSyncu usunięte (stopka bez kanału poboru — właściciel 17.12)
   renderTeaserGalerii();
   wypelnijLicznikGalerii();   // 1.16.0: badge sekcji = licznik CAŁEJ galerii (bot)
   podpiezKartyDruzyn();   // 1.12.0: dialog szczegółów (kontener żyje mimo przerysowań)
