@@ -5,11 +5,14 @@
 
    Właściciel 17.12 — dwa wymagania:
    • linia ma być KRÓTKA: „KTS Gliwice 2026 · wersja v1.38.6” — bez opisu;
-   • OPIS ZMIAN rozwija KLIK w OSTATNI ZNAK numeru wersji (tu: „6”) —
-     dyskretny przycisk z kropkowanym podkreśleniem, dziedziczy kolor
-     stopki; drugi klik zawija (toggle). aria-expanded nazywa stan,
-     focus-visible daje obrys (klawiatura), enter/space działa natywnie
-     (button type=button).
+   • OPIS ZMIAN rozwija KLIK w OSTATNI ZNAK numeru wersji (tu: „6”);
+     drugi klik zawija (toggle). aria-expanded nazywa stan, enter/space
+     działa natywnie (button type=button).
+   1.38.7 (właściciel 17.12: „podświetlanie ostatniego znaku jest
+   niepotrzebne — to tylko dla tych, którzy wiedzą, że można weń
+   kliknąć”): znak jest NIEODRÓŻNIALNY od zwykłego tekstu — bez
+   podkreślenia, kursora i hovera (patrz css/style.css .wersja-znak);
+   jedyny sygnał to obrys focus-visible przy nawigacji klawiaturą.
 
    Render PODMIENIA zawartość #wersja-strony (fallback w HTML: „wersja —”),
    więc żadna stara kopia już linii nie nadpisze — te zostały usunięte.

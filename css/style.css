@@ -1174,21 +1174,22 @@ html[data-theme="night"] .team-card.medal-3 {
 
 /* 1.38.6: WERSJA W STOPCE — klikalny OSTATNI ZNAK numeru (właściciel
    17.12: „niech kliknięcie w ostatni znak wersji powoduje rozwinięcie
-   opisu zmian”). Wizualnie wersja pozostaje jednym ciągiem „v1.38.6”
-   — znak dziedziczy kolor stopki, bez tła i ramki; jedyna wskazówka:
-   kropkowane podkreślenie + kursor. Drugi klik zawija (toggle).
-   Dostępność: button type=button (enter/space natywnie), aria-expanded,
-   focus-visible z obrysem. Opis = wersja.json „opis”, rozwija się
-   W LINII stopki. */
+   opisu zmian”). Drugi klik zawija (toggle), aria-expanded nazywa stan.
+   1.38.7 (właściciel 17.12: „podświetlanie ostatniego znaku jest
+   niepotrzebne — to tylko dla tych, którzy wiedzą, że można weń
+   kliknąć”): ZERO wskazówek wizualnych — znak jest nieodróżnialny
+   od zwykłego tekstu (dziedziczy font/kolor, bez tła, ramki,
+   podkreślenia i kursora rączki). Wyjątek: focus-visible — obrys
+   pojawia się TYLKO przy nawigacji klawiaturą (Tab), myszy nie
+   pokazuje nic; to wymóg dostępności, nie podpowiedź.
+   Opis = wersja.json „opis”, rozwija się W LINII stopki. */
 .wersja-znak {
   font: inherit;                    /* rozmiar/kolor z .footer-bottom */
   color: inherit;
   background: none; border: 0; padding: 0; margin: 0;
-  cursor: pointer;
-  text-decoration: underline dotted;
-  text-underline-offset: 0.2em;
+  cursor: default;
+  -webkit-appearance: none; appearance: none; /* bez domyślnego stylu przycisku */
 }
-.wersja-znak:hover, .wersja-znak:focus-visible { color: #fff; }
 .wersja-znak:focus-visible { outline: 2px solid var(--kts-link); outline-offset: 2px; border-radius: 3px; }
 .wersja-opis { display: block; margin-top: 0.35rem; color: rgba(255,255,255,0.55); }
 

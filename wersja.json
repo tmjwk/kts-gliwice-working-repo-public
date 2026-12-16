@@ -1,5 +1,5 @@
 {
-  "wersja": "1.38.6",
-  "data": "2026-12-16T23:10:19Z",
-  "opis": "Stopka bez źródeł — tylko znacznik ostatniej synchronizacji; wersja skrócona do „KTS Gliwice 2026 · wersja v1.38.6”, a klik w ostatni znak numeru rozwija opis zmian"
+  "wersja": "1.38.7",
+  "data": "2026-12-16T23:19:33Z",
+  "opis": "Stopka bez dopisku „Wdrożenie testowe…”; klikalny znak wersji wygląda identycznie jak zwykły tekst — bez podkreślenia i kursora"
 }
