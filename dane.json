@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-16T18:59:08.871Z",
+  "wygenerowano": "2026-12-16T20:25:49.406Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -60,7 +60,7 @@
       "nazwa": "KA Krokus VII",
       "liga": "4. Liga Mężczyzn · gr. IV",
       "tryb": "ŚZTS · automat",
-      "stan": "7. miejsce · 12 pkt",
+      "stan": "8. miejsce · 12 pkt",
       "url": "https://ligi.slzts.pl/liga/18/142/",
       "tabela": "18/142",
       "wiersz": "KTS KA Krokus VII Gliwice"
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-16T18:59:08.871Z"
+      "zaktualizowano": "2026-12-16T20:25:49.406Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-16T18:59:08.871Z"
+      "zaktualizowano": "2026-12-16T20:25:49.406Z"
     },
     {
       "klucz": "18/142",
@@ -355,24 +355,24 @@
         },
         {
           "pozycja": 6,
+          "nazwa": "STS I Żernica",
+          "mecze": 10,
+          "punkty": 13,
+          "stosunek": "61:39"
+        },
+        {
+          "pozycja": 7,
           "nazwa": "LKS Młodość Rudno",
           "mecze": 10,
           "punkty": 13,
           "stosunek": "53:47"
         },
         {
-          "pozycja": 7,
-          "nazwa": "KTS KA Krokus VII Gliwice",
-          "mecze": 9,
-          "punkty": 12,
-          "stosunek": "50:40"
-        },
-        {
           "pozycja": 8,
-          "nazwa": "STS I Żernica",
-          "mecze": 9,
-          "punkty": 11,
-          "stosunek": "55:35"
+          "nazwa": "KTS KA Krokus VII Gliwice",
+          "mecze": 10,
+          "punkty": 12,
+          "stosunek": "54:46"
         },
         {
           "pozycja": 9,
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-16T18:59:08.871Z"
+      "zaktualizowano": "2026-12-16T20:25:49.406Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-16T18:59:08.871Z"
+      "zaktualizowano": "2026-12-16T20:25:49.406Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-16T18:59:08.871Z",
+      "zaktualizowano": "2026-12-16T20:25:49.406Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1443,8 +1443,8 @@
       "kolejka": 8,
       "gospodarz": "STS I Żernica",
       "gosc": "KTS KA Krokus VII Gliwice",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "6:4",
+      "rozegrany": true,
       "liga": "4. Liga Mężczyzn · gr. IV",
       "zespoly": [
         "KA Krokus VII"
@@ -1942,7 +1942,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-16T18:59:08.871Z",
+      "zaktualizowano": "2026-12-16T20:25:49.406Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2637,8 +2637,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-16T18:59:08.871Z",
-    "pzts": "2026-12-16T18:59:08.871Z"
+    "szts": "2026-12-16T20:25:49.406Z",
+    "pzts": "2026-12-16T20:25:49.406Z"
   },
   "zrodla": {
     "szts": "ok",
