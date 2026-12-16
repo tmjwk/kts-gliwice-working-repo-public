@@ -1,6 +1,6 @@
 /* ============================================================
- * KTS TV · css/tv.css · v1.2 (wdrożenie testowe, Task 210; podział
- * archiwum na lata — 1.38.4)
+ * KTS TV · css/tv.css · v1.3 (wdrożenie testowe, Task 210; lata 1.38.4;
+ * zwijanie starszych lat — 1.38.5, wzór #gal-starsze)
  * Styl podstrony tv.html — DOPISEK do css/style.css (ładowany po nim),
  * używa istniejących zmiennych (--kts-*, --bg-card, --kts-line…),
  * więc tryb dzień/noc dziedziczy automatycznie. Osobny plik = łatwe
@@ -97,6 +97,10 @@
  * każdy następny od tego stylu (świeży margines widać między latami). */
 .tv-rok + .tv-rok { margin-top: 2rem; }
 .tv-rok-naglowek { margin: 0; letter-spacing: 0.04em; }
+/* v1.3 (1.38.5): scroll po „Pokaż rok X ↓” ląduje tak, by przyklejony
+ * header nie zasłaniał nagłówka roku (wzór: .gal-album 5rem / scroll-margin
+ * w style.css 1.20.0 — patrz oklubie/galeria). */
+.tv-rok { scroll-margin-top: 4.75rem; }
 .tv-karta {
   display: flex; align-items: center; gap: 1rem;
   padding: 0.85rem 1rem; border-radius: 12px;
@@ -113,6 +117,22 @@ a.tv-karta:hover { border-color: var(--kts-link); transform: translateY(-1px); }
 .tv-karta-tresc { display: grid; gap: 0.15rem; min-width: 0; }
 .tv-karta-tresc span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tv-karta-strzalka { margin-left: auto; color: var(--kts-text-muted); flex: 0 0 auto; }
+
+/* ----- v1.3 (1.38.5): „Pokaż rok X ↓” — starsze lata zwinięte -----
+ * Wzór 1:1 z galerii (.gal-wiecej + #gal-starsze, style.css 1.26.8):
+ * wyrazista pigułka — pełna ramka i pełny kolor tekstu (przycisk jest
+ * GŁÓWNĄ drogą do starszych transmisji, nie wtórnym „pokaż więcej”).
+ * Teksty ustawia js/tv.js (etykieta zależna od najstarszego ukrytego
+ * roku). [hidden] z style.css (display:none !important) wygrywa z
+ * display:flex wrappera — pigułka znika, gdy nie ma czego odkryć. */
+.tv-wiecej-wrap { display: flex; justify-content: center; margin: 0.25rem 0 2.5rem; }
+.tv-wiecej {
+  min-height: 44px; padding: 0 1.4rem; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 0.875rem; font-weight: 600;
+  background: var(--bg-card); color: var(--kts-text);
+  border: 1px solid var(--kts-line); font-variant-numeric: tabular-nums;
+}
+.tv-wiecej:hover, .tv-wiecej:focus-visible { border-color: var(--kts-link); color: var(--kts-link); }
 
 /* ----- wstążka demo ----- */
 .tv-demo-wstazka {

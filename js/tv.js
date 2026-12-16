@@ -1,6 +1,7 @@
 /* ============================================================
- * KTS TV · js/tv.js · v1.38.4 (v1.2 logiki: archiwum w podziale na lata
- *   + usunięta sekcja „Najbliższe mecze” — prośby właściciela 16.12)
+ * KTS TV · js/tv.js · v1.38.5 (v1.3 logiki: starsze lata archiwum
+ *   zwinięte pod „Pokaż rok X ↓” — wzór #gal-starsze z galerii,
+ *   prośba właściciela 16.12)
  * ------------------------------------------------------------
  * Podstrona tv.html: renderuje stany transmisji z tv.json.
  *
@@ -19,7 +20,12 @@
  *   WKKRÓTCE  → kafelek zapowiedzi z datą/godziną meczu;
  *   VOD/ZAKOŃCZONA → Archiwum transmisji, pogrupowane na LATA (v1.2 —
  *               prośba właściciela 16.12: lata malejąco, najnowsze
- *               u góry; bez daty → grupa „Bez daty” na końcu);
+ *               u góry; bez daty → grupa „Bez daty” na końcu).
+ *               v1.3: na start rozwinięty TYLKO najnowszy rok —
+ *               starsze zwinięte pod przyciskiem „Pokaż rok X ↓”
+ *               (wzór #gal-starsze z galerii: jeden klik = jeden
+ *               rok w dół + delikatny scroll do nowego rocznika;
+ *               odświeżenie co 90 s NIE zwija roku raz odsłoniętego);
  *   brak      → „cisza w eterze” (v1.2: sekcja „najbliższe mecze”
  *               na stronie usunięta — front ignoruje tv.json.mecze;
  *               TV_Mecze w arkuszu ZOSTAJE, bo z niego Patrol
@@ -46,7 +52,8 @@
     "/pub?gid=191595212&single=true&output=csv";
   var CO_ILE_S = 90; // odświeżenie warstwy gviz (sekundy)
 
-  var scena, meta, statusEl, archiwum, archiwumLista, archiwumCount, zglos, zglosLink;
+  var scena, meta, statusEl, archiwum, archiwumLista, archiwumCount,
+      archiwumStarsze, archiwumStarszeWrap, zglos, zglosLink;
   // v1.1 (Task 228): ostatni niepusty stan archiwum. Warstwa 2 (pub co 90 s)
   // czyta TV_Transmisje, która ma 0 wierszy, dopóki GS nie przetworzy
   // zgłoszeń — bez tej pamięci pusty odczyt kasowałby archiwum z tv.json
@@ -56,6 +63,11 @@
   // żeby pusty odczyt pub nie zostawiał pustej ramki sekcji po
   // remoncie listy).
   var ostatnieRoky = [];
+  // v1.3: zwijanie starszych lat (wzór #gal-starsze). Na start odsłonięty
+  // tylko najnowszy rok; klik = +1 rok (raz odsłonięte zostaje
+  // odsłonięte także po odświeżeniu warstwy 2 — licznik, nie flaga,
+  // więc nowy rok od Patrola podnosi się sam, jeśli jest najnowszy).
+  var pokazaneRoky = 1;
 
   /* ---------- narzędzia ---------- */
 
@@ -223,8 +235,13 @@
   }
 
   /** Archiwum: VOD/ZAKOŃCZONE w podziale na LATA (v1.2, prośba
-   *  właściciela 16.12). Lata malejąco (2026 u góry, potem 2022),
+   *  właściciela 16.12) ze zwijaniem starszych lat (v1.3, wzór
+   *  #gal-starsze z galerii — prośba właściciela 16.12: „stare
+   *  transmisje zwinięte”). Lata malejąco (2026 u góry, potem 2022),
    *  w obrębie roku najnowsze z góry. „?” → sekcja „Bez daty” na końcu.
+   *  Na start rozwinięty tylko najnowszy rok; „Pokaż rok X ↓” odsłania
+   *  kolejny (jeden klik = jeden rok) i przewija do jego nagłówka.
+   *  Odświeżenie co 90 s (warstwa 2) NIE zwina roku raz odsłoniętego.
    *  v1.1: pusta lista wejściowa NIE kasuje archiwum — trzymamy ostatni
    *  niepusty stan (tv.json/zasiew). Pusty pub (arkusz 0 wierszy) nie ma
    *  prawa wygasić archiwum z innego źródła. */
@@ -232,7 +249,7 @@
     var vod = tr.filter(function (t) { return t.stan === "VOD" || t.stan === "ZAKOŃCZONA"; });
     if (vod.length) ostatnieArchiwum = vod;
     vod = ostatnieArchiwum;
-    if (!vod.length) { archiwum.hidden = true; return; }
+    if (!vod.length) { archiwum.hidden = true; if (archiwumStarszeWrap) archiwumStarszeWrap.hidden = true; return; }
     archiwum.hidden = false;
     archiwumCount.textContent = vod.length;
 
@@ -258,19 +275,50 @@
     });
 
     ostatnieRoky = lata;
-    archiwumLista.innerHTML = lata.map(function (rok) {
+    // v1.3: licznik pokazanych nie może uciec poza zakres po zmianie
+    // danych (np. Patrol dodał rok → slice niczego nie utnie).
+    if (pokazaneRoky > lata.length) pokazaneRoky = lata.length;
+    if (pokazaneRoky < 1) pokazaneRoky = 1;
+
+    var html = lata.slice(0, pokazaneRoky).map(function (rok) {
       var etykieta = rok === "?" ? "Bez daty" : rok;
-      var html =
-        '<div class="tv-rok">' +
+      var blok =
+        '<div class="tv-rok" data-rok="' + esc(rok) + '">' +
           '<div class="section-head-row" style="margin-top:1.5rem;">' +
             '<h3 class="t-h4 tv-rok-naglowek">' + esc(etykieta) + "</h3>" +
             '<span class="badge badge--match t-nums">' + grupy[rok].length + "</span>" +
           "</div>" +
           '<div class="tv-lista">';
-      grupy[rok].forEach(function (t) { html += kartaArchiwum(t); });
-      html += "</div></div>";
-      return html;
+      grupy[rok].forEach(function (t) { blok += kartaArchiwum(t); });
+      blok += "</div></div>";
+      return blok;
     }).join("");
+    archiwumLista.innerHTML = html;
+
+    // v1.3: przycisk „Pokaż rok X ↓” (wzór #gal-starsze) — żyje tylko,
+    // gdy zostało coś zwinięte. Etykieta = najstarszy NIEpokazany rok.
+    if (archiwumStarszeWrap) {
+      var nastepny = lata[pokazaneRoky];
+      archiwumStarszeWrap.hidden = nastepny === undefined;
+      if (nastepny !== undefined && archiwumStarsze) {
+        var etykietaN = nastepny === "?" ? "Bez daty" : nastepny;
+        archiwumStarsze.textContent = "Pokaż rok " + etykietaN + " ↓";
+        archiwumStarsze.setAttribute("aria-label",
+          "Rozwiń archiwum transmisji z roku " + etykietaN);
+      }
+    }
+  }
+
+  /** v1.3: klik „Pokaż rok X ↓” (wzór przyciskuStarsze z galerii):
+   *  +1 rok, re-render, delikatny scroll do nagłówka nowego rocznika
+   *  (scroll-margin-top chroni przed przyklejonym headerem). */
+  function pokazKolejnyRok() {
+    if (!ostatnieRoky.length) return;
+    if (pokazaneRoky >= ostatnieRoky.length) return;
+    pokazaneRoky += 1;
+    renderArchiwum(ostatnieArchiwum);
+    var cel = archiwumLista.querySelector('.tv-rok[data-rok="' + ostatnieRoky[pokazaneRoky - 1] + '"]');
+    if (cel) cel.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   /** Karta jednej pozycji archiwum (wydzielone z renderArchiwum v1.2). */
@@ -378,8 +426,13 @@
     archiwum = document.getElementById("tv-archiwum");
     archiwumLista = document.getElementById("tv-archiwum-lista");
     archiwumCount = document.getElementById("tv-archiwum-count");
+    archiwumStarsze = document.getElementById("tv-starsze");
+    archiwumStarszeWrap = document.getElementById("tv-starsze-wrap");
     zglos = document.getElementById("tv-zglos");
     zglosLink = document.getElementById("tv-zglos-link");
+
+    // v1.3: „Pokaż rok X ↓” (wzór #gal-starsze) — jeden klik = jeden rok
+    if (archiwumStarsze) archiwumStarsze.addEventListener("click", pokazKolejnyRok);
 
     var demo = jestDemo();
     if (demo) { renderDemo(demo); return; }

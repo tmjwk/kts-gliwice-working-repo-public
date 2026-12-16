@@ -1,5 +1,5 @@
 {
-  "wersja": "1.38.4",
-  "data": "2026-12-16T21:54:06Z",
-  "opis": "KTS TV v1.2 (front): archiwum transmisji podzielone na lata — grupy malejąco (2026, 2022…), „Bez daty” na końcu, licznik przy każdym roku; usunięta sekcja „Najbliższe mecze” (prośby właściciela 16.12 — terminarz zostaje na stronie głównej, TV_Mecze w arkuszu zostaje dla Patrola); WERSJA_KODU ujednolicony na 1.38.4 — koniec fałszywego komunikatu „nowsza wersja na serwerze” na gra/archiwum/tv (dryf 1.38.0/1.38.2)"
+  "wersja": "1.38.5",
+  "data": "2026-12-16T22:13:26Z",
+  "opis": "KTS TV v1.3 (front): starsze lata archiwum ZWINIĘTE — na start tylko najnowszy rok (2026), kolejne odsłania przycisk „Pokaż rok X ↓” pod listą (wzór #gal-starsze z galerii: jeden klik = jeden rok w dół + scroll do rocznika; odświeżenie co 90 s nie zwina roku raz odsłoniętego) — prośba właściciela 16.12"
 }

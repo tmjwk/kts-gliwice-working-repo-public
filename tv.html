@@ -17,8 +17,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=1.38.4">
-  <link rel="stylesheet" href="css/tv.css?v=1.38.4">
+  <link rel="stylesheet" href="css/style.css?v=1.38.5">
+  <link rel="stylesheet" href="css/tv.css?v=1.38.5">
   <script>
     // Tryb dzień/noc — PRZED renderowaniem (bez mignięcia jasnym tłem):
     // wybór z localStorage, domyślnie preferencja systemu (wzór: archiwum.html)
@@ -80,14 +80,19 @@
         <!-- META pod scena: tytuł, mecz, liga — wypełnia js/tv.js -->
         <div id="tv-meta" class="tv-meta" hidden></div>
 
-        <!-- ARCHIWUM TRANSMISJI (VOD / ZAKOŃCZONE) — v1.38.4: podział
-             na lata (renderuje js/tv.js: 2026, 2022…, „Bez daty" na końcu) -->
+        <!-- ARCHIWUM TRANSMISJI (VOD / ZAKOŃCZONE) — v1.38.5: podział na
+             lata (js/tv.js: 2026, 2022…, „Bez daty" na końcu) + ZWIJANIE
+             starszych lat (wzór #gal-starsze z galerii): na start tylko
+             najnowszy rok, kolejne odsłania przycisk pod listą -->
         <div id="tv-archiwum" class="tv-archiwum" hidden>
           <div class="section-head-row" style="margin-top: 2.5rem;">
             <h2 class="t-h3">Archiwum transmisji</h2>
             <span class="badge badge--match t-nums" id="tv-archiwum-count">0</span>
           </div>
           <div id="tv-archiwum-lista" class="tv-lista"></div>
+          <div class="tv-wiecej-wrap" id="tv-starsze-wrap" hidden>
+            <button class="tv-wiecej" id="tv-starsze" type="button">Pokaż rok 2022 ↓</button>
+          </div>
         </div>
 
         <!-- ZGŁOŚ TRANSMISJĘ: link do formularza (TV_Ustawienia →
@@ -174,7 +179,7 @@
           ikona();
         });
       }
-      var WERSJA_KODU = "1.38.4";
+      var WERSJA_KODU = "1.38.5";
       var elW = document.getElementById("wersja-strony");
       fetch("wersja.json", { cache: "no-cache" })
         .then(function (r) { return r.json(); })
@@ -184,8 +189,8 @@
         .catch(function () { /* wersja niezmierzalnie istotna */ });
     })();
   </script>
-  <script src="js/tv.js?v=1.38.4" defer></script>
-  <script src="js/powrot-gora.js?v=1.38.4" defer></script>
-  <script src="js/kontakt-stopki.js?v=1.38.4" defer></script>
+  <script src="js/tv.js?v=1.38.5" defer></script>
+  <script src="js/powrot-gora.js?v=1.38.5" defer></script>
+  <script src="js/kontakt-stopki.js?v=1.38.5" defer></script>
 </body>
 </html>
