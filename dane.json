@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-17T01:27:15.757Z",
+  "wygenerowano": "2026-12-17T06:29:56.961Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-17T01:27:15.757Z"
+      "zaktualizowano": "2026-12-17T06:29:56.961Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-17T01:27:15.757Z"
+      "zaktualizowano": "2026-12-17T06:29:56.961Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-17T01:27:15.757Z"
+      "zaktualizowano": "2026-12-17T06:29:56.961Z"
     },
     {
       "klucz": "18/144",
@@ -433,9 +433,9 @@
         {
           "pozycja": 2,
           "nazwa": "LKS Strażak II Mikołów",
-          "mecze": 8,
-          "punkty": 13,
-          "stosunek": "48:32"
+          "mecze": 9,
+          "punkty": 15,
+          "stosunek": "56:34"
         },
         {
           "pozycja": 3,
@@ -453,21 +453,21 @@
         },
         {
           "pozycja": 5,
+          "nazwa": "AKS Mikołów",
+          "mecze": 9,
+          "punkty": 8,
+          "stosunek": "41:49"
+        },
+        {
+          "pozycja": 6,
           "nazwa": "TKKF Aut Łagisza Będzin",
           "mecze": 8,
           "punkty": 7,
           "stosunek": "40:40"
         },
         {
-          "pozycja": 6,
-          "nazwa": "UKS Huragan I Sosnowiec",
-          "mecze": 8,
-          "punkty": 6,
-          "stosunek": "34:46"
-        },
-        {
           "pozycja": 7,
-          "nazwa": "AKS Mikołów",
+          "nazwa": "UKS Huragan I Sosnowiec",
           "mecze": 8,
           "punkty": 6,
           "stosunek": "34:46"
@@ -482,19 +482,19 @@
         {
           "pozycja": 9,
           "nazwa": "UKS Wolej Solver III Ruda Śląska",
-          "mecze": 8,
+          "mecze": 9,
           "punkty": 4,
-          "stosunek": "30:50"
+          "stosunek": "32:58"
         },
         {
           "pozycja": 10,
           "nazwa": "UKS Ikar Mierzęcice",
-          "mecze": 7,
+          "mecze": 8,
           "punkty": 3,
-          "stosunek": "30:40"
+          "stosunek": "33:47"
         }
       ],
-      "zaktualizowano": "2026-12-17T01:27:15.757Z"
+      "zaktualizowano": "2026-12-17T06:29:56.961Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-17T01:27:15.757Z",
+      "zaktualizowano": "2026-12-17T06:29:56.961Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1942,7 +1942,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-17T01:27:15.757Z",
+      "zaktualizowano": "2026-12-17T06:29:56.961Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2637,8 +2637,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-17T01:27:15.757Z",
-    "pzts": "2026-12-17T01:27:15.757Z"
+    "szts": "2026-12-17T06:29:56.961Z",
+    "pzts": "2026-12-17T06:29:56.961Z"
   },
   "zrodla": {
     "szts": "ok",
