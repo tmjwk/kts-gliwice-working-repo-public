@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-17T22:13:54.918Z",
+  "wygenerowano": "2026-12-17T23:50:05.731Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -15,7 +15,7 @@
       "nazwa": "KTS II",
       "liga": "2. Liga Mężczyzn",
       "tryb": "ŚZTS · automat",
-      "stan": "7. miejsce · 14 pkt",
+      "stan": "8. miejsce · 14 pkt",
       "url": "https://ligi.slzts.pl/liga/18/136/",
       "tabela": "18/136",
       "wiersz": "KTS II Gliwice"
@@ -124,17 +124,17 @@
         },
         {
           "pozycja": 7,
-          "nazwa": "KTS II Gliwice",
-          "mecze": 10,
-          "punkty": 14,
-          "stosunek": "64:36"
+          "nazwa": "KTS Olimpijczyk Zawiercie",
+          "mecze": 12,
+          "punkty": 15,
+          "stosunek": "70:50"
         },
         {
           "pozycja": 8,
-          "nazwa": "KTS Olimpijczyk Zawiercie",
+          "nazwa": "KTS II Gliwice",
           "mecze": 11,
-          "punkty": 13,
-          "stosunek": "64:46"
+          "punkty": 14,
+          "stosunek": "68:42"
         },
         {
           "pozycja": 9,
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-17T22:13:54.918Z"
+      "zaktualizowano": "2026-12-17T23:50:05.731Z"
     },
     {
       "klucz": "18/138",
@@ -312,7 +312,7 @@
           "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-17T22:13:54.918Z"
+      "zaktualizowano": "2026-12-17T23:50:05.731Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-17T22:13:54.918Z"
+      "zaktualizowano": "2026-12-17T23:50:05.731Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "33:47"
         }
       ],
-      "zaktualizowano": "2026-12-17T22:13:54.918Z"
+      "zaktualizowano": "2026-12-17T23:50:05.731Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-17T22:13:54.918Z",
+      "zaktualizowano": "2026-12-17T23:50:05.731Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1456,8 +1456,8 @@
       "kolejka": 8,
       "gospodarz": "KTS II Gliwice",
       "gosc": "KTS Olimpijczyk Zawiercie",
-      "wynik": "-:-",
-      "rozegrany": false,
+      "wynik": "4:6",
+      "rozegrany": true,
       "liga": "2. Liga Mężczyzn",
       "zespoly": [
         "KTS II"
@@ -1942,7 +1942,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-17T22:13:54.918Z",
+      "zaktualizowano": "2026-12-17T23:50:05.731Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2029,16 +2029,16 @@
     {
       "zespol": "KTS II",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/136/1480/kts-ii-gliwice/",
-      "zaktualizowano": "2026-12-05T03:40:30.954Z",
+      "zaktualizowano": "2026-12-17T23:50:05.731Z",
       "zawodnicy": [
         {
           "nazwisko": "Bartosz Kwodawski",
           "licencja": "01592",
           "narodowosc": "Polska",
           "rok": 1980,
-          "zwyciestwa": 17,
+          "zwyciestwa": 18,
           "porazki": 3,
-          "punkty": "51:9",
+          "punkty": "54:9",
           "skutecznosc": null
         },
         {
@@ -2047,8 +2047,8 @@
           "narodowosc": "Polska",
           "rok": 1981,
           "zwyciestwa": 13,
-          "porazki": 7,
-          "punkty": "35:21",
+          "porazki": 9,
+          "punkty": "35:27",
           "skutecznosc": null
         },
         {
@@ -2136,16 +2136,26 @@
     {
       "zespol": "KTS III",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/136/1481/kts-iii-gliwice/",
-      "zaktualizowano": "2026-12-13T03:19:32.854Z",
+      "zaktualizowano": "2026-12-17T23:50:05.731Z",
       "zawodnicy": [
         {
           "nazwisko": "Michał Rosiek",
           "licencja": "08894",
           "narodowosc": "Polska",
           "rok": 1995,
-          "zwyciestwa": 6,
+          "zwyciestwa": 8,
           "porazki": 12,
-          "punkty": "12:26",
+          "punkty": "16:26",
+          "skutecznosc": null
+        },
+        {
+          "nazwisko": "Jakub Dąbrowski",
+          "licencja": "08885",
+          "narodowosc": "Polska",
+          "rok": 2001,
+          "zwyciestwa": 5,
+          "porazki": 15,
+          "punkty": "15:45",
           "skutecznosc": null
         },
         {
@@ -2154,18 +2164,8 @@
           "narodowosc": "Polska",
           "rok": 2003,
           "zwyciestwa": 5,
-          "porazki": 15,
-          "punkty": "10:34",
-          "skutecznosc": null
-        },
-        {
-          "nazwisko": "Jakub Dąbrowski",
-          "licencja": "08885",
-          "narodowosc": "Polska",
-          "rok": 2001,
-          "zwyciestwa": 3,
-          "porazki": 15,
-          "punkty": "9:45",
+          "porazki": 16,
+          "punkty": "10:36",
           "skutecznosc": null
         },
         {
@@ -2174,8 +2174,8 @@
           "narodowosc": "Polska",
           "rok": 1994,
           "zwyciestwa": 1,
-          "porazki": 19,
-          "punkty": "3:57",
+          "porazki": 21,
+          "punkty": "3:63",
           "skutecznosc": null
         },
         {
@@ -2454,16 +2454,26 @@
     {
       "zespol": "KA Krokus VII",
       "zrodlo": "https://ligi.slzts.pl/druzyna/18/142/1558/kts-ka-krokus-vii-gliwice/",
-      "zaktualizowano": "2026-12-11T04:47:00.862Z",
+      "zaktualizowano": "2026-12-17T23:50:05.731Z",
       "zawodnicy": [
         {
           "nazwisko": "Andrzej Żamojda",
           "licencja": "11334",
           "narodowosc": "Polska",
           "rok": 1962,
-          "zwyciestwa": 14,
+          "zwyciestwa": 16,
           "porazki": 4,
-          "punkty": "14:4",
+          "punkty": "16:4",
+          "skutecznosc": null
+        },
+        {
+          "nazwisko": "Jacek Prusaczyk",
+          "licencja": "11331",
+          "narodowosc": "Polska",
+          "rok": 1973,
+          "zwyciestwa": 12,
+          "porazki": 8,
+          "punkty": "12:8",
           "skutecznosc": null
         },
         {
@@ -2472,18 +2482,8 @@
           "narodowosc": "Polska",
           "rok": 1986,
           "zwyciestwa": 12,
-          "porazki": 4,
-          "punkty": "12:4",
-          "skutecznosc": null
-        },
-        {
-          "nazwisko": "Jacek Prusaczyk",
-          "licencja": "11331",
-          "narodowosc": "Polska",
-          "rok": 1973,
-          "zwyciestwa": 10,
-          "porazki": 8,
-          "punkty": "10:8",
+          "porazki": 6,
+          "punkty": "12:6",
           "skutecznosc": null
         },
         {
@@ -2502,8 +2502,8 @@
           "narodowosc": "Polska",
           "rok": 1971,
           "zwyciestwa": 2,
-          "porazki": 6,
-          "punkty": "2:6",
+          "porazki": 8,
+          "punkty": "2:8",
           "skutecznosc": null
         },
         {
@@ -2637,8 +2637,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-17T22:13:54.918Z",
-    "pzts": "2026-12-17T22:13:54.918Z"
+    "szts": "2026-12-17T23:50:05.731Z",
+    "pzts": "2026-12-17T23:50:05.731Z"
   },
   "zrodla": {
     "szts": "ok",
