@@ -1,23 +1,7 @@
 {
-  "wygenerowano": "2026-12-17T20:49:44.411Z",
+  "wygenerowano": "2026-12-17T22:13:57.109Z",
   "przechowuje": 50,
   "runs": [
-    {
-      "start": "2026-12-11T23:42:38.778Z",
-      "czasS": 5,
-      "szts": "ok",
-      "pzts": "ok",
-      "zmieniono": true,
-      "zmiany": "tabele: 18/136",
-      "blad": null,
-      "retry": null,
-      "skladyOdczyt": "2026-12-11T23:42:38.780Z",
-      "most": {
-        "kanal": "most-nowy",
-        "sloty": [],
-        "kanalSzts": "most"
-      }
-    },
     {
       "start": "2026-12-11T23:52:44.982Z",
       "czasS": 3,
@@ -727,6 +711,20 @@
       "zmiany": "bez zmian",
       "blad": null,
       "skladyOdczyt": "2026-12-17T20:49:42.435Z",
+      "most": {
+        "kanal": "most-nowy",
+        "kanalSzts": "most"
+      }
+    },
+    {
+      "start": "2026-12-17T22:13:54.917Z",
+      "czasS": 2,
+      "szts": "ok",
+      "pzts": "ok",
+      "zmieniono": true,
+      "zmiany": "+3 wyniki (ŚZTS) · tabele: 18/136, 18/138, 18/142 · stan drużyn",
+      "blad": null,
+      "skladyOdczyt": "2026-12-17T22:13:54.918Z",
       "most": {
         "kanal": "most-nowy",
         "kanalSzts": "most"
