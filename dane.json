@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-17T06:29:56.961Z",
+  "wygenerowano": "2026-12-17T20:44:58.402Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-17T06:29:56.961Z"
+      "zaktualizowano": "2026-12-17T20:44:58.402Z"
     },
     {
       "klucz": "18/138",
@@ -271,38 +271,38 @@
         },
         {
           "pozycja": 11,
+          "nazwa": "MKS Siemianowiczanka Siemianowice Śl.",
+          "mecze": 12,
+          "punkty": 8,
+          "stosunek": "52:68"
+        },
+        {
+          "pozycja": 12,
           "nazwa": "KS Unia Kalety",
           "mecze": 11,
           "punkty": 8,
           "stosunek": "43:67"
         },
         {
-          "pozycja": 12,
+          "pozycja": 13,
           "nazwa": "UKS Dąbrowiak Dąbrowa Górnicza",
           "mecze": 12,
           "punkty": 7,
           "stosunek": "42:78"
         },
         {
-          "pozycja": 13,
+          "pozycja": 14,
           "nazwa": "TTS Polonia II Bytom",
           "mecze": 12,
           "punkty": 7,
           "stosunek": "41:79"
         },
         {
-          "pozycja": 14,
-          "nazwa": "MKS Siemianowiczanka Siemianowice Śl.",
-          "mecze": 11,
-          "punkty": 6,
-          "stosunek": "43:67"
-        },
-        {
           "pozycja": 15,
           "nazwa": "MUKSTS Czerwionka Leszczyny",
-          "mecze": 11,
+          "mecze": 12,
           "punkty": 4,
-          "stosunek": "47:63"
+          "stosunek": "48:72"
         },
         {
           "pozycja": 16,
@@ -312,7 +312,7 @@
           "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-17T06:29:56.961Z"
+      "zaktualizowano": "2026-12-17T20:44:58.402Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-17T06:29:56.961Z"
+      "zaktualizowano": "2026-12-17T20:44:58.402Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "33:47"
         }
       ],
-      "zaktualizowano": "2026-12-17T06:29:56.961Z"
+      "zaktualizowano": "2026-12-17T20:44:58.402Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-17T06:29:56.961Z",
+      "zaktualizowano": "2026-12-17T20:44:58.402Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1942,7 +1942,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-17T06:29:56.961Z",
+      "zaktualizowano": "2026-12-17T20:44:58.402Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2637,8 +2637,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-17T06:29:56.961Z",
-    "pzts": "2026-12-17T06:29:56.961Z"
+    "szts": "2026-12-17T20:44:58.402Z",
+    "pzts": "2026-12-17T20:44:58.402Z"
   },
   "zrodla": {
     "szts": "ok",
