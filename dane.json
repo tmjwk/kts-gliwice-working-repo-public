@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-16T20:25:49.406Z",
+  "wygenerowano": "2026-12-17T01:27:15.757Z",
   "sezon": "2026/27",
   "zespoly": [
     {
@@ -33,7 +33,7 @@
       "nazwa": "KTS IV",
       "liga": "3. Liga Mężczyzn · gr. II",
       "tryb": "ŚZTS · automat",
-      "stan": "3. miejsce · 17 pkt",
+      "stan": "5. miejsce · 17 pkt",
       "url": "https://ligi.slzts.pl/liga/18/138/",
       "tabela": "18/138",
       "wiersz": "KTS IV Gliwice"
@@ -153,9 +153,9 @@
         {
           "pozycja": 11,
           "nazwa": "MKS Skarbek II Tarnowskie Góry",
-          "mecze": 12,
-          "punkty": 8,
-          "stosunek": "50:70"
+          "mecze": 13,
+          "punkty": 10,
+          "stosunek": "58:72"
         },
         {
           "pozycja": 12,
@@ -174,9 +174,9 @@
         {
           "pozycja": 14,
           "nazwa": "GUKS Byczyna",
-          "mecze": 11,
+          "mecze": 12,
           "punkty": 2,
-          "stosunek": "27:83"
+          "stosunek": "29:91"
         },
         {
           "pozycja": 15,
@@ -193,7 +193,7 @@
           "stosunek": "13:107"
         }
       ],
-      "zaktualizowano": "2026-12-16T20:25:49.406Z"
+      "zaktualizowano": "2026-12-17T01:27:15.757Z"
     },
     {
       "klucz": "18/138",
@@ -215,31 +215,31 @@
         },
         {
           "pozycja": 3,
+          "nazwa": "UKS Feniks Pyskowice",
+          "mecze": 12,
+          "punkty": 18,
+          "stosunek": "86:34"
+        },
+        {
+          "pozycja": 4,
+          "nazwa": "KS Mysław II Mysłowice",
+          "mecze": 12,
+          "punkty": 18,
+          "stosunek": "75:45"
+        },
+        {
+          "pozycja": 5,
           "nazwa": "KTS IV Gliwice",
           "mecze": 11,
           "punkty": 17,
           "stosunek": "71:39"
         },
         {
-          "pozycja": 4,
-          "nazwa": "UKS Feniks Pyskowice",
-          "mecze": 11,
-          "punkty": 16,
-          "stosunek": "77:33"
-        },
-        {
-          "pozycja": 5,
+          "pozycja": 6,
           "nazwa": "MKS Skarbek III Tarnowskie Góry",
           "mecze": 11,
           "punkty": 16,
           "stosunek": "70:40"
-        },
-        {
-          "pozycja": 6,
-          "nazwa": "KS Mysław II Mysłowice",
-          "mecze": 11,
-          "punkty": 16,
-          "stosunek": "69:41"
         },
         {
           "pozycja": 7,
@@ -265,9 +265,9 @@
         {
           "pozycja": 10,
           "nazwa": "GLKS Lot Konopiska",
-          "mecze": 11,
+          "mecze": 12,
           "punkty": 10,
-          "stosunek": "47:63"
+          "stosunek": "51:69"
         },
         {
           "pozycja": 11,
@@ -278,17 +278,17 @@
         },
         {
           "pozycja": 12,
-          "nazwa": "TTS Polonia II Bytom",
-          "mecze": 11,
-          "punkty": 7,
-          "stosunek": "40:70"
-        },
-        {
-          "pozycja": 13,
           "nazwa": "UKS Dąbrowiak Dąbrowa Górnicza",
           "mecze": 12,
           "punkty": 7,
           "stosunek": "42:78"
+        },
+        {
+          "pozycja": 13,
+          "nazwa": "TTS Polonia II Bytom",
+          "mecze": 12,
+          "punkty": 7,
+          "stosunek": "41:79"
         },
         {
           "pozycja": 14,
@@ -312,7 +312,7 @@
           "stosunek": "18:102"
         }
       ],
-      "zaktualizowano": "2026-12-16T20:25:49.406Z"
+      "zaktualizowano": "2026-12-17T01:27:15.757Z"
     },
     {
       "klucz": "18/142",
@@ -417,7 +417,7 @@
           "stosunek": "22:78"
         }
       ],
-      "zaktualizowano": "2026-12-16T20:25:49.406Z"
+      "zaktualizowano": "2026-12-17T01:27:15.757Z"
     },
     {
       "klucz": "18/144",
@@ -494,7 +494,7 @@
           "stosunek": "30:40"
         }
       ],
-      "zaktualizowano": "2026-12-16T20:25:49.406Z"
+      "zaktualizowano": "2026-12-17T01:27:15.757Z"
     },
     {
       "klucz": "pzts/1lm",
@@ -571,7 +571,7 @@
           "stosunek": "0-0-8"
         }
       ],
-      "zaktualizowano": "2026-12-16T20:25:49.406Z",
+      "zaktualizowano": "2026-12-17T01:27:15.757Z",
       "kolumna4": "Z–R–P"
     }
   ],
@@ -1942,7 +1942,7 @@
     {
       "zespol": "KTS Gliwice I",
       "zrodlo": "https://pzts.pl/rozgrywki-ligowe/druzyna/960/",
-      "zaktualizowano": "2026-12-16T20:25:49.406Z",
+      "zaktualizowano": "2026-12-17T01:27:15.757Z",
       "zawodnicy": [
         {
           "nazwisko": "Yunchyk Valentyn",
@@ -2637,8 +2637,8 @@
     }
   ],
   "ostatniSync": {
-    "szts": "2026-12-16T20:25:49.406Z",
-    "pzts": "2026-12-16T20:25:49.406Z"
+    "szts": "2026-12-17T01:27:15.757Z",
+    "pzts": "2026-12-17T01:27:15.757Z"
   },
   "zrodla": {
     "szts": "ok",
