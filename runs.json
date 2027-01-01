@@ -1,21 +1,7 @@
 {
-  "wygenerowano": "2027-01-01T03:18:00.701Z",
+  "wygenerowano": "2027-01-01T07:12:24.641Z",
   "przechowuje": 50,
   "runs": [
-    {
-      "start": "2026-12-27T21:06:36.641Z",
-      "czasS": 4,
-      "szts": "ok",
-      "pzts": "ok",
-      "zmieniono": false,
-      "zmiany": "bez zmian",
-      "blad": null,
-      "skladyOdczyt": "2026-12-27T21:06:36.642Z",
-      "most": {
-        "kanal": "most-nowy",
-        "kanalSzts": "most"
-      }
-    },
     {
       "start": "2026-12-27T22:26:55.739Z",
       "czasS": 4,
@@ -697,6 +683,20 @@
       "zmiany": "bez zmian",
       "blad": null,
       "skladyOdczyt": "2027-01-01T03:17:56.765Z",
+      "most": {
+        "kanal": "most-nowy",
+        "kanalSzts": "most"
+      }
+    },
+    {
+      "start": "2027-01-01T07:12:19.669Z",
+      "czasS": 5,
+      "szts": "ok",
+      "pzts": "ok",
+      "zmieniono": false,
+      "zmiany": "bez zmian",
+      "blad": null,
+      "skladyOdczyt": "2027-01-01T07:12:19.670Z",
       "most": {
         "kanal": "most-nowy",
         "kanalSzts": "most"
